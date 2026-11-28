@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: 'このサイトについて', url: `${SITE.url}/about/`, inLanguage: 'ja', about: { '@id': `${SITE.url}/#org` } }];
+---
+<Base title="このサイトについて" description={SITE.description} jsonLd={jsonLd}>
+  <div class="mx-auto max-w-[680px]">
+    <h1 class="border-t border-ink pt-8 font-serif text-[1.5rem] font-semibold tracking-wide">このサイトについて</h1>
+    <div class="prose prose-ps mt-6 max-w-none">
+      <p>{SITE.description}</p>
+      <p>書いているのは、食品・飲料工場で設備を見ている技術者です。勤務先の非公開の情報や、取引先の評価は書きません。メーカーや販売会社からお金は受け取っていません。</p>
+      <p>誤りに気づいたら、<a href="/contact/">連絡フォーム</a>か <a href={SITE.xUrl} rel="me noopener">X（@{SITE.xHandle}）</a>で知らせてください。直したときは、記事に更新日を入れます。</p>
+    </div>
+  </div>
+</Base>

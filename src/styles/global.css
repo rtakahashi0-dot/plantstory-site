@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import "@fontsource/source-serif-4/400.css";
+@import "@fontsource/source-serif-4/600.css";
+@import "@fontsource/noto-serif-jp/600.css";
+
+@theme {
+  --font-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic", Meiryo, sans-serif;
+  --font-serif: "Source Serif 4", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --color-ink: #1c1b19;
+  --color-mute: #6b675f;
+  --color-rule: #e4e0d8;
+  --color-paper: #fcfbf8;
+  --color-accent: #2f5d62;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); font-feature-settings: "palt" 0; -webkit-text-size-adjust: 100%; }
+body { font-family: var(--font-sans); line-height: 1.9; letter-spacing: 0.02em; }
+::selection { background: #dfe9e7; }
+a { text-underline-offset: 0.2em; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+
+.prose-ps {
+  --tw-prose-body: var(--color-ink);
+  --tw-prose-headings: var(--color-ink);
+  --tw-prose-links: var(--color-accent);
+  --tw-prose-bold: var(--color-ink);
+  --tw-prose-counters: var(--color-mute);
+  --tw-prose-bullets: #b9b3a8;
+  --tw-prose-hr: var(--color-rule);
+  --tw-prose-th-borders: var(--color-ink);
+  --tw-prose-td-borders: var(--color-rule);
+  --tw-prose-captions: var(--color-mute);
+}
+.prose-ps :where(p, li) { line-height: 1.95; }
+.prose-ps :where(h2) { font-family: var(--font-serif); font-weight: 600; font-size: 1.3em; letter-spacing: 0.03em; margin-top: 2.6em; margin-bottom: 0.8em; }
+.prose-ps :where(table) { font-size: 0.875em; line-height: 1.7; margin-top: 1.6em; }
+.prose-ps :where(thead th) { font-weight: 600; padding-top: 0; }
+.prose-ps :where(tbody td:first-child) { white-space: nowrap; color: var(--color-mute); padding-right: 1.25em; }
+.prose-ps :where(sup a) { text-decoration: none; font-size: 0.75em; color: var(--color-mute); padding: 0 0.1em; }
+.prose-ps :where(sup a)::before { content: "["; } .prose-ps :where(sup a)::after { content: "]"; }
+.prose-ps section.footnotes { margin-top: 3.5em; padding-top: 1.2em; border-top: 1px solid var(--color-rule); font-size: 0.8em; color: var(--color-mute); line-height: 1.75; }
+.prose-ps section.footnotes h2 { font-family: var(--font-sans); font-size: 0.95em; margin: 0 0 0.6em; letter-spacing: 0.05em; }
+.prose-ps section.footnotes li { margin: 0.3em 0; word-break: break-all; }
+.prose-ps section.footnotes a { color: var(--color-mute); }
+.prose-ps .data-footnote-backref { text-decoration: none; }
+.prose-ps .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+h1, h2, h3 { word-break: auto-phrase; text-wrap: balance; }

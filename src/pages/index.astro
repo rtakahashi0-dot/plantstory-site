@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleList from '../components/ArticleList.astro';
+import { getCollection } from 'astro:content';
+import { SITE, STEPS } from '../data/site';
+const articles = (await getCollection('articles', (a) => !a.data.draft)).sort((a, b) => +b.data.published - +a.data.published);
+const org = { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, url: `${SITE.url}/`, logo: `${SITE.url}/favicon.svg`, sameAs: [SITE.xUrl] };
+const jsonLd = [{ '@context': 'https://schema.org', '@graph': [org, { '@type': 'WebSite', '@id': `${SITE.url}/#site`, url: `${SITE.url}/`, name: SITE.name, inLanguage: 'ja', description: SITE.description, publisher: { '@id': `${SITE.url}/#org` } }] }];
+---
+<Base jsonLd={jsonLd}>
+  <div class="mx-auto max-w-[1040px]">
+    <section class="border-t border-ink pt-10 pb-12 sm:pt-14 sm:pb-16">
+      <h1 class="max-w-[22em] font-serif text-[1.55rem] leading-[1.6] font-semibold tracking-wide sm:text-[2rem]">{SITE.tagline}</h1>
+      <nav aria-label="工程" class="mt-8">
+        <ul class="flex flex-wrap gap-x-6 gap-y-2 text-[0.88rem]">
+          {STEPS.map((s) => <li><a href={`/process/${s.slug}/`} class="text-mute no-underline hover:text-ink">{s.name}</a></li>)}
+        </ul>
+      </nav>
+    </section>
+    <section aria-labelledby="latest" class="grid gap-x-16 sm:grid-cols-[10rem_1fr]">
+      <h2 id="latest" class="pt-7 text-[0.78rem] tracking-[0.2em] text-mute">新しい記事</h2>
+      <div class="max-w-[680px]"><ArticleList items={articles} /></div>
+    </section>
+  </div>
+</Base>

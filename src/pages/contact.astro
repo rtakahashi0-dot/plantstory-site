@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+const field = 'mt-1 w-full border border-rule bg-white px-3 py-2 text-[0.95rem] focus:border-accent';
+---
+<Base title="連絡フォーム" description="記事の誤りや、取り上げてほしい技術を知らせてください。">
+  <div class="mx-auto max-w-[680px]">
+    <h1 class="border-t border-ink pt-8 font-serif text-[1.5rem] font-semibold tracking-wide">連絡フォーム</h1>
+    <p class="mt-4 text-[0.95rem] text-mute">記事の誤り、取り上げてほしい技術、メーカーの方からの訂正などを受け付けています。</p>
+    {SITE.formAction ? (
+      <form method="post" action={SITE.formAction} class="mt-8 space-y-5 text-[0.9rem]">
+        <div class="hidden" aria-hidden="true"><label>空欄のままにしてください<input name="website" tabindex="-1" autocomplete="off" /></label></div>
+        <label class="block">お名前（任意）<input name="name" autocomplete="name" class={field} /></label>
+        <label class="block">メールアドレス（返信が必要なとき）<input name="email" type="email" autocomplete="email" class={field} /></label>
+        <label class="block">内容<textarea name="message" rows="7" required class={field}></textarea></label>
+        <button type="submit" class="bg-ink px-6 py-2 text-paper hover:bg-accent">送信</button>
+      </form>
+    ) : (
+      <p class="mt-8 text-[0.95rem]">準備中です。それまでは <a href={SITE.xUrl} rel="noopener" class="text-accent">X（@{SITE.xHandle}）</a> へどうぞ。</p>
+    )}
+  </div>
+</Base>

@@ -4,7 +4,3 @@
   X-Frame-Options: DENY
 /llms.txt
   Content-Type: text/plain; charset=utf-8
-/robots.txt
-  Content-Type: text/plain; charset=utf-8
-/style.css
-  Cache-Control: public, max-age=3600
