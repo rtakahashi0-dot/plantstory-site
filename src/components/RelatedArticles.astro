@@ -1,0 +1,18 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props { items: CollectionEntry<'articles'>[] }
+const { items } = Astro.props;
+---
+{items.length > 0 && (
+  <aside class="mt-14 border-t border-rule pt-6" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="font-serif text-[1.05rem] font-semibold tracking-wide text-ink">関連する記事</h2>
+    <ul class="mt-4 space-y-4">
+      {items.map((a) => (
+        <li>
+          <a href={`/articles/${a.id}/`} class="font-serif text-[1.05rem] font-semibold text-ink no-underline hover:text-accent">{a.data.title}</a>
+          <p class="mt-1 text-[0.88rem] leading-relaxed text-mute">{a.data.dek}</p>
+        </li>
+      ))}
+    </ul>
+  </aside>
+)}

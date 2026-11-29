@@ -18,7 +18,7 @@ plantstory-site/
 │   └── styles/global.css     色・文字組み
 ├── scripts/check.py          dist/ の検証（HTML・JSON-LD・リンク・robots・sitemap・llms.txt）
 ├── scripts/shots.sh          スクリーンショット（headless Chrome）
-└── docs/                     テーマ案、Xのプロフィール下書き、公開チェックリスト、図の書き方
+└── docs/                     テーマ案、記事の書き方、図の書き方、Xのプロフィール下書き、公開チェックリスト
 ```
 
 ## 使い方
@@ -29,10 +29,11 @@ npm run build && npm run check   # 生成と検証
 ```
 
 ## 記事を足す
-1. `src/content/articles/<slug>.md` または `.mdx` を作る。先頭の項目（title, dek, description, step, published, updated, maker, keywords）は既存の記事に合わせる。図を本文の途中に置く記事は MDX にする。
+1. `src/content/articles/<slug>.md` または `.mdx` を作る。先頭の項目は既存の記事に合わせる。図を本文の途中に置く記事は MDX にする。書く前に、読む人が何を得られるかを一文で決め、`purpose` に書く（画面には出ない）。詳しくは `docs/editorial.md`。
 2. 出典は本文に `[^name]` を置き、末尾に `[^name]: [タイトル](URL)` と書く。JSON-LDの `citation` にも自動で入る。
-3. 図は `src/components/Figure.astro` で包む。番号つきのキャプションと、引用写真なら出典（会社名、ページ名、URL）を渡す。図そのものは `src/components/figures/` にコンポーネントを置くか、`public/images/` の画像を載せる。書き方は `docs/figures.md`。
-4. 下書きのうちは `draft: true`。
+3. 図は `src/components/Figure.astro` で包む。番号つきのキャプションと、引用写真なら出典（会社名、ページ名、URL）を渡す。図そのものは `src/components/figures/` にコンポーネントを置くか、`public/images/` の画像を載せる。書き方は `docs/figures.md`。本文だけでは伝わらないときに限る。
+4. 関連する記事があるときは `related:` にスラッグを書く。記事の末尾に出る。メーカーが一つの記事は `maker` を付ける。概要の記事は付けなくてよい。
+5. 下書きのうちは `draft: true`。
 
 ## 公開前に決めること
 - `src/data/site.ts` の `authorName`（空のあいだは、著者は「plantstory」として出ます）。

@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import RelatedArticles from '../../components/RelatedArticles.astro';
 import { getCollection, render } from 'astro:content';
 import { SITE, stepName } from '../../data/site';
 
@@ -10,6 +11,10 @@ export async function getStaticPaths() {
 const { a } = Astro.props;
 const { Content } = await render(a);
 const d = a.data;
+const related = (await getCollection('articles', (x) => !x.data.draft && (d.related ?? []).includes(x.id)))
+  .sort((x, y) => (d.related ?? []).indexOf(x.id) - (d.related ?? []).indexOf(y.id));
+const missing = (d.related ?? []).filter((id) => !related.some((x) => x.id === id));
+if (missing.length) throw new Error(`${a.id}: related にない記事 ${missing.join(', ')}`);
 const url = `${SITE.url}/articles/${a.id}/`;
 const iso = (x: Date) => x.toISOString().slice(0, 10);
 const fmt = (x: Date) => `${x.getFullYear()}年${x.getMonth() + 1}月${x.getDate()}日`;
@@ -22,7 +27,8 @@ const jsonLd = [
     '@context': 'https://schema.org', '@type': 'TechArticle', headline: d.title, description: d.description,
     inLanguage: 'ja', datePublished: iso(d.published), dateModified: iso(d.updated), url, mainEntityOfPage: url,
     author, publisher, articleSection: stepName(d.step), keywords: d.keywords.join(', '),
-    about: { '@type': 'Organization', name: d.maker.name, url: d.maker.url }, citation: citations,
+    citation: citations,
+    ...(d.maker ? { about: { '@type': 'Organization', name: d.maker.name, url: d.maker.url } } : {}),
   },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'plantstory', item: `${SITE.url}/` },
@@ -35,7 +41,9 @@ const jsonLd = [
     <header class="border-t border-ink pt-8">
       <p class="text-[0.78rem] tracking-[0.15em] text-mute">
         <a href={`/process/${d.step}/`} class="no-underline hover:text-ink">{stepName(d.step)}</a>
-        <span class="mx-2">·</span><a href={d.maker.url} rel="noopener" class="no-underline hover:text-ink">{d.maker.name}（{d.maker.country}）</a>
+        {d.maker && (
+          <><span class="mx-2">·</span><a href={d.maker.url} rel="noopener" class="no-underline hover:text-ink">{d.maker.name}（{d.maker.country}）</a></>
+        )}
       </p>
       <h1 class="mt-4 font-serif text-[1.65rem] leading-[1.55] font-semibold tracking-wide sm:text-[2.1rem]">{d.title}</h1>
       <p class="mt-5 text-[1.02rem] leading-[1.9] text-mute">{d.dek}</p>
@@ -49,6 +57,7 @@ const jsonLd = [
       <Content />
     </div>
     <p class="mt-3 text-[0.78rem] text-mute">出典はいずれも{fmt(d.updated)}に確認しました。</p>
+    <RelatedArticles items={related} />
     <aside class="mt-14 border-t border-rule pt-6 text-[0.85rem] leading-relaxed text-mute">
       <p>内容の誤りや、この技術についての情報があれば、<a href="/contact/" class="text-accent">連絡フォーム</a>か <a href={SITE.xUrl} rel="noopener" class="text-accent">X</a> で教えてください。</p>
     </aside>
