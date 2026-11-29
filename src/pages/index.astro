@@ -20,9 +20,9 @@ const jsonLd = [{ '@context': 'https://schema.org', '@graph': [org, { '@type': '
         </ul>
       </nav>
     </section>
-    <section aria-labelledby="latest" class="grid gap-x-16 sm:grid-cols-[10rem_1fr]">
-      <h2 id="latest" class="pt-7 text-[0.78rem] tracking-[0.2em] text-mute">新しい記事</h2>
-      <div class="max-w-[820px]"><ArticleList items={articles} /></div>
+    <section aria-labelledby="latest">
+      <h2 id="latest" class="mb-4 text-[0.78rem] tracking-[0.2em] text-mute">新しい記事</h2>
+      <ArticleList items={articles} />
     </section>
   </div>
 </Base>
