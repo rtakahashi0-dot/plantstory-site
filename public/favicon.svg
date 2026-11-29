@@ -1,1 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#2f5d62"/><text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#fcfbf8">p</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<rect width="400" height="400" fill="#1F1D1A"/><path d="M200 62C253.019 62 296 104.981 296 158C296 211.019 253.019 254 200 254C179.1 254 159.762 247.32 144 235.98V338H104V158C104 104.981 146.981 62 200 62ZM200 102C169.072 102 144 127.072 144 158C144 188.928 169.072 214 200 214C230.928 214 256 188.928 256 158C256 127.072 230.928 102 200 102Z" fill="#F4F0E8"/>
+<path d="M255.931 160.8C254.472 190.427 229.989 214 200 214C170.011 214 145.528 190.427 144.069 160.8H255.931Z" fill="#2F5D62"/>
+</svg>

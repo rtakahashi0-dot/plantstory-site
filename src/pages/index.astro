@@ -4,7 +4,7 @@ import ArticleList from '../components/ArticleList.astro';
 import { getCollection } from 'astro:content';
 import { SITE, STEPS } from '../data/site';
 const articles = (await getCollection('articles', (a) => !a.data.draft)).sort((a, b) => +b.data.published - +a.data.published);
-const org = { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, url: `${SITE.url}/`, logo: `${SITE.url}/favicon.svg`, sameAs: [SITE.xUrl] };
+const org = { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, url: `${SITE.url}/`, logo: `${SITE.url}/logo.png`, sameAs: [SITE.xUrl] };
 const jsonLd = [{ '@context': 'https://schema.org', '@graph': [org, { '@type': 'WebSite', '@id': `${SITE.url}/#site`, url: `${SITE.url}/`, name: SITE.name, inLanguage: 'ja', description: SITE.description, publisher: { '@id': `${SITE.url}/#org` } }] }];
 ---
 <Base jsonLd={jsonLd}>
