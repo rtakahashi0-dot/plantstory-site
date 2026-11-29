@@ -12,8 +12,8 @@ const jsonLd = [{ '@context': 'https://schema.org', '@graph': [org, { '@type': '
 ---
 <Base jsonLd={jsonLd}>
   <div class="mx-auto max-w-[1040px]">
-    <section class="border-t border-ink pt-10 pb-10 sm:pt-14 sm:pb-12">
-      <h1 class="max-w-[22em] font-serif text-[1.55rem] leading-[1.6] font-semibold tracking-wide sm:text-[2rem]">{SITE.tagline}</h1>
+    <section class="border-t border-ink pt-6 pb-8 sm:pt-8 sm:pb-10">
+      <h1 class="sr-only">{SITE.name} — {SITE.tagline}</h1>
       <ProcessMap counts={counts} />
     </section>
     <section aria-labelledby="latest">

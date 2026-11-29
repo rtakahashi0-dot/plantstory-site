@@ -355,7 +355,7 @@ h1, h2, h3 { word-break: auto-phrase; text-wrap: balance; }
 }
 
 /* トップの工程フロー（P&ID風） */
-.ps-pmap { margin-top: 1.75rem; }
+.ps-pmap { margin-top: 0.25rem; }
 .ps-pmap-head {
   display: flex;
   flex-wrap: wrap;
