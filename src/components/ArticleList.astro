@@ -10,27 +10,41 @@ const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart
 ) : (
   <ol class="divide-y divide-rule border-t border-rule">
     {items.map((a) => (
-      <li class="py-7">
-        <article>
-          <p class="mb-2 text-[0.75rem] tracking-wider text-mute">
-            {!hideKind && (
-              <>
-                <a href={`/kind/${a.data.kind}/`} class="no-underline hover:text-ink">{kindName(a.data.kind)}</a>
-                <span class="mx-2">·</span>
-              </>
-            )}
-            {a.data.step && (
-              <>
-                <a href={`/process/${a.data.step}/`} class="no-underline hover:text-ink">{stepName(a.data.step)}</a>
-                <span class="mx-2">·</span>
-              </>
-            )}
-            <time datetime={a.data.published.toISOString().slice(0, 10)}>{fmt(a.data.published)}</time>
-          </p>
-          <h3 class="font-serif text-[1.25rem] leading-snug font-semibold tracking-wide sm:text-[1.4rem]">
-            <a href={`/articles/${a.id}/`} class="text-ink no-underline hover:text-accent">{a.data.title}</a>
-          </h3>
-          <p class="mt-2 text-[0.92rem] leading-[1.85] text-mute">{a.data.dek}</p>
+      <li class="py-6 sm:py-7">
+        <article class="flex items-start gap-4 sm:gap-6">
+          {a.data.thumb && (
+            <a href={`/articles/${a.id}/`} class="shrink-0 no-underline" tabindex="-1" aria-hidden="true">
+              <img
+                src={a.data.thumb}
+                alt=""
+                width="160"
+                height="100"
+                class="ps-thumb"
+                loading="lazy"
+              />
+            </a>
+          )}
+          <div class="min-w-0 flex-1">
+            <p class="mb-2 text-[0.75rem] tracking-wider text-mute">
+              {!hideKind && (
+                <>
+                  <a href={`/kind/${a.data.kind}/`} class="no-underline hover:text-ink">{kindName(a.data.kind)}</a>
+                  <span class="mx-2">·</span>
+                </>
+              )}
+              {a.data.step && (
+                <>
+                  <a href={`/process/${a.data.step}/`} class="no-underline hover:text-ink">{stepName(a.data.step)}</a>
+                  <span class="mx-2">·</span>
+                </>
+              )}
+              <time datetime={a.data.published.toISOString().slice(0, 10)}>{fmt(a.data.published)}</time>
+            </p>
+            <h3 class="font-serif text-[1.2rem] leading-snug font-semibold tracking-wide sm:text-[1.35rem]">
+              <a href={`/articles/${a.id}/`} class="text-ink no-underline hover:text-accent">{a.data.title}</a>
+            </h3>
+            <p class="mt-2 text-[0.9rem] leading-[1.85] text-mute">{a.data.dek}</p>
+          </div>
         </article>
       </li>
     ))}

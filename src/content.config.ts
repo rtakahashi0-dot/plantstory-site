@@ -19,6 +19,9 @@ const articles = defineCollection({
     maker: z.object({ name: z.string(), url: z.string().url(), country: z.string() }).optional(),
     related: z.array(z.string()).default([]),
     figure: z.string().optional(),
+    // 一覧用の小さい図。自作の模式図か、転載条件が確認できたローカル画像。ホットリンクはしない。
+    thumb: z.string().optional(),
+    thumbAlt: z.string().optional(),
     keywords: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
   }).refine((d) => d.kind !== 'maker' || !!d.maker, {

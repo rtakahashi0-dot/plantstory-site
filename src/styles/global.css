@@ -353,3 +353,128 @@ h1, h2, h3 { word-break: auto-phrase; text-wrap: balance; }
 .ps-figure figcaption, .ps-chart-note, .ps-stat-note, .ps-grid-caption {
   overflow-wrap: anywhere;
 }
+
+/* トップの工程フロー（P&ID風） */
+.ps-pmap { margin-top: 1.85rem; }
+.ps-pmap-desktop { display: none; }
+@media (min-width: 640px) {
+  .ps-pmap-desktop { display: block; }
+  .ps-pmap-mobile { display: none; }
+}
+.ps-pmap-board {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 1000 / 260;
+}
+.ps-pmap-pipes {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+.ps-pmap-node {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 7.4rem;
+  margin-left: -3.7rem;
+  text-decoration: none;
+  color: var(--color-ink);
+}
+.ps-pmap-node-main { top: calc(42.7% - 1.75rem); }
+.ps-pmap-node-cip { top: calc(80% - 1.75rem); left: 50%; }
+.ps-pmap-node-main .ps-pmap-meta {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  margin-bottom: 0.2rem;
+}
+.ps-pmap-node-cip .ps-pmap-meta {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 0.15rem;
+}
+.ps-pmap-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.25;
+}
+.ps-pmap-sym {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  background: var(--color-paper);
+}
+.ps-pmap-sym svg { display: block; width: 3.5rem; height: 3.5rem; }
+.ps-pmap-name {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+}
+.ps-pmap-count {
+  margin-top: 0.06rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--color-mute);
+  font-variant-numeric: tabular-nums;
+}
+.ps-pmap-node.is-empty .ps-pmap-name { color: var(--color-mute); }
+.ps-pmap-node:hover .ps-pmap-name,
+.ps-pmap-node:focus-visible .ps-pmap-name { color: var(--color-accent); }
+.ps-pmap-node:hover .ps-pmap-sym svg [stroke="#1F1D1A"],
+.ps-pmap-node:focus-visible .ps-pmap-sym svg [stroke="#1F1D1A"] { stroke: #2F5D62; }
+
+/* 狭い画面は縦のライン図にする（横スクロールで途切れさせない） */
+.ps-pmap-m-list {
+  position: relative;
+  margin: 0.4rem 0 0;
+  padding: 0 0 0 1.15rem;
+  list-style: none;
+}
+.ps-pmap-m-list::before {
+  content: "";
+  position: absolute;
+  top: 1.7rem;
+  bottom: 2.3rem;
+  left: 2.9rem;
+  width: 0;
+  border-left: 1.5px solid var(--color-ink);
+}
+.ps-pmap-m-list > li { position: relative; z-index: 1; }
+.ps-pmap-m-node {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.15rem 0;
+  text-decoration: none;
+  color: var(--color-ink);
+}
+.ps-pmap-m-node .ps-pmap-meta { align-items: flex-start; }
+.ps-pmap-m-node.is-empty .ps-pmap-name { color: var(--color-mute); }
+.ps-pmap-m-node:hover .ps-pmap-name,
+.ps-pmap-m-node:focus-visible .ps-pmap-name { color: var(--color-accent); }
+.ps-pmap-m-cip { margin-top: 0.15rem; }
+.ps-pmap-m-cip .ps-pmap-m-node { padding-top: 0.35rem; }
+
+/* 記事一覧のサムネイル */
+.ps-thumb {
+  display: block;
+  width: 6.6rem;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #f4f0e8;
+  border: 1px solid var(--color-rule);
+}
+@media (min-width: 640px) {
+  .ps-thumb { width: 10rem; }
+}

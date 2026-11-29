@@ -1,9 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import ArticleList from '../components/ArticleList.astro';
+import ProcessMap from '../components/ProcessMap.astro';
 import { getCollection } from 'astro:content';
 import { SITE, STEPS, KINDS } from '../data/site';
 const articles = (await getCollection('articles', (a) => !a.data.draft)).sort((a, b) => +b.data.published - +a.data.published);
+const counts = Object.fromEntries(STEPS.map((s) => [s.slug, articles.filter((a) => a.data.step === s.slug).length]));
 const org = { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, url: `${SITE.url}/`, logo: `${SITE.url}/logo.png`, sameAs: [SITE.xUrl] };
 const jsonLd = [{ '@context': 'https://schema.org', '@graph': [org, { '@type': 'WebSite', '@id': `${SITE.url}/#site`, url: `${SITE.url}/`, name: SITE.name, inLanguage: 'ja', description: SITE.description, publisher: { '@id': `${SITE.url}/#org` } }] }];
 ---
@@ -11,12 +13,8 @@ const jsonLd = [{ '@context': 'https://schema.org', '@graph': [org, { '@type': '
   <div class="mx-auto max-w-[1040px]">
     <section class="border-t border-ink pt-10 pb-12 sm:pt-14 sm:pb-16">
       <h1 class="max-w-[22em] font-serif text-[1.55rem] leading-[1.6] font-semibold tracking-wide sm:text-[2rem]">{SITE.tagline}</h1>
-      <nav aria-label="工程" class="mt-8">
-        <ul class="flex flex-wrap gap-x-6 gap-y-2 text-[0.88rem]">
-          {STEPS.map((s) => <li><a href={`/process/${s.slug}/`} class="text-mute no-underline hover:text-ink">{s.name}</a></li>)}
-        </ul>
-      </nav>
-      <nav aria-label="記事の種類" class="mt-4">
+      <ProcessMap counts={counts} />
+      <nav aria-label="記事の種類" class="mt-5">
         <ul class="flex flex-wrap gap-x-6 gap-y-2 text-[0.88rem]">
           {KINDS.map((k) => <li><a href={`/kind/${k.slug}/`} class="text-mute no-underline hover:text-ink">{k.name}</a></li>)}
         </ul>
@@ -24,7 +22,7 @@ const jsonLd = [{ '@context': 'https://schema.org', '@graph': [org, { '@type': '
     </section>
     <section aria-labelledby="latest" class="grid gap-x-16 sm:grid-cols-[10rem_1fr]">
       <h2 id="latest" class="pt-7 text-[0.78rem] tracking-[0.2em] text-mute">新しい記事</h2>
-      <div class="max-w-[680px]"><ArticleList items={articles} /></div>
+      <div class="max-w-[820px]"><ArticleList items={articles} /></div>
     </section>
   </div>
 </Base>

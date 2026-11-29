@@ -29,7 +29,7 @@ npm run build && npm run check   # 生成と検証
 ```
 
 ## 記事を足す
-1. `src/content/articles/<slug>.md` または `.mdx` を作る。先頭の項目は既存の記事に合わせる。図を本文の途中に置く記事は MDX にする。書く前に、読む人が何を得られるかを一文で決め、`purpose` に書く（画面には出ない）。`kind` は `maker`（海外の技術）か `survey`（方式の整理）。文体と書き出しは `docs/voice.md`、構成は `docs/editorial.md`。
+1. `src/content/articles/<slug>.md` または `.mdx` を作る。先頭の項目は既存の記事に合わせる。図を本文の途中に置く記事は MDX にする。書く前に、読む人が何を得られるかを一文で決め、`purpose` に書く（画面には出ない）。`kind` は `maker`（海外の技術）か `survey`（方式の整理）。 一覧用の小さい図は `thumb` と `thumbAlt`（自作の模式図か、権利が確認できたローカル画像。YouTube サムネイルのホットリンクはしない）。文体と書き出しは `docs/voice.md`、構成は `docs/editorial.md`。
 2. 出典は本文に `[^name]` を置き、末尾に `[^name]: [タイトル](URL)` と書く。JSON-LDの `citation` にも自動で入る。
 3. 図は `src/components/Figure.astro` で包む。番号つきのキャプションと、写真なら出典（作者、作品名、URL）と、あればライセンスを渡す。図そのものは `src/components/figures/` にコンポーネントを置くか、`public/images/` の画像を載せる。転載できる写真がなく、公式チャンネルに節の内容が写った映像があるときは `src/components/YouTubeFigure.astro` で埋め込む（`youtube-nocookie.com`）。書き方は `docs/figures.md`。本文だけでは伝わらないときに限る。メーカーのページを iframe で埋め込んだり、画像をホットリンクしたりはしない。
 4. 関連する記事があるときは `related:` にスラッグを書く。記事の末尾に出る。特定メーカーを読む記事（`kind: maker`）は、会社の `maker` 項目も付ける。方式の整理（`kind: survey`）には付けなくてよい。
