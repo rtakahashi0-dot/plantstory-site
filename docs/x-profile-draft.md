@@ -1,4 +1,4 @@
-# X（@plantstory_jp）プロフィールと最初の投稿の下書き
+# X（@plantstorynet）プロフィールと最初の投稿の下書き
 
 下書きです。投稿はしていません。サイトを公開して、記事のURLが開けるようになってから投稿してください。
 `.jp` が取れずに `.net` にした場合は、URLの `plantstory.net` を `plantstory.net` に直します。
@@ -39,4 +39,4 @@ https://plantstory.net/articles/nivalis-ice-pigging/
 ## 投稿前の確認
 1. 記事のURLがブラウザで開く。
 2. プロフィールのリンク先が、公開したサイトと同じ。
-3. サイトの `src/data/site.ts` の `xUrl`（`https://x.com/plantstory_jp`）が、実際のハンドルと一致している。
+3. サイトの `src/data/site.ts` の `xUrl`（`https://x.com/plantstorynet`）が、実際のハンドルと一致している。

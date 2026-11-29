@@ -55,7 +55,7 @@
 ## F. 公開したあと
 18. 記事のページ、`/sitemap-index.xml`、`/llms.txt`、問い合わせフォームの送信（テスト送信して届くか）を確認する。
 19. Google Search Console に `plantstory.net` を登録し、`sitemap-index.xml` を送る。Bing Webmaster Tools も同様。
-20. **Xのハンドルを `@plantstory_jp` に変える。** プロフィールを `docs/x-profile-draft.md` の下書きで設定し、最初の投稿をする（文面は同じファイル）。
+20. **Xのハンドルを `@plantstorynet` に変える。** プロフィールを `docs/x-profile-draft.md` の下書きで設定し、最初の投稿をする（文面は同じファイル）。
 21. 1週間後と1か月後に、ChatGPT・Perplexity・Geminiに、記事の内容に関する質問（例：「アイスピギングで製品はどれくらい回収できる？」）を聞いて、引用されるか記録する（→私：聞いた結果を貼ってくれれば整理します）。
 
 ## 記事を直したり足したりするとき

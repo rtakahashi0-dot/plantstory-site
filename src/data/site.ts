@@ -3,8 +3,8 @@ export const SITE = {
   url: 'https://plantstory.net',
   tagline: '海外の食品・飲料の製造技術を、工場の目線で読む。',
   description: '海外の食品・飲料の製造技術を、日本語でまとめています。個人運営です。',
-  xHandle: 'plantstory_jp',
-  xUrl: 'https://x.com/plantstory_jp',
+  xHandle: 'plantstorynet',
+  xUrl: 'https://x.com/plantstorynet',
   // 著者名が決まったら入れる。空のあいだは署名を出さず、JSON-LDの author はサイト（Organization）になる。
   authorName: '',
   // 問い合わせフォームの送信先（Formspree などのURL）。空のあいだはフォームを出さない。
