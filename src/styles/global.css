@@ -500,3 +500,92 @@ h1, h2, h3 { word-break: auto-phrase; text-wrap: balance; }
 @media (min-width: 640px) {
   .ps-thumb { width: 10rem; }
 }
+
+/* 右上の三本線メニューとドロワー */
+.ps-menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-right: -0.45rem;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink);
+  cursor: pointer;
+  border-radius: 4px;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+.ps-menu-btn:hover,
+.ps-menu-btn:focus-visible {
+  color: var(--color-accent);
+  background-color: rgba(31, 29, 26, 0.05);
+}
+.ps-menu-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(31, 29, 26, 0.28);
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+.ps-menu-backdrop.is-open { opacity: 1; }
+.ps-menu-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  width: min(300px, 82vw);
+  padding: 1.5rem 1.75rem;
+  background: var(--color-paper);
+  border-left: 1px solid var(--color-rule);
+  box-shadow: -8px 0 28px rgba(31, 29, 26, 0.08);
+  transform: translateX(100%);
+  transition: transform 0.18s ease;
+  overflow-y: auto;
+}
+.ps-menu-drawer.is-open { transform: translateX(0); }
+.ps-menu-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-rule);
+}
+.ps-menu-title {
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  color: var(--color-mute);
+}
+.ps-menu-list {
+  list-style: none;
+  margin: 1.15rem 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.ps-menu-link {
+  display: block;
+  padding: 0.55rem 0;
+  font-size: 0.94rem;
+  color: var(--color-ink);
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: color 0.15s ease;
+}
+.ps-menu-link:hover,
+.ps-menu-link:focus-visible,
+.ps-menu-link.is-active {
+  color: var(--color-accent);
+}
+.ps-menu-link-sub {
+  color: var(--color-mute);
+  font-size: 0.86rem;
+}
+.ps-menu-rule {
+  border: 0;
+  border-top: 1px solid var(--color-rule);
+  margin: 0.75rem 0;
+}
