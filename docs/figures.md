@@ -91,3 +91,31 @@ Nivalis Techのサイト（https://nivalis-tech.com/）には、編集転載を�
 
 - 図3。同社公式チャンネルの "NIV500 - The Nivalis Ice Pigging machine"（https://www.youtube.com/watch?v=9DM6_9rJfQs）。据え付け機の外形と、氷を送る接続。
 - 図4。同社公式チャンネルの "Artificial biofilm removal using Ice Pigging - A demonstration"（https://www.youtube.com/watch?v=fKoE3hlOw5U）。透明な衛生配管で、水で押した場合と氷を入れた場合の違い、付着物の取れ方。清涼飲料工場の洗浄の話に合わせる。
+
+### 蒸気を直接入れて温める、Hydro-ThermalのDSIヒーター（2026年11月29日）
+
+Nivalisのときと同じく、メーカーサイトの製品写真は、転載条件が見当たらなかったので使っていない。入れたのは公式映像1本だけである。
+
+- 図1。Hydro-Thermal Corporation 公式チャンネルの "Sanitary Hydroheater (Product Video)"（https://www.youtube.com/watch?v=lPSdPEQqu2I）。蒸気が製品の流れに直接入り、内部で混ざる形。衛生仕様ヒーターの節で使う。
+
+候補にして使わなかったもの：
+
+- 同社公式の "What is Direct Steam Injection?"（https://www.youtube.com/watch?v=w0MC17gqUus）。概要の説明動画だが、サムネイルが食品工場ではなく一般のプラントに見え、節の助けになりにくいため。
+- 販売代理店 CGIS のウェビナー映像。公式チャンネルではないため。
+- Commons の UHT 牛乳などの写真。この記事が述べるヒーターの形や、蒸気の混ざり方が写っていないため。
+
+概要記事「蒸気で直接温めるか、壁越しに温めるか」には、権利が確認でき、方式の違いが写った写真・公式映像が見当たらなかったので、図は入れてない。
+
+### 混ぜる・溶かす・炭酸を入れるを1台で、というSOLDO（2026年11月29日）
+
+SOLDO Cavitators のサイト写真も、転載条件が見当たらなかったので使っていない。入れたのは公式映像1本だけである。
+
+- 図1。Soldo Cavitators 公式チャンネルの "Soldo Cavitators - Controlled Cavitation for the Food and Beverage Industry!"（https://www.youtube.com/watch?v=RZJZLJpUgvs）。横置きのステンレス製本体と配管への接続。食品・飲料向けの紹介だが、炭酸飲料の効果を示す数字は映らない旨をキャプションに書いた。
+
+候補にして使わなかったもの：
+
+- 同社のビール工場向け、アイスクリーム、排水・バイオガスの映像。この記事の炭酸飲料の主張を示す映像ではないため。数字の流用を避ける。
+- ドイツ Cavitator Systems やコーレンスの写真。別会社であり、引用の対象にしない。
+
+概要記事「シロップを溶かし、炭酸を溶かし込む」には、方式の違いが写った、転載できる写真や公式映像が見当たらなかったので、図は入れてない。メーカーのページの埋め込みはしていない。
+

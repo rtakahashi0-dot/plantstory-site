@@ -1,0 +1,65 @@
+---
+title: 混ぜる・溶かす・炭酸を入れるを1台で、というSOLDO
+dek: イタリアのSOLDOは、キャビテーションで混ぜ、溶かし、炭酸を溶かし込むのを1台でやる、と謳っています。炭酸飲料での第三者のデータは、今回見つかりませんでした。名前の似たドイツの装置とは、別の会社です。
+description: 伊SOLDO Cavitators（THREE-ES）のキャビテーション式混合・溶解・炭酸化について、メーカーの主張と確認できたこと、ドイツのCavitator Systemsとの違い、試験で見るべき項目をまとめました。
+purpose: 飲料工場の技術者が、イタリアのSOLDO Cavitatorsについて、混合・溶解・炭酸化を1台で置き換えられるという主張を、確認できたこととできないことに分けて読めるようにする。
+step: dissolving
+published: 2026-11-29
+updated: 2026-11-29
+maker:
+  name: SOLDO Cavitators
+  url: https://soldocavitators.com/en/
+  country: イタリア
+related: [mix-and-carbonation]
+keywords: [SOLDO, キャビテーション, 溶解, 混合, 炭酸化, 均質化, THREE-ES]
+---
+
+import YouTubeFigure from '../../components/YouTubeFigure.astro';
+
+炭酸飲料のラインでは、シロップや粉を溶かし、均質にし、炭酸ガスを溶かし込む工程を、別々の機械で行うことが普通です。イタリア・ラッツァテのTHREE-ESが出すSOLDO Cavitatorsは、これを1台で、しかも連続でもバッチでもできる、と謳っています。[^soldo][^carbon]
+
+先に一つ、混同しやすい話を書きます。日本でコーレンスが総代理店をしている「Cavitator Systems」は、ドイツ・ランツフートの別会社です。[^correns]SOLDOとは、会社も装置も違います。
+
+## 何が確認できて、何が確認できないか
+
+装置の考え方は、特許から追えます。欧州特許 EP 3097973 B1（2018年登録、出願人は Three Es Srl）は、円筒の容器の中で、穴の開いた回転体を回し、回転体と壁のあいだでキャビテーションを起こす装置です。入り口と出口の位置を工夫して、摩耗しやすい液でも、出入り口が傷みにくいようにした、というのが特許の要点です。[^patent]
+
+一方、炭酸飲料での効果については、メーカー自身の説明が中心です。公式は、糖、香料、色素、酸、二酸化炭素と水を均一に混ぜられる、混合・溶解・炭酸化を一工程でできる、温度を決められた値に保てるので炭酸の溶け方が安定する、と書いています。[^carbon]いずれもメーカーの主張です。炭酸飲料を対象にした、第三者の試験データや論文は、今回見つかりませんでした。
+
+公式は、自社の研究室で約100 Lのサンプルを預かって試す形と、工場にパイロット機を持っていく形を出しています。研究室向けの小型機を買う選択肢もあります。[^trial]
+
+<YouTubeFigure
+  n={1}
+  videoId="RZJZLJpUgvs"
+  title="Soldo Cavitators - Controlled Cavitation for the Food and Beverage Industry!"
+  caption="メーカー公式の映像です。横置きのステンレス製の本体と、配管へのつなぎ方を見てください。食品・飲料向けの紹介ですが、炭酸飲料の前後の数字は映りません。チャンネルは Soldo Cavitators です。"
+  channel="Soldo Cavitators"
+  channelUrl="https://www.youtube.com/@soldocavitators1606"
+/>
+
+## 判断するなら、何を測るか
+
+私は、いまのところ「1台で置き換えられる」とは言い切れない、と考えています。特許で装置の形は確認できますが、炭酸の保持、泡立ち、洗浄、エネルギーの数字が、公開された第三者のデータとしては見当たらないからです。
+
+検討するなら、メーカーの試験を使うのがよいと思います。測るなら、少なくとも次は外さない方がよいです。
+
+- 溶けるべき固形分が、残らず溶けているか（溶解の均一さ）
+- 炭酸ガスの入り量と、時間をおいたあとの残量
+- 充填時の泡立ち
+- 処理に使うエネルギーと、製品の温度上昇（キャビテーションのエネルギーは熱にもなる、と公式は書いています）[^soldo]
+- CIPに要する時間と、汚れの残り
+
+ビール工場向けのページでは、ホップを従来より50%少なくできる、といった数字も出ています。[^beer]これもメーカーの主張で、炭酸飲料の話ではありません。数字の流用はしない方がよいです。
+
+ほかの溶解・炭酸化の方式との選び方は、[シロップを溶かし、炭酸を溶かし込む](/articles/mix-and-carbonation/)にまとめました。
+
+## 日本での状況
+
+公式には日本語のページと、問い合わせ・試験の申し込みフォームがあります。[^trial]国内の取扱会社と、食品・飲料工場への導入事例は、2026年11月29日時点では見つかりませんでした。先に書いたドイツのCavitator Systemsとは、別の検索結果が多数出るので、会社名をよく見てください。
+
+[^soldo]: [SOLDO Cavitators 公式（英語）](https://soldocavitators.com/en/)
+[^carbon]: [SOLDO Cavitators「Carbonated drinks production」](https://soldocavitators.com/en/carbonated-drinks-production/)
+[^trial]: [SOLDO Cavitators「試して購入する」](https://soldocavitators.com/ja/%E8%A9%A6%E3%81%97%E3%81%9F%E3%82%8A%E8%B2%B7%E3%81%A3%E3%81%9F%E3%82%8A/)
+[^patent]: [欧州特許 EP 3097973 B1「Controlled cavitation device」（Three Es Srl、2018年11月21日登録）](https://patents.google.com/patent/EP3097973B1/en)
+[^correns]: [コーレンス「CavitatorSystems社のご紹介」](https://www.correns.co.jp/supplier/cavitator-systems/)
+[^beer]: [Soldo Cavitators「Soldo Cavitators in industrial breweries」（公式YouTube、動画説明）](https://www.youtube.com/watch?v=5unCFrvaOJ4)
