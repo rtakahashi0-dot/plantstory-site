@@ -1,0 +1,36 @@
+---
+interface Props {
+  n: number;
+  videoId: string;
+  title: string;
+  caption: string;
+  channel: string;
+  channelUrl: string;
+  id?: string;
+}
+const { n, videoId, title, caption, channel, channelUrl, id } = Astro.props;
+const figId = id ?? `fig-${n}`;
+const watchUrl = `https://www.youtube.com/watch?v=${videoId}`;
+const embedUrl = `https://www.youtube-nocookie.com/embed/${videoId}`;
+---
+<figure id={figId} class="not-prose ps-figure my-10 scroll-mt-8">
+  <div class="ps-figure-frame ps-figure-frame--media">
+    <div class="ps-video">
+      <iframe
+        src={embedUrl}
+        title={title}
+        loading="lazy"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+  <figcaption class="mt-3 text-[0.8rem] leading-relaxed text-mute">
+    <strong class="font-semibold text-ink">図{n}</strong>
+    {'　'}{caption}
+    <span class="mt-1.5 block text-[0.75rem]">
+      映像: <a href={watchUrl} rel="noopener">{title}</a>（<a href={channelUrl} rel="noopener">{channel}</a>）
+    </span>
+  </figcaption>
+</figure>

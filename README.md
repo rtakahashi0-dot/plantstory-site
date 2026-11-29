@@ -12,7 +12,7 @@ plantstory-site/
 ├── src/
 │   ├── data/site.ts          サイト名・説明文・Xのアカウント・著者名・フォーム送信先、工程の一覧
 │   ├── content/articles/     記事（Markdown または MDX。脚注は [^name] で書く）
-│   ├── components/           記事一覧、共通の図（Figure.astro）、記事ごとの図
+│   ├── components/           記事一覧、共通の図（Figure.astro）、公式動画（YouTubeFigure.astro）、記事ごとの図
 │   ├── layouts/Base.astro    共通のhead（OGP・JSON-LD）、ヘッダー、フッター
 │   ├── pages/                トップ、記事、工程、このサイトについて、問い合わせ、robots.txt、llms.txt
 │   └── styles/global.css     色・文字組み
@@ -31,7 +31,7 @@ npm run build && npm run check   # 生成と検証
 ## 記事を足す
 1. `src/content/articles/<slug>.md` または `.mdx` を作る。先頭の項目は既存の記事に合わせる。図を本文の途中に置く記事は MDX にする。書く前に、読む人が何を得られるかを一文で決め、`purpose` に書く（画面には出ない）。詳しくは `docs/editorial.md`。
 2. 出典は本文に `[^name]` を置き、末尾に `[^name]: [タイトル](URL)` と書く。JSON-LDの `citation` にも自動で入る。
-3. 図は `src/components/Figure.astro` で包む。番号つきのキャプションと、引用写真なら出典（会社名、ページ名、URL）を渡す。図そのものは `src/components/figures/` にコンポーネントを置くか、`public/images/` の画像を載せる。書き方は `docs/figures.md`。本文だけでは伝わらないときに限る。
+3. 図は `src/components/Figure.astro` で包む。番号つきのキャプションと、写真なら出典（作者、作品名、URL）と、あればライセンスを渡す。図そのものは `src/components/figures/` にコンポーネントを置くか、`public/images/` の画像を載せる。転載できる写真がなく、公式チャンネルに節の内容が写った映像があるときは `src/components/YouTubeFigure.astro` で埋め込む（`youtube-nocookie.com`）。書き方は `docs/figures.md`。本文だけでは伝わらないときに限る。メーカーのページを iframe で埋め込んだり、画像をホットリンクしたりはしない。
 4. 関連する記事があるときは `related:` にスラッグを書く。記事の末尾に出る。メーカーが一つの記事は `maker` を付ける。概要の記事は付けなくてよい。
 5. 下書きのうちは `draft: true`。
 

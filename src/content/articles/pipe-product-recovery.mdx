@@ -10,6 +10,9 @@ related: [nivalis-ice-pigging]
 keywords: [製品回収, ピギング, アイスピギング, 残液, 品種替え, CIP, 押し出し]
 ---
 
+import Figure from '../../components/Figure.astro';
+import YouTubeFigure from '../../components/YouTubeFigure.astro';
+
 品種替えや移送のあと、配管には製品が残ります。多くの工場では、これを水で押し出します。境目で製品と水が混ざるので、その区間は捨てることになります。
 
 残液の扱い方は、大別すると四つあります。水で押す、空気やガスで押す、固形のピグで押す、氷のシャーベットで押す、です。
@@ -34,6 +37,25 @@ keywords: [製品回収, ピギング, アイスピギング, 残液, 品種替�
 
 配管内径より少し大きい栓（ピグ）を入れ、空気、水、次の製品などで押して、残った製品を先へ送ります。入口と出口に、ピグを出し入れする装置が要ります。[^hps-what]
 
+<Figure
+  n={1}
+  frame="media"
+  caption="食品・医薬品向けの、無菌・衛生仕様の固形ピグの一例です。両端のふくらみ（リップ）が管内壁に密着する形で、大きさのちがうものが並んでいます。"
+  source={{ name: "URESH AG", title: "Foto aseptischer hygienischer Molch", url: "https://commons.wikimedia.org/wiki/File:Foto_aseptischer_hygienischer_Molch.jpg" }}
+  license={{ name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" }}
+>
+  <img src="/images/articles/pipe-product-recovery/hygienic-pig.webp" alt="青く滑らかな表面の衛生仕様の固形ピグが、大きさのちがう6個、白い背景に並んでいる" width="1400" height="932" loading="lazy" />
+</Figure>
+
+<YouTubeFigure
+  n={2}
+  videoId="699YihgBY6E"
+  title="How HPS Pigging Systems Work - A Quick Demo"
+  caption="メーカー公式の実演です。衛生仕様のピグが、残った液をタンクへ送り、発射・回収の装置のあいだを自動で往復する流れを見てください。チャンネルは HPS Product Recovery Solutions です。"
+  channel="HPS Product Recovery Solutions"
+  channelUrl="https://www.youtube.com/@HPSProductRecoverySolutions"
+/>
+
 回収率の数字は、メーカーによって「配管を満たした状態から99.5%まで」[^hps-pig]、「最大98%」[^inoxpa]、「99.9%」[^pushkun]と出ています。いずれもメーカーの主張です。タンクや、ピグが通らない枝管まで含めた数字ではありません。HPSは、1.5Dの90度ベンドでもこの回収率を保てる、としています。
 
 向くのは、粘度が高く、捨てると惜しい製品です。INOXPAはチョコレートやジャム、化粧クリームなどを主な用途に挙げています。[^inoxpa]新しいラインか、配管をピグが通る形に直せる既存ライン向きです。
@@ -53,6 +75,15 @@ keywords: [製品回収, ピギング, アイスピギング, 残液, 品種替�
 氷と水のシャーベットを栓のかわりに使う方法です。ポンプでは液体として送れますが、配管の中では固まりのように動き、壁もこすりながら進みます。固形のピグと違い、径が変わったり、曲がったりする配管でも形を変えて通れます。詰まった場合は溶ける、というのが、水道向けにこの技術を出している側の説明です。[^veolia]
 
 ただし、製品回収に限れば、固形のピグを通せる配管では、固形のピグのほうが上だ、とNivalis自身が書いています。向くのは「冷たくて粘度の高い製品」で、熱いラインや、工具で削る必要がある汚れには向かない、ともあります。[^nivalis-faq]食品工場向けの常設機NIV500の数字の読み方は、[氷で配管の中身を押し出す「アイスピギング」を読む](/articles/nivalis-ice-pigging/)に書きました。
+
+<YouTubeFigure
+  n={3}
+  videoId="IJPOtWPbEoQ"
+  title="Mayonnaise demonstration"
+  caption="メーカー公式の実演です。粘度の高い食品（マヨネーズ）を、氷の栓で配管から押し出す様子を見てください。冒頭に別業種の比較図が出ることがあります。配管とタンクの中を見てください。チャンネルは Nivalis-Tech Ice Pigging です。"
+  channel="Nivalis-Tech Ice Pigging"
+  channelUrl="https://www.youtube.com/@Nivalis-Tech"
+/>
 
 日本では、水道管と下水管の洗浄に2011年から使われています。[^icepig]食品・飲料工場向けのNIV500を国内で扱っている会社は、2026年11月時点では見つかりませんでした。海外の水道向けサービスとしては、SUEZもIce Piggingの名前で出しています。[^suez]
 

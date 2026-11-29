@@ -4,25 +4,42 @@ interface Source {
   title?: string;
   url: string;
 }
+interface License {
+  name: string;
+  url: string;
+}
 interface Props {
   n: number;
   caption: string;
   source?: Source;
+  license?: License;
   id?: string;
+  frame?: 'diagram' | 'media';
 }
-const { n, caption, source, id } = Astro.props;
+const { n, caption, source, license, id, frame = 'diagram' } = Astro.props;
 const figId = id ?? `fig-${n}`;
+const frameClass = frame === 'media' ? 'ps-figure-frame ps-figure-frame--media' : 'ps-figure-frame';
 ---
 <figure id={figId} class="not-prose ps-figure my-10 scroll-mt-8">
-  <div class="ps-figure-frame">
+  <div class={frameClass}>
     <slot />
   </div>
   <figcaption class="mt-3 text-[0.8rem] leading-relaxed text-mute">
     <strong class="font-semibold text-ink">図{n}</strong>
     {'　'}{caption}
-    {source && (
+    {(source || license) && (
       <span class="mt-1.5 block text-[0.75rem]">
-        出典: <a href={source.url} rel="noopener">{source.name}{source.title ? `「${source.title}」` : ''}</a>
+        {source && (
+          <>
+            出典: <a href={source.url} rel="noopener">{source.name}{source.title ? `「${source.title}」` : ''}</a>
+          </>
+        )}
+        {source && license && '　'}
+        {license && (
+          <>
+            ライセンス: <a href={license.url} rel="noopener">{license.name}</a>
+          </>
+        )}
       </span>
     )}
   </figcaption>
