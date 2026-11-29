@@ -6,23 +6,53 @@ import { getCollection } from 'astro:content';
 import { SITE, STEPS, KINDS } from '../data/site';
 const articles = (await getCollection('articles', (a) => !a.data.draft)).sort((a, b) => +b.data.published - +a.data.published);
 const counts = Object.fromEntries(STEPS.map((s) => [s.slug, articles.filter((a) => a.data.step === s.slug).length]));
+const kindCounts = Object.fromEntries(KINDS.map((k) => [k.slug, articles.filter((a) => a.data.kind === k.slug).length]));
 const org = { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, url: `${SITE.url}/`, logo: `${SITE.url}/logo.png`, sameAs: [SITE.xUrl] };
 const jsonLd = [{ '@context': 'https://schema.org', '@graph': [org, { '@type': 'WebSite', '@id': `${SITE.url}/#site`, url: `${SITE.url}/`, name: SITE.name, inLanguage: 'ja', description: SITE.description, publisher: { '@id': `${SITE.url}/#org` } }] }];
 ---
 <Base jsonLd={jsonLd}>
   <div class="mx-auto max-w-[1040px]">
-    <section class="border-t border-ink pt-10 pb-12 sm:pt-14 sm:pb-16">
+    <section class="border-t border-ink pt-10 pb-10 sm:pt-14 sm:pb-12">
       <h1 class="max-w-[22em] font-serif text-[1.55rem] leading-[1.6] font-semibold tracking-wide sm:text-[2rem]">{SITE.tagline}</h1>
       <ProcessMap counts={counts} />
-      <nav aria-label="記事の種類" class="mt-5">
-        <ul class="flex flex-wrap gap-x-6 gap-y-2 text-[0.88rem]">
-          {KINDS.map((k) => <li><a href={`/kind/${k.slug}/`} class="text-mute no-underline hover:text-ink">{k.name}</a></li>)}
-        </ul>
-      </nav>
     </section>
     <section aria-labelledby="latest">
-      <h2 id="latest" class="mb-4 text-[0.78rem] tracking-[0.2em] text-mute">新しい記事</h2>
-      <ArticleList items={articles} />
+      <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <h2 id="latest" class="text-[0.78rem] tracking-[0.2em] text-mute">新しい記事</h2>
+        <div class="ps-filter-bar" role="group" aria-label="記事の種類で絞り込む">
+          <button type="button" class="ps-filter-chip is-active" data-filter="all" aria-pressed="true">
+            すべて <span class="ps-filter-n">{articles.length}</span>
+          </button>
+          {KINDS.map((k) => (
+            <button type="button" class="ps-filter-chip" data-filter={k.slug} aria-pressed="false">
+              {k.name} <span class="ps-filter-n">{kindCounts[k.slug] ?? 0}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+      <div id="ps-home-list">
+        <ArticleList items={articles} />
+      </div>
     </section>
   </div>
+  <script is:inline>
+    (() => {
+      const chips = document.querySelectorAll('.ps-filter-chip');
+      const items = document.querySelectorAll('#ps-home-list li[data-kind]');
+      if (!chips.length || !items.length) return;
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const f = chip.getAttribute('data-filter');
+          chips.forEach((c) => {
+            const active = c === chip;
+            c.classList.toggle('is-active', active);
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          items.forEach((li) => {
+            li.hidden = f !== 'all' && li.getAttribute('data-kind') !== f;
+          });
+        });
+      });
+    })();
+  </script>
 </Base>

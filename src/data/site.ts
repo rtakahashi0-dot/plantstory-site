@@ -12,6 +12,7 @@ export const SITE = {
 };
 
 export const STEPS = [
+  { slug: 'handling', name: '原料投入', note: '粉・液の受入れ、計量、供給、搬送の工程' },
   { slug: 'dissolving', name: '溶解', note: '粉や液、炭酸ガスを溶かし込む工程' },
   { slug: 'deaeration', name: '脱気', note: '水や製品から酸素を抜く工程' },
   { slug: 'homogenizing', name: '均質化', note: '油滴や粒子を細かくそろえる工程' },
@@ -25,8 +26,8 @@ export const stepName = (s?: string) => (s ? (STEPS.find((x) => x.slug === s)?.n
 // maker: 特定の海外メーカーの装置・技術を一次資料から読む。
 // survey: 方式やメーカーを比べ、選び方を整理する。
 export const KINDS = [
-  { slug: 'survey', name: '方式の整理', note: '既存のやり方とメーカーを比べ、選び方をまとめた記事' },
-  { slug: 'maker', name: '海外の技術', note: '海外メーカーの装置や技術を、一次資料から読む記事' },
+  { slug: 'survey', name: '比較・選び方', note: '既存のやり方とメーカーを比べ、選び方をまとめた記事' },
+  { slug: 'maker', name: '装置・メーカー紹介', note: '海外メーカーの装置や技術を、一次資料から読む記事' },
 ] as const;
 
 export type KindSlug = (typeof KINDS)[number]['slug'];

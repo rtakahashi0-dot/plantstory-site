@@ -10,7 +10,7 @@ const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart
 ) : (
   <ol class="divide-y divide-rule border-t border-rule">
     {items.map((a) => (
-      <li class="py-6 sm:py-7">
+      <li class="py-6 sm:py-7" data-kind={a.data.kind}>
         <article class="flex items-start gap-4 sm:gap-6">
           {a.data.thumb && (
             <a href={`/articles/${a.id}/`} class="shrink-0 no-underline" tabindex="-1" aria-hidden="true">
