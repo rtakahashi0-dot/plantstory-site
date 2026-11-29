@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'plantstory',
   url: 'https://plantstory.net',
-  tagline: '海外の食品・飲料の製造技術を、工場の目線で読む。',
+  tagline: '海外の食品・飲料の製造技術の“今”と“これから”',
   description: '海外の食品・飲料の製造技術を、日本語でまとめています。個人運営です。',
   xHandle: 'plantstorynet',
   xUrl: 'https://x.com/plantstorynet',
