@@ -191,6 +191,26 @@ h1, h2, h3 { word-break: auto-phrase; text-wrap: balance; }
   line-height: 1.6;
 }
 
+.ps-new-breakdown .ps-new-row {
+  grid-template-columns: 12.2em 1fr;
+}
+@media (max-width: 519px) {
+  .ps-new-breakdown .ps-new-row { grid-template-columns: 1fr; }
+}
+.ps-bar-core,
+.ps-bar-other {
+  display: block;
+  height: 100%;
+  min-width: 0;
+}
+
+.ps-new-breakdown .ps-bar-label small {
+  word-break: keep-all;
+  line-break: strict;
+}
+.ps-bar-core { background: #2f5d62; }
+.ps-bar-other { background: #d4cbb8; }
+
 /* 開催周期の点列 */
 .ps-tl { margin-top: 0.3rem; }
 .ps-tl-grid {

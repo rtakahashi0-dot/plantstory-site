@@ -1,0 +1,57 @@
+---
+const rows = [
+  {
+    label: 'コアなプロセス機械',
+    sub: 'うち飲料・乳製品は1社',
+    n: 24,
+    core: true,
+  },
+  { label: '衛生・環境', n: 23 },
+  { label: '設備機器・部品', n: 20 },
+  { label: '包装・充填', n: 14 },
+  { label: 'スタートアップゾーン', sub: 'すべて1ブース', n: 12 },
+  { label: '計測・検査', n: 11 },
+  { label: 'ロボット・IT', n: 9 },
+  { label: '保管・搬送・鮮度', n: 9 },
+  { label: '情報・団体・その他', n: 1 },
+];
+const total = 123;
+const max = Math.max(...rows.map((r) => r.n));
+const pct = (n: number) => ((n / total) * 100).toFixed(1);
+---
+<div class="ps-chart ps-new-breakdown">
+  <p class="ps-chart-title">公式の新規123社のうち、コアなプロセスは24社</p>
+  <p class="ps-chart-legend">
+    <span><i class="ps-swatch ps-swatch-cont"></i>原料処理・製造加工・飲料・乳製品</span>
+    <span><i class="ps-swatch ps-swatch-new"></i>その他の分野</span>
+  </p>
+
+  {rows.map((r) => (
+    <div class="ps-bar-row ps-new-row">
+      <div class="ps-bar-label">
+        {r.label}
+        {r.sub && <small>{r.sub}</small>}
+      </div>
+      <div class="ps-bar-wrap">
+        <div
+          class="ps-bar-track"
+          role="img"
+          aria-label={`${r.label} ${r.n}社、新規123社の${pct(r.n)}%`}
+        >
+          <span
+            class={r.core ? 'ps-bar-core' : 'ps-bar-other'}
+            style={`width:${(r.n / max) * 100}%`}
+          ></span>
+        </div>
+        <span class="ps-bar-out">{r.n}社</span>
+      </div>
+    </div>
+  ))}
+
+  <p class="ps-chart-callout">
+    24社は、新規123社の19.5%です。2025年の出展1,007社で見ると、約2.4%です。飲料・乳製品は、そのうち1社です。
+  </p>
+  <p class="ps-chart-note">
+    FOOMA JAPAN 2025年の分野別出展社一覧（2025年4月3日時点。5月20日改訂版も「新規出展」は123件）に付いたフラグです。分野は主催者の分類を、分析用に集約しています。台湾の協会1社は、公式PDFでは麺類欄にあり、ここでは情報・団体に置いています。「新規」の定義（初出展か、前年非出展か）は公式に未記載です。確認は2026年11月29日です。
+  </p>
+</div>
