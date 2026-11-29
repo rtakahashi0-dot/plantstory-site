@@ -4,7 +4,7 @@
 
 ## 現在の状態
 - サイトの骨組みと、1本目の記事（`src/content/articles/nivalis-ice-pigging.md`）はできています。Astroで作り直し、ビルドと検証（`npm run check`）は通っています。
-- ドメイン：`plantstory.jp` は、JPRSのWHOISで「該当するデータがありません」、DNSも存在せず（2026-11-29確認）。**未登録に見えますが、取得できるかは申し込みの画面で最終確認になります。**
+- ドメイン：`plantstory.net` は、JPRSのWHOISで「該当するデータがありません」、DNSも存在せず（2026-11-29確認）。**未登録に見えますが、取得できるかは申し込みの画面で最終確認になります。**
   `plantstory.net` も未登録（Verisignの登録情報が「なし」、DNSなし）。`plantstory.com` は他者が登録済み（売り物として駐車されているように見えます）。
 - git：この `plantstory-site/` フォルダでリポジトリ化済み。GitHubへのpushはしていません。
 
@@ -24,12 +24,12 @@
    - **ムームードメイン**：`.jp` の初年度770円と表示（価格表）。更新は年3,344円（調整費を含むと表示）。ただし比較サイトは調整費込みで更新4,196円としており、表示が食い違うので、申し込み画面の合計を確認。
    - 迷ったらXServerドメインが、取得・更新とも安く、追加費用の心配が少ない。
 7. 申し込みのとき、次を選ぶ：**Whois情報公開代行（あり）**、**自動更新（あり）**。住所・電話番号が公開されるのを避けるため。
-8. 取れたら、`plantstory.jp` が自分の名義で登録されたことを https://whois.jprs.jp/ で確認する。
+8. 取れたら、`plantstory.net` が自分の名義で登録されたことを https://whois.jprs.jp/ で確認する。
 9. 取れなかった場合は `.net` にする。`src/data/site.ts` の `url` と `astro.config.mjs` の `site` を `https://plantstory.net` にしてビルドし直す（→私）。
 
 ## D. Cloudflare と GitHub
 10. **Cloudflareの無料アカウントを作る。**
-11. Cloudflareで「サイトを追加」→ `plantstory.jp` → 無料プラン。表示された**ネームサーバー2つ**を、ドメインを取ったレジストラの管理画面に設定する（反映まで数分〜数時間）。
+11. Cloudflareで「サイトを追加」→ `plantstory.net` → 無料プラン。表示された**ネームサーバー2つ**を、ドメインを取ったレジストラの管理画面に設定する（反映まで数分〜数時間）。
 12. **GitHubにリポジトリを作る**（非公開でも可）。`plantstory-site/` を push する。
     ```
     git remote add origin git@github.com:<ユーザー名>/plantstory-site.git
@@ -39,22 +39,22 @@
 13. Cloudflare → Workers & Pages → Create → Pages → Connect to Git → このリポジトリ。
     設定は Framework preset＝Astro、Build command＝`npm run build`、Build output directory＝`dist`。環境変数 `NODE_VERSION`＝`22`。
 14. デプロイが終わったら、`〇〇.pages.dev` で表示を確認する。
-15. Pagesのプロジェクト → Custom domains → `plantstory.jp` を追加。`www.plantstory.jp` も追加し、`www` から `plantstory.jp` へ転送する設定を入れる。
+15. Pagesのプロジェクト → Custom domains → `plantstory.net` を追加。`www.plantstory.net` も追加し、`www` から `plantstory.net` へ転送する設定を入れる。
 
 ## E. AIの巡回を止めない設定（重要）
 16. Cloudflareの Security 設定で、**AIボットのブロック（AI Crawl Control／Block AI bots 系の項目）を許可にする。**「Managed robots.txt」が有効なら無効にする。
 17. 確認する：
     ```
-    curl -s https://plantstory.jp/robots.txt        # GPTBot などが Allow になっている
-    curl -sI -A "GPTBot" https://plantstory.jp/     # 200 が返る（403 なら止まっている）
-    curl -sI -A "ClaudeBot" https://plantstory.jp/
-    curl -sI -A "PerplexityBot" https://plantstory.jp/
+    curl -s https://plantstory.net/robots.txt        # GPTBot などが Allow になっている
+    curl -sI -A "GPTBot" https://plantstory.net/     # 200 が返る（403 なら止まっている）
+    curl -sI -A "ClaudeBot" https://plantstory.net/
+    curl -sI -A "PerplexityBot" https://plantstory.net/
     ```
     結果を貼ってくれれば、見ます（→私）。
 
 ## F. 公開したあと
 18. 記事のページ、`/sitemap-index.xml`、`/llms.txt`、問い合わせフォームの送信（テスト送信して届くか）を確認する。
-19. Google Search Console に `plantstory.jp` を登録し、`sitemap-index.xml` を送る。Bing Webmaster Tools も同様。
+19. Google Search Console に `plantstory.net` を登録し、`sitemap-index.xml` を送る。Bing Webmaster Tools も同様。
 20. **Xのハンドルを `@plantstory_jp` に変える。** プロフィールを `docs/x-profile-draft.md` の下書きで設定し、最初の投稿をする（文面は同じファイル）。
 21. 1週間後と1か月後に、ChatGPT・Perplexity・Geminiに、記事の内容に関する質問（例：「アイスピギングで製品はどれくらい回収できる？」）を聞いて、引用されるか記録する（→私：聞いた結果を貼ってくれれば整理します）。
 

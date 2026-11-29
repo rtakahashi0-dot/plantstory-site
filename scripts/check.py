@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 DIST = Path(__file__).resolve().parent.parent / "dist"
-BASE = "https://plantstory.jp"
+BASE = "https://plantstory.net"
 VOID = {"meta", "link", "input", "br", "hr", "img", "source", "path", "circle", "rect", "line", "stop"}
 errors = []
 

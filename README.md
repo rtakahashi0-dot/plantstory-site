@@ -1,6 +1,6 @@
 # plantstory
 
-海外の食品・飲料の製造技術を、日本語でまとめる個人サイト（https://plantstory.jp）。
+海外の食品・飲料の製造技術を、日本語でまとめる個人サイト（https://plantstory.net）。
 
 - 方式：Astro（静的出力）＋ Tailwind CSS v4 ＋ @tailwindcss/typography。フォントは Source Serif 4 と Noto Serif JP（fontsource、見出しのみ）。
 - 公開先：Cloudflare Pages（ビルドすると `dist/` ができ、それを配信）。
@@ -48,8 +48,8 @@ npm run build && npm run check   # 生成と検証
 
 公開後の確認：
 ```
-curl -s https://plantstory.jp/robots.txt
-curl -sI -A "GPTBot" https://plantstory.jp/     # 200 ならOK、403 ならブロックされている
+curl -s https://plantstory.net/robots.txt
+curl -sI -A "GPTBot" https://plantstory.net/     # 200 ならOK、403 ならブロックされている
 ```
 
 詳しい手順は `docs/launch-checklist.md`。
