@@ -21,3 +21,13 @@ export const STEPS = [
 
 export type StepSlug = (typeof STEPS)[number]['slug'];
 export const stepName = (s: string) => STEPS.find((x) => x.slug === s)?.name ?? s;
+
+// maker: 特定の海外メーカーの装置・技術を一次資料から読む。
+// survey: 方式やメーカーを比べ、選び方を整理する。
+export const KINDS = [
+  { slug: 'survey', name: '方式の整理', note: '既存のやり方とメーカーを比べ、選び方をまとめた記事' },
+  { slug: 'maker', name: '海外の技術', note: '海外メーカーの装置や技術を、一次資料から読む記事' },
+] as const;
+
+export type KindSlug = (typeof KINDS)[number]['slug'];
+export const kindName = (s: string) => KINDS.find((x) => x.slug === s)?.name ?? s;

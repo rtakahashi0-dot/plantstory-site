@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import RelatedArticles from '../../components/RelatedArticles.astro';
 import { getCollection, render } from 'astro:content';
-import { SITE, stepName } from '../../data/site';
+import { SITE, kindName, stepName } from '../../data/site';
 
 export async function getStaticPaths() {
   const items = await getCollection('articles', (a) => !a.data.draft);
@@ -26,20 +26,23 @@ const jsonLd = [
   {
     '@context': 'https://schema.org', '@type': 'TechArticle', headline: d.title, description: d.description,
     inLanguage: 'ja', datePublished: iso(d.published), dateModified: iso(d.updated), url, mainEntityOfPage: url,
-    author, publisher, articleSection: stepName(d.step), keywords: d.keywords.join(', '),
+    author, publisher, articleSection: `${kindName(d.kind)} · ${stepName(d.step)}`, keywords: d.keywords.join(', '),
     citation: citations,
     ...(d.maker ? { about: { '@type': 'Organization', name: d.maker.name, url: d.maker.url } } : {}),
   },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'plantstory', item: `${SITE.url}/` },
-    { '@type': 'ListItem', position: 2, name: stepName(d.step), item: `${SITE.url}/process/${d.step}/` },
-    { '@type': 'ListItem', position: 3, name: d.title, item: url }] },
+    { '@type': 'ListItem', position: 2, name: kindName(d.kind), item: `${SITE.url}/kind/${d.kind}/` },
+    { '@type': 'ListItem', position: 3, name: stepName(d.step), item: `${SITE.url}/process/${d.step}/` },
+    { '@type': 'ListItem', position: 4, name: d.title, item: url }] },
 ];
 ---
 <Base title={d.title} description={d.description} jsonLd={jsonLd} ogType="article">
   <article class="mx-auto max-w-[680px]">
     <header class="border-t border-ink pt-8">
       <p class="text-[0.78rem] tracking-[0.15em] text-mute">
+        <a href={`/kind/${d.kind}/`} class="no-underline hover:text-ink">{kindName(d.kind)}</a>
+        <span class="mx-2">·</span>
         <a href={`/process/${d.step}/`} class="no-underline hover:text-ink">{stepName(d.step)}</a>
         {d.maker && (
           <><span class="mx-2">·</span><a href={d.maker.url} rel="noopener" class="no-underline hover:text-ink">{d.maker.name}（{d.maker.country}）</a></>

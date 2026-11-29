@@ -1,8 +1,8 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { stepName } from '../data/site';
-interface Props { items: CollectionEntry<'articles'>[]; empty?: string }
-const { items, empty = 'まだ記事はありません。' } = Astro.props;
+import { kindName, stepName } from '../data/site';
+interface Props { items: CollectionEntry<'articles'>[]; empty?: string; hideKind?: boolean }
+const { items, empty = 'まだ記事はありません。', hideKind = false } = Astro.props;
 const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
 ---
 {items.length === 0 ? (
@@ -13,6 +13,12 @@ const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart
       <li class="py-7">
         <article>
           <p class="mb-2 text-[0.75rem] tracking-wider text-mute">
+            {!hideKind && (
+              <>
+                <a href={`/kind/${a.data.kind}/`} class="no-underline hover:text-ink">{kindName(a.data.kind)}</a>
+                <span class="mx-2">·</span>
+              </>
+            )}
             <a href={`/process/${a.data.step}/`} class="no-underline hover:text-ink">{stepName(a.data.step)}</a>
             <span class="mx-2">·</span>
             <time datetime={a.data.published.toISOString().slice(0, 10)}>{fmt(a.data.published)}</time>

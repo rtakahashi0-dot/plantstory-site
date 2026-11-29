@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { kindName } from '../data/site';
 interface Props { items: CollectionEntry<'articles'>[] }
 const { items } = Astro.props;
 ---
@@ -9,6 +10,9 @@ const { items } = Astro.props;
     <ul class="mt-4 space-y-4">
       {items.map((a) => (
         <li>
+          <p class="mb-1 text-[0.75rem] tracking-wider text-mute">
+            <a href={`/kind/${a.data.kind}/`} class="no-underline hover:text-ink">{kindName(a.data.kind)}</a>
+          </p>
           <a href={`/articles/${a.id}/`} class="font-serif text-[1.05rem] font-semibold text-ink no-underline hover:text-accent">{a.data.title}</a>
           <p class="mt-1 text-[0.88rem] leading-relaxed text-mute">{a.data.dek}</p>
         </li>

@@ -2,15 +2,27 @@
 import Base from '../../layouts/Base.astro';
 import ArticleList from '../../components/ArticleList.astro';
 import { getCollection } from 'astro:content';
-import { SITE } from '../../data/site';
-const articles = (await getCollection('articles', (a) => !a.data.draft)).sort((a, b) => +b.data.published - +a.data.published);
+import { SITE, KINDS } from '../../data/site';
+const all = (await getCollection('articles', (a) => !a.data.draft)).sort((a, b) => +b.data.published - +a.data.published);
+const byKind = KINDS.map((k) => ({ kind: k, items: all.filter((a) => a.data.kind === k.slug) }));
 const jsonLd = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
   { '@type': 'ListItem', position: 1, name: 'plantstory', item: `${SITE.url}/` },
   { '@type': 'ListItem', position: 2, name: '記事', item: `${SITE.url}/articles/` }] }];
 ---
-<Base title="記事" description="plantstory の記事一覧です。" jsonLd={jsonLd}>
+<Base title="記事" description="plantstory の記事一覧です。方式の整理と、海外の技術に分けています。" jsonLd={jsonLd}>
   <div class="mx-auto max-w-[680px]">
     <h1 class="border-t border-ink pt-8 pb-4 font-serif text-[1.5rem] font-semibold tracking-wide">記事</h1>
-    <ArticleList items={articles} />
+    <p class="mb-10 text-[0.95rem] leading-[1.9] text-mute">
+      記事は二つに分けています。<a href="/kind/survey/" class="text-accent">方式の整理</a>は、既存のやり方を比べて選ぶためのもの。<a href="/kind/maker/" class="text-accent">海外の技術</a>は、特定のメーカーの装置を一次資料から読むものです。
+    </p>
+    {byKind.map(({ kind, items }) => (
+      <section aria-labelledby={`kind-${kind.slug}`} class="mb-14">
+        <h2 id={`kind-${kind.slug}`} class="font-serif text-[1.2rem] font-semibold tracking-wide">
+          <a href={`/kind/${kind.slug}/`} class="text-ink no-underline hover:text-accent">{kind.name}</a>
+        </h2>
+        <p class="mt-1 mb-4 text-[0.88rem] text-mute">{kind.note}</p>
+        <ArticleList items={items} hideKind />
+      </section>
+    ))}
   </div>
 </Base>

@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleList from '../../components/ArticleList.astro';
+import { getCollection } from 'astro:content';
+import { SITE, KINDS, type KindSlug } from '../../data/site';
+export function getStaticPaths() { return KINDS.map((k) => ({ params: { kind: k.slug }, props: { kind: k } })); }
+const { kind } = Astro.props;
+const articles = (await getCollection('articles', (a) => !a.data.draft && a.data.kind === kind.slug as KindSlug)).sort((a, b) => +b.data.published - +a.data.published);
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: kind.name, description: kind.note, url: `${SITE.url}/kind/${kind.slug}/`, inLanguage: 'ja' },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'plantstory', item: `${SITE.url}/` },
+    { '@type': 'ListItem', position: 2, name: '記事', item: `${SITE.url}/articles/` },
+    { '@type': 'ListItem', position: 3, name: kind.name, item: `${SITE.url}/kind/${kind.slug}/` }] },
+];
+---
+<Base title={kind.name} description={kind.note} jsonLd={jsonLd}>
+  <div class="mx-auto max-w-[680px]">
+    <p class="border-t border-ink pt-8 text-[0.78rem] tracking-[0.2em] text-mute"><a href="/articles/" class="no-underline hover:text-ink">記事</a></p>
+    <h1 class="mt-1 font-serif text-[1.6rem] font-semibold tracking-wide">{kind.name}</h1>
+    <p class="mt-1 mb-8 text-[0.92rem] text-mute">{kind.note}</p>
+    <ArticleList items={articles} hideKind empty="この種類の記事は、まだありません。" />
+  </div>
+</Base>
