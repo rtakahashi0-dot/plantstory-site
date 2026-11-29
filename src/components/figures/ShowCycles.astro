@@ -1,0 +1,63 @@
+---
+const years = [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029];
+type Mark = 'y' | 'n' | 'c';
+interface Row { name: string; cycle: string; marks: Record<number, Mark> }
+const rows: Row[] = [
+  { name: 'FOOMA', cycle: '毎年', marks: { 2016:'y',2017:'y',2018:'y',2019:'y',2020:'c',2021:'y',2022:'y',2023:'y',2024:'y',2025:'y',2026:'y' } },
+  { name: 'ドリンクJ', cycle: '毎年', marks: { 2016:'y',2017:'y',2018:'y',2019:'y',2020:'y',2021:'y',2022:'y',2023:'y',2024:'y',2025:'y',2026:'y' } },
+  { name: 'J.PACK', cycle: '隔年', marks: { 2017:'y',2019:'y',2022:'y',2023:'y',2025:'y',2027:'y' } },
+  { name: 'PACK EXPO', cycle: '2年', marks: { 2016:'y',2018:'y',2022:'y',2024:'y',2026:'y' } },
+  { name: 'Anuga FT', cycle: '3年', marks: { 2018:'y',2022:'y',2024:'y',2027:'y' } },
+  { name: 'interpack', cycle: '3年', marks: { 2017:'y',2023:'y',2026:'y',2029:'y' } },
+  { name: 'drinktec', cycle: '4年', marks: { 2017:'y',2022:'y',2025:'y',2028:'y' } },
+];
+// Anuga 2015 is before the window; mention in note. interpack 2014 too.
+const intl = [
+  { name: 'drinktec 2025', sub: '出展・FKM', value: 71.3, unit: '71.3%' },
+  { name: 'interpack 2026', sub: '来場・主催者公式', value: 75, unit: '75%' },
+  { name: 'Anuga FoodTec 2024', sub: '出展・FKM', value: 62.0, unit: '62.0%' },
+  { name: 'JAPAN PACK 2025', sub: '小間・公式', value: 4.6, unit: '4.6%' },
+];
+---
+<div class="ps-chart">
+  <p class="ps-chart-title">日本の総合展は毎年、欧州のプロセス本命展は3〜4年おき</p>
+
+  <div class="ps-tl">
+    <div class="ps-tl-grid" role="img" aria-label="2016年から2029年までの開催年。FOOMAとドリンクジャパンは毎年、JAPAN PACKは隔年、PACK EXPO Internationalは2年、Anuga FoodTecとinterpackは3年、drinktecは4年。FOOMAの2020年は中止。">
+      <span></span>
+      <span></span>
+      {years.map((y) => (
+        <span class="ps-tl-head">{y % 2 === 0 ? String(y).slice(2) : ''}</span>
+      ))}
+      {rows.map((row) => (
+        <>
+          <span class="ps-tl-name">{row.name}</span>
+          <span class="ps-tl-cycle">{row.cycle}</span>
+          {years.map((y) => {
+            const m = row.marks[y] ?? 'n';
+            if (m === 'y') return <span class="ps-dot" title={`${row.name} ${y}`}></span>;
+            if (m === 'c') return <span class="ps-dot-cancel" title={`${row.name} ${y}（中止）`}></span>;
+            return <span class="ps-dot-none"></span>;
+          })}
+        </>
+      ))}
+    </div>
+  </div>
+  <p class="ps-chart-note">年号は西暦の下二桁です。塗りつぶしが開催、FOOMA 2020年の白丸は中止。FOOMAはFOOMA JAPAN、J.PACKはJAPAN PACK、ドリンクJはドリンクジャパン、Anuga FTはAnuga FoodTec、PACK EXPOはシカゴのInternational（偶数年）。JAPAN PACKの2021年は2022年2月へ延期。Anuga FoodTecの2015年、interpackの2014年はこの図の左外です。</p>
+
+  <p class="ps-chart-section" style="margin-top:1.15rem">海外勢の比率（公式に出ている数字だけ）</p>
+  {intl.map((r) => (
+    <div class="ps-intl-row">
+      <div class="ps-intl-label">{r.name}<small>{r.sub}</small></div>
+      <div class="ps-intl-track" role="img" aria-label={`${r.name} ${r.sub} ${r.unit}`}>
+        <div class="ps-intl-fill" style={`width:${r.value}%`}></div>
+      </div>
+      <div class="ps-intl-val">{r.unit}</div>
+    </div>
+  ))}
+  <div class="ps-intl-row">
+    <div class="ps-intl-label">FOOMA JAPAN<small>出展の海外比率</small></div>
+    <p class="ps-intl-na">公式には未公表。名簿から厚く見ても1割未満、という見込みにとどめます。</p>
+  </div>
+  <p class="ps-chart-note">drinktec 2025年の出展71.3%は、FKMの国外789社／全1,107社。主催者発表の出展は1,117社で、定義の差がありえます。Anuga FoodTec 2024年の62.0%はFKMの国外804社／全1,297社。interpack 2026年の来場75%は主催者公式（FKM 2026年報は、確認した時点で未刊）。JAPAN PACK 2025年の海外は、小間4.6%、社数では10.5%です。PACK EXPO Internationalの国際比率は、確認した公式プレスに絶対値がありません。</p>
+</div>

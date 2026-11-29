@@ -1,0 +1,60 @@
+---
+const fooma = [
+  { year: '2018', kind: '社数', cont: 93.9, neu: 6.1, note: '開催前公式' },
+  { year: '2019', kind: '社数', cont: 93.7, neu: 6.3, note: '開幕公式' },
+  { year: '2024', kind: '社数', cont: 88.0, neu: 12.0 },
+  { year: '2024', kind: '面積', cont: 95.2, neu: 4.8 },
+  { year: '2025', kind: '社数', cont: 87.8, neu: 12.2 },
+  { year: '2025', kind: '面積', cont: 95.3, neu: 4.7 },
+  { year: '2026', kind: '社数', cont: 87.7, neu: 12.3 },
+  { year: '2026', kind: '面積', cont: 95.2, neu: 4.8 },
+];
+const pack = [
+  { year: '2023', kind: '社数', cont: 65.5, neu: 34.5 },
+  { year: '2023', kind: '小間', cont: 89.8, neu: 10.2 },
+  { year: '2025', kind: '社数', cont: 53.6, neu: 46.4 },
+  { year: '2025', kind: '小間', cont: 79.8, neu: 20.2 },
+];
+const pct = (n: number) => n.toFixed(1);
+---
+<div class="ps-chart">
+  <p class="ps-chart-title">会場の床の8〜9割は、継続出展の社が占める</p>
+  <p class="ps-chart-legend">
+    <span><i class="ps-swatch ps-swatch-cont"></i>継続</span>
+    <span><i class="ps-swatch ps-swatch-new"></i>新規（右端の数字）</span>
+  </p>
+
+  <p class="ps-chart-section">FOOMA JAPAN（公式の「新規」）</p>
+  {fooma.map((r) => (
+    <div class="ps-bar-row">
+      <div class="ps-bar-label">
+        {r.year}　{r.kind}
+        {r.note && <small>{r.note}</small>}
+      </div>
+      <div class="ps-bar-wrap">
+        <div class="ps-bar-track" role="img" aria-label={`${r.year}年 ${r.kind}、継続${pct(r.cont)}%、新規${pct(r.neu)}%`}>
+          <span class="ps-bar-cont" style={`width:${r.cont}%`}>{pct(r.cont)}%</span>
+          <span class="ps-bar-new" style={`width:${r.neu}%`}></span>
+        </div>
+        <span class="ps-bar-out">{pct(r.neu)}%</span>
+      </div>
+    </div>
+  ))}
+
+  <p class="ps-chart-section">JAPAN PACK（公式の新規／継続）</p>
+  {pack.map((r) => (
+    <div class="ps-bar-row">
+      <div class="ps-bar-label">{r.year}　{r.kind}</div>
+      <div class="ps-bar-wrap">
+        <div class="ps-bar-track" role="img" aria-label={`${r.year}年 ${r.kind}、継続${pct(r.cont)}%、新規${pct(r.neu)}%`}>
+          <span class="ps-bar-cont" style={`width:${r.cont}%`}>{pct(r.cont)}%</span>
+          <span class="ps-bar-new" style={`width:${r.neu}%`}></span>
+        </div>
+        <span class="ps-bar-out">{pct(r.neu)}%</span>
+      </div>
+    </div>
+  ))}
+
+  <p class="ps-chart-callout">社数だけ見ると、JAPAN PACKの新規はFOOMAより多いです。床（面積・小間）で見ると、どちらも継続が8〜9割を占めます。</p>
+  <p class="ps-chart-note">2018年・2019年のFOOMAは開催前／開幕の公式数字。2024〜2026年は結果報告書。面積の新規は2018年・2019年の公式には出ていません。「新規」の定義（初出展か、前年非出展か）は公式に未記載。2024〜2026年の出展社名簿を突合すると、前年と同じ社は約81%です。</p>
+</div>

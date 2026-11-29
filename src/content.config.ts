@@ -12,7 +12,8 @@ const articles = defineCollection({
     purpose: z.string(),
     // maker: 特定メーカーの装置を読む。survey: 方式を比べて選ぶ。ラベルは site.ts の KINDS。
     kind: z.enum(['maker', 'survey']),
-    step: z.enum(['dissolving', 'deaeration', 'homogenizing', 'sterilization', 'cip']),
+    // 工程に属さない調査記事は省略してよい。
+    step: z.enum(['dissolving', 'deaeration', 'homogenizing', 'sterilization', 'cip']).optional(),
     published: z.coerce.date(),
     updated: z.coerce.date(),
     maker: z.object({ name: z.string(), url: z.string().url(), country: z.string() }).optional(),

@@ -81,3 +81,255 @@ h1, h2, h3 { word-break: auto-phrase; text-wrap: balance; }
   height: 100%;
   border: 0;
 }
+
+/* データ図（展示会記事など）。Figure の紙色の枠の中で使う。 */
+.ps-chart { color: var(--color-ink); }
+.ps-chart-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.08rem;
+  line-height: 1.45;
+  letter-spacing: 0.03em;
+  margin: 0 0 0.85rem;
+  text-wrap: pretty;
+}
+@media (min-width: 640px) {
+  .ps-chart-title { font-size: 1.22rem; }
+}
+.ps-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin: 0 0 0.9rem;
+  font-size: 0.75rem;
+  color: var(--color-mute);
+}
+.ps-swatch {
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.35rem;
+  vertical-align: -0.05rem;
+}
+.ps-swatch-cont { background: #2f5d62; }
+.ps-swatch-new { background: #d4cbb8; }
+.ps-swatch-on { background: #2f5d62; }
+.ps-swatch-off { background: #ddd6c8; }
+.ps-chart-section {
+  margin: 0.85rem 0 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--color-mute);
+}
+.ps-bar-row {
+  display: grid;
+  grid-template-columns: 8.6em 1fr;
+  gap: 0.2rem 0.7rem;
+  align-items: center;
+  margin: 0.32rem 0;
+}
+@media (max-width: 519px) {
+  .ps-bar-row {
+    grid-template-columns: 1fr;
+    gap: 0.18rem;
+    margin: 0.55rem 0 0.15rem;
+  }
+}
+.ps-bar-label {
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--color-ink);
+}
+.ps-bar-label small {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--color-mute);
+}
+.ps-bar-wrap {
+  display: grid;
+  grid-template-columns: 1fr 3.1em;
+  gap: 0.4rem;
+  align-items: center;
+}
+.ps-bar-track {
+  display: flex;
+  height: 1.42rem;
+  min-width: 0;
+  overflow: hidden;
+}
+.ps-bar-cont {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background: #2f5d62;
+  color: #f4f0e8;
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  padding: 0 0.4rem 0 0.2rem;
+  line-height: 1;
+}
+.ps-bar-new { background: #d4cbb8; }
+.ps-bar-out {
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-mute);
+  text-align: right;
+}
+.ps-chart-note {
+  margin: 0.9rem 0 0;
+  font-size: 0.7rem;
+  line-height: 1.65;
+  color: var(--color-mute);
+}
+.ps-chart-callout {
+  margin: 0.65rem 0 0.2rem;
+  padding: 0.45rem 0 0.2rem;
+  border-top: 1px solid var(--color-rule);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* 開催周期の点列 */
+.ps-tl { margin-top: 0.3rem; }
+.ps-tl-grid {
+  display: grid;
+  grid-template-columns: 7.4em 2.2em repeat(14, minmax(0, 1fr));
+  gap: 0.18rem 0.08rem;
+  align-items: center;
+  font-size: 0.72rem;
+}
+.ps-tl-head {
+  color: var(--color-mute);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.62rem;
+  letter-spacing: -0.02em;
+  padding-bottom: 0.2rem;
+  line-height: 1.1;
+}
+.ps-tl-name { font-size: 0.74rem; line-height: 1.25; }
+.ps-tl-cycle { color: var(--color-mute); font-size: 0.66rem; }
+.ps-dot {
+  display: block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #2f5d62;
+}
+.ps-dot-none {
+  display: block;
+  width: 0.2rem;
+  height: 0.2rem;
+  margin: 0.25rem auto;
+  border-radius: 50%;
+  background: #ddd6c8;
+}
+.ps-dot-cancel {
+  display: block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin: 0 auto;
+  border-radius: 50%;
+  box-sizing: border-box;
+  border: 1.5px solid #2f5d62;
+  background: transparent;
+}
+@media (max-width: 519px) {
+  .ps-tl-grid {
+    grid-template-columns: 6.6em 1.8em repeat(14, minmax(0, 1fr));
+    font-size: 0.64rem;
+    gap: 0.16rem 0.05rem;
+  }
+  .ps-tl-name { font-size: 0.66rem; }
+  .ps-tl-cycle { font-size: 0.6rem; }
+  .ps-tl-head { font-size: 0.52rem; letter-spacing: -0.04em; }
+  .ps-dot, .ps-dot-cancel { width: 0.5rem; height: 0.5rem; }
+}
+
+/* 国際比率 */
+.ps-intl-row {
+  display: grid;
+  grid-template-columns: 9.2em 1fr 4.6em;
+  gap: 0.2rem 0.6rem;
+  align-items: center;
+  margin: 0.38rem 0;
+}
+@media (max-width: 519px) {
+  .ps-intl-row { grid-template-columns: 1fr auto; }
+  .ps-intl-row .ps-intl-label { grid-column: 1 / -1; }
+}
+.ps-intl-label { font-size: 0.78rem; line-height: 1.35; }
+.ps-intl-label small { display: block; font-size: 0.68rem; color: var(--color-mute); }
+.ps-intl-track { height: 1.05rem; background: #ddd6c8; }
+.ps-intl-fill { height: 100%; background: #2f5d62; }
+.ps-intl-val {
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.ps-intl-na {
+  font-size: 0.78rem;
+  color: var(--color-mute);
+  grid-column: 2 / -1;
+}
+
+/* 1056 社の格子。親に縦横比を持たせ、空のます目が潰れないようにする。 */
+.ps-grid-1056 {
+  display: grid;
+  grid-template-columns: repeat(44, minmax(0, 1fr));
+  grid-template-rows: repeat(24, minmax(0, 1fr));
+  gap: 1px;
+  width: 100%;
+  aspect-ratio: 44 / 24;
+  margin: 0.2rem 0 0.7rem;
+  background: #cfc8ba;
+}
+.ps-cell { background: #ddd6c8; min-width: 0; min-height: 0; }
+.ps-cell-on { background: #2f5d62; }
+.ps-grid-caption {
+  font-size: 0.8rem;
+  line-height: 1.65;
+  margin: 0 0 1rem;
+}
+
+/* 指標の並び */
+.ps-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem 1rem;
+  margin-top: 0.2rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--color-rule);
+}
+@media (min-width: 640px) {
+  .ps-stats { grid-template-columns: 1fr 1fr 1fr; }
+}
+.ps-stat-num {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+.ps-stat-lbl {
+  margin-top: 0.2rem;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--color-mute);
+}
+.ps-stat-note {
+  grid-column: 1 / -1;
+  font-size: 0.7rem;
+  line-height: 1.65;
+  color: var(--color-mute);
+  margin: 0;
+}
+
+.ps-figure figcaption, .ps-chart-note, .ps-stat-note, .ps-grid-caption {
+  overflow-wrap: anywhere;
+}

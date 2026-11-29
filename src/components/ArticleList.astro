@@ -19,8 +19,12 @@ const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart
                 <span class="mx-2">·</span>
               </>
             )}
-            <a href={`/process/${a.data.step}/`} class="no-underline hover:text-ink">{stepName(a.data.step)}</a>
-            <span class="mx-2">·</span>
+            {a.data.step && (
+              <>
+                <a href={`/process/${a.data.step}/`} class="no-underline hover:text-ink">{stepName(a.data.step)}</a>
+                <span class="mx-2">·</span>
+              </>
+            )}
             <time datetime={a.data.published.toISOString().slice(0, 10)}>{fmt(a.data.published)}</time>
           </p>
           <h3 class="font-serif text-[1.25rem] leading-snug font-semibold tracking-wide sm:text-[1.4rem]">

@@ -20,7 +20,7 @@ export const STEPS = [
 ] as const;
 
 export type StepSlug = (typeof STEPS)[number]['slug'];
-export const stepName = (s: string) => STEPS.find((x) => x.slug === s)?.name ?? s;
+export const stepName = (s?: string) => (s ? (STEPS.find((x) => x.slug === s)?.name ?? s) : '');
 
 // maker: 特定の海外メーカーの装置・技術を一次資料から読む。
 // survey: 方式やメーカーを比べ、選び方を整理する。
