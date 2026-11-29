@@ -356,10 +356,32 @@ h1, h2, h3 { word-break: auto-phrase; text-wrap: balance; }
 
 /* トップの工程フロー（P&ID風） */
 .ps-pmap { margin-top: 1.85rem; }
-.ps-pmap-desktop { display: none; }
-@media (min-width: 640px) {
-  .ps-pmap-desktop { display: block; }
-  .ps-pmap-mobile { display: none; }
+.ps-pmap-desktop { display: block; }
+.ps-pmap-mobile { display: none; }
+@media (max-width: 639px) {
+  .ps-pmap-board {
+    aspect-ratio: auto;
+    height: 185px;
+    margin-bottom: 1.1rem;
+  }
+  .ps-pmap-node {
+    width: 5.4rem;
+    margin-left: -2.7rem;
+  }
+  .ps-pmap-node-main { top: calc(42.7% - 1.3rem); }
+  .ps-pmap-node-cip { top: calc(80% - 1.3rem); }
+  .ps-pmap-sym,
+  .ps-pmap-sym svg {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+  .ps-pmap-name {
+    font-size: 0.72rem;
+    letter-spacing: 0.02em;
+  }
+  .ps-pmap-count {
+    font-size: 0.62rem;
+  }
 }
 .ps-pmap-board {
   position: relative;
