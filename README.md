@@ -2,7 +2,7 @@
 
 海外の食品・飲料の製造技術を、日本語でまとめる個人サイト（https://plantstory.net）。
 
-- 方式：Astro（静的出力）＋ Tailwind CSS v4 ＋ @tailwindcss/typography。フォントは Source Serif 4 と Noto Serif JP（fontsource、見出しのみ）。
+- 方式：Astro（静的出力）＋ MDX ＋ Tailwind CSS v4 ＋ @tailwindcss/typography。フォントは Source Serif 4 と Noto Serif JP（fontsource、見出しのみ）。
 - 公開先：Cloudflare Pages（ビルドすると `dist/` ができ、それを配信）。
 
 ## 構成
@@ -11,14 +11,14 @@ plantstory-site/
 ├── astro.config.mjs          サイトURL・sitemap・Tailwind
 ├── src/
 │   ├── data/site.ts          サイト名・説明文・Xのアカウント・著者名・フォーム送信先、工程の一覧
-│   ├── content/articles/     記事（Markdown。脚注は [^name] で書く）
-│   ├── components/           記事一覧、記事の図（SVG）
+│   ├── content/articles/     記事（Markdown または MDX。脚注は [^name] で書く）
+│   ├── components/           記事一覧、共通の図（Figure.astro）、記事ごとの図
 │   ├── layouts/Base.astro    共通のhead（OGP・JSON-LD）、ヘッダー、フッター
 │   ├── pages/                トップ、記事、工程、このサイトについて、問い合わせ、robots.txt、llms.txt
 │   └── styles/global.css     色・文字組み
 ├── scripts/check.py          dist/ の検証（HTML・JSON-LD・リンク・robots・sitemap・llms.txt）
 ├── scripts/shots.sh          スクリーンショット（headless Chrome）
-└── docs/                     テーマ案、Xのプロフィール下書き、公開チェックリスト
+└── docs/                     テーマ案、Xのプロフィール下書き、公開チェックリスト、図の書き方
 ```
 
 ## 使い方
@@ -29,9 +29,9 @@ npm run build && npm run check   # 生成と検証
 ```
 
 ## 記事を足す
-1. `src/content/articles/<slug>.md` を作る。先頭の項目（title, dek, description, step, published, updated, maker, keywords）は既存の記事に合わせる。
+1. `src/content/articles/<slug>.md` または `.mdx` を作る。先頭の項目（title, dek, description, step, published, updated, maker, keywords）は既存の記事に合わせる。図を本文の途中に置く記事は MDX にする。
 2. 出典は本文に `[^name]` を置き、末尾に `[^name]: [タイトル](URL)` と書く。JSON-LDの `citation` にも自動で入る。
-3. 図を付けるときは `src/components/` にSVGのコンポーネントを作り、記事のfrontmatterに `figure:` で名前を書く（`src/pages/articles/[slug].astro` の対応表に追加）。
+3. 図は `src/components/Figure.astro` で包む。番号つきのキャプションと、引用写真なら出典（会社名、ページ名、URL）を渡す。図そのものは `src/components/figures/` にコンポーネントを置くか、`public/images/` の画像を載せる。書き方は `docs/figures.md`。
 4. 下書きのうちは `draft: true`。
 
 ## 公開前に決めること

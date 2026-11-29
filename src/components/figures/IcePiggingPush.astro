@@ -1,0 +1,82 @@
+---
+// 水で押し出す場合と、氷で押し出す場合の違い（模式図）。色はサイトの墨・紙・青緑のみ。グラデーションは使わない。
+---
+<svg
+  viewBox="0 0 360 520"
+  role="img"
+  aria-labelledby="push-title push-desc"
+  class="h-auto w-full"
+  font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Sans, sans-serif"
+>
+  <title id="push-title">水で押し出す場合と、氷で押し出す場合の比較</title>
+  <desc id="push-desc">上流は左、出口は右。上段は水で押し出す場合で、水と製品のあいだに長い混ざり区間ができ、その部分は製品に戻せない。下段は氷のシャーベットを栓として入れる場合で、混ざる部分が短く、氷の栓が壁をこすりながら進む。氷の温度はマイナス5度前後。水洗いには毎秒1.5から3.0メートルの流速が要るとメーカーは書いている。</desc>
+  <defs>
+    <pattern id="ip-ice" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#ffffff"></rect>
+      <circle cx="2.5" cy="2.5" r="1.15" fill="#2F5D62" fill-opacity="0.4"></circle>
+      <circle cx="6.2" cy="6" r="0.9" fill="#2F5D62" fill-opacity="0.28"></circle>
+    </pattern>
+    <pattern id="ip-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#E3EEEC"></rect>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#2F5D62" stroke-width="1.15" stroke-opacity="0.4"></line>
+    </pattern>
+  </defs>
+  <style>
+    .t { font-size: 14px; fill: #1c1b19; }
+    .s { font-size: 12px; fill: #6b675f; }
+    .on-teal { font-size: 12px; fill: #fcfbf8; }
+    .pipe { fill: none; stroke: #1c1b19; stroke-width: 1.4; }
+  </style>
+
+  <!-- 上段：水 -->
+  <text x="16" y="22" class="t" font-weight="600">水で押し出す</text>
+  <text x="16" y="42" class="s">上流</text>
+  <text x="344" y="42" class="s" text-anchor="end">出口 →</text>
+
+  <rect x="16" y="54" width="78" height="52" fill="#DCE8E6"></rect>
+  <rect x="94" y="54" width="132" height="52" fill="url(#ip-hatch)"></rect>
+  <rect x="226" y="54" width="118" height="52" fill="#2F5D62"></rect>
+  <line x1="16" y1="54" x2="344" y2="54" class="pipe"></line>
+  <line x1="16" y1="106" x2="344" y2="106" class="pipe"></line>
+  <text x="55" y="85" class="s" text-anchor="middle">水</text>
+  <text x="160" y="85" class="s" text-anchor="middle">混ざった区間</text>
+  <text x="285" y="85" class="on-teal" text-anchor="middle">製品</text>
+
+  <line x1="94" y1="118" x2="226" y2="118" stroke="#6b675f" stroke-width="1"></line>
+  <line x1="94" y1="114" x2="94" y2="122" stroke="#6b675f"></line>
+  <line x1="226" y1="114" x2="226" y2="122" stroke="#6b675f"></line>
+  <text x="160" y="138" class="s" text-anchor="middle">この区間は製品に戻せない</text>
+  <text x="180" y="168" class="s" text-anchor="middle">水洗いには 1.5〜3.0 m/s の</text>
+  <text x="180" y="186" class="s" text-anchor="middle">流速が要る、とメーカーは書く</text>
+
+  <line x1="16" y1="212" x2="344" y2="212" stroke="#e4e0d8"></line>
+
+  <!-- 下段：氷 -->
+  <text x="16" y="242" class="t" font-weight="600">氷のシャーベットで押し出す</text>
+  <text x="16" y="262" class="s">上流</text>
+  <text x="344" y="262" class="s" text-anchor="end">出口 →</text>
+
+  <rect x="16" y="274" width="70" height="52" fill="#DCE8E6"></rect>
+  <rect x="86" y="274" width="12" height="52" fill="url(#ip-hatch)"></rect>
+  <rect x="98" y="274" width="88" height="52" fill="url(#ip-ice)" stroke="#2F5D62" stroke-width="1"></rect>
+  <rect x="186" y="274" width="12" height="52" fill="url(#ip-hatch)"></rect>
+  <rect x="198" y="274" width="146" height="52" fill="#2F5D62"></rect>
+  <line x1="16" y1="274" x2="344" y2="274" class="pipe"></line>
+  <line x1="16" y1="326" x2="344" y2="326" class="pipe"></line>
+  <text x="51" y="305" class="s" text-anchor="middle">水</text>
+  <text x="142" y="305" class="t" text-anchor="middle" font-size="12">氷の栓</text>
+  <text x="271" y="305" class="on-teal" text-anchor="middle">製品</text>
+
+  <text x="142" y="352" class="s" text-anchor="middle">氷の栓（−5℃前後）</text>
+  <text x="142" y="370" class="s" text-anchor="middle">遅い流れでも壁をこする</text>
+
+  <!-- 断面 -->
+  <circle cx="78" cy="448" r="36" fill="url(#ip-ice)" stroke="#1c1b19" stroke-width="3.2"></circle>
+  <circle cx="78" cy="448" r="36" fill="none" stroke="#2F5D62" stroke-width="1.2"></circle>
+  <!-- 壁をこする印：円の外側に短い線 -->
+  <path d="M78 404 v-10 M78 492 v10 M34 448 h-10 M122 448 h10" stroke="#2F5D62" stroke-width="1.3" fill="none"></path>
+  <text x="132" y="440" class="t" font-weight="600" font-size="13">配管の断面</text>
+  <text x="132" y="460" class="s">氷が壁に接して、こすりながら進む。</text>
+  <text x="132" y="478" class="s">固まりのように動くが、ポンプでは</text>
+  <text x="132" y="496" class="s">液体として送れる。</text>
+</svg>

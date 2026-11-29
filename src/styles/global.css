@@ -47,3 +47,13 @@ a { text-underline-offset: 0.2em; }
 .prose-ps .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
 h1, h2, h3 { word-break: auto-phrase; text-wrap: balance; }
+
+.ps-figure-frame {
+  border: 1px solid var(--color-rule);
+  background: #f4f0e8;
+  padding: 1rem 0.85rem 1.1rem;
+}
+@media (min-width: 640px) {
+  .ps-figure-frame { padding: 1.2rem 1.15rem 1.25rem; }
+}
+.ps-figure svg { display: block; }

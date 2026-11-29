@@ -1,0 +1,29 @@
+---
+interface Source {
+  name: string;
+  title?: string;
+  url: string;
+}
+interface Props {
+  n: number;
+  caption: string;
+  source?: Source;
+  id?: string;
+}
+const { n, caption, source, id } = Astro.props;
+const figId = id ?? `fig-${n}`;
+---
+<figure id={figId} class="not-prose ps-figure my-10 scroll-mt-8">
+  <div class="ps-figure-frame">
+    <slot />
+  </div>
+  <figcaption class="mt-3 text-[0.8rem] leading-relaxed text-mute">
+    <strong class="font-semibold text-ink">図{n}</strong>
+    {'　'}{caption}
+    {source && (
+      <span class="mt-1.5 block text-[0.75rem]">
+        出典: <a href={source.url} rel="noopener">{source.name}{source.title ? `「${source.title}」` : ''}</a>
+      </span>
+    )}
+  </figcaption>
+</figure>

@@ -1,6 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import IcePiggingFigure from '../../components/IcePiggingFigure.astro';
 import { getCollection, render } from 'astro:content';
 import { SITE, stepName } from '../../data/site';
 
@@ -14,8 +13,6 @@ const d = a.data;
 const url = `${SITE.url}/articles/${a.id}/`;
 const iso = (x: Date) => x.toISOString().slice(0, 10);
 const fmt = (x: Date) => `${x.getFullYear()}年${x.getMonth() + 1}月${x.getDate()}日`;
-const figures: Record<string, any> = { 'ice-pigging': IcePiggingFigure };
-const Figure = d.figure ? figures[d.figure] : null;
 const publisher = { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, url: `${SITE.url}/` };
 const author = SITE.authorName ? { '@type': 'Person', name: SITE.authorName, url: `${SITE.url}/about/` } : publisher;
 const body = a.body ?? '';
@@ -48,7 +45,6 @@ const jsonLd = [
         {+d.updated !== +d.published && <span>（更新 <time datetime={iso(d.updated)}>{fmt(d.updated)}</time>）</span>}
       </p>
     </header>
-    {Figure && <Figure />}
     <div class="prose prose-ps max-w-none text-[1rem] sm:text-[1.04rem]">
       <Content />
     </div>
