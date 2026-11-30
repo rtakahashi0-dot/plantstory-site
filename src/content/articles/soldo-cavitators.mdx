@@ -1,137 +1,148 @@
 ---
-title: キャビテーションで混合・溶解・炭酸化を1台に集約：伊SOLDO Cavitators
-dek: イタリアのSOLDO Cavitatorsについて、ローター・ステーター型ハイドロダイナミック・キャビテーションの仕組みと公表仕様を整理し、自社ラインで試験・確認すべき点を判断できるようにします。
-description: 伊SOLDO Cavitators（THREE-ES）の回転キャビテーターについて、公表仕様と、壊食・温度上昇・せん断・スケールアップなど選定時の確認点をまとめました。ドイツのCavitator Systemsとは別会社です。
-purpose: 飲料工場の技術者が、イタリアのSOLDO Cavitatorsの仕組みと公表仕様を読み、自社ラインで試験・確認すべき点を判断できるようにする。
-kind: maker
+title: 飲料ラインのキャビテーション装置（回転式・静止式）の違いと選び方
+dek: 液の中で泡をつくってつぶす力で混ぜるキャビテーション装置について、回転式と静止式の仕組み、主なメーカー4社の公表仕様、壊食や発熱などの弱点をQCDMSEの観点で整理し、自社ラインで試験するか、試験で何を測るかを判断できるようにします。
+description: 混合・溶解・炭酸化・加熱に使うハイドロダイナミック・キャビテーション装置を、回転式（Hydro Dynamics ShockWave Power Reactor、APV Cavitator、SOLDO Cavitators）と静止式（Cavitator Systems）に分けて比べました。公表仕様、第三者データの有無、壊食・温度上昇・せん断・スケールアップの注意点をまとめています。
+purpose: 飲料工場の技術者が、キャビテーション装置の方式とメーカーごとの公表仕様、弱点を知り、自社ラインで試験するかどうかと、試験で測る項目を判断できるようにする。
+kind: survey
 thumb: /images/thumbs/soldo-cavitators.svg
 thumbAlt: 円筒内の穴あき回転体でキャビテーションを起こす装置の模式図
 step: dissolving
 published: 2026-11-29
 updated: 2026-12-01
-maker:
-  name: SOLDO Cavitators
-  url: https://soldocavitators.com/en/
-  country: イタリア
-related: [mix-and-carbonation, carbonator-principles]
-keywords: [SOLDO, キャビテーション, ローター, ステーター, 溶解, 混合, 炭酸化, 均質化, THREE-ES, 壊食]
+related: [carbonator-principles, mix-and-carbonation]
+keywords: [キャビテーション, ハイドロダイナミック・キャビテーション, ローター, ステーター, ShockWave Power Reactor, APV Cavitator, SOLDO, Cavitator Systems, 溶解, 炭酸化, 壊食]
 ---
 
 import Figure from '../../components/Figure.astro';
-import SoldoRotorStator from '../../components/figures/SoldoRotorStator.astro';
-import YouTubeFigure from '../../components/YouTubeFigure.astro';
+import CavitationTypes from '../../components/figures/CavitationTypes.astro';
+import RotorStatorCavitator from '../../components/figures/RotorStatorCavitator.astro';
 
-炭酸飲料のラインではシロップや粉の溶解、均質化、炭酸ガスの溶かし込みを別の機械で行うことが普通です。イタリア・ラッツァテのTHREE-ESが製造するSOLDO Cavitatorsは、液の流れのなかでキャビテーションを起こし、混合、溶解、均質化、炭酸化を1台で、連続でもバッチでもできる、と謳っています。[^soldo][^carbon]
+増粘剤の粉がダマになる。加熱面にたんぱくが焦げつく。充填機で炭酸が泡を吹く。こうした困りごとに対して、液の中で泡をつくってつぶす力を使う装置が、米国・イタリア・ドイツのメーカーから出ています。
 
-日本でコーレンスが総代理店をしているCavitator Systemsは、ドイツ・ランツフートの別会社です。[^correns]SOLDOとは会社も機械も違います。特許で追えるのは構成の形です。炭酸飲料では第三者のデータが見当たらないことを分けて書きます。公表仕様と、同系統の機械を扱った論文が指摘する制約は一緒に読む必要があります。
+方式は回転式と静止式の2つです。各社の公表仕様を表で並べ、弱点と、試験で測る項目まで整理しました。
 
-## ハイドロダイナミック・キャビテーションの仕組み
+## キャビテーションと、装置の2つの形
 
-ハイドロダイナミック・キャビテーション（流体キャビテーション）は、流れのなかで局所的に圧力が下がり、液が蒸気の泡になり、その泡がつぶれる現象です。つぶれる瞬間に局所的な高温・高圧、強いせん断（流れの速度差で液が引き伸ばされ、切られる力）、微小な噴流が出ます。この力で混ぜ、溶かし、ガスを細かく分散する、というのがこの方式の考え方です。
+キャビテーションは、流れの中で圧力が液の蒸気圧より下がった所に泡ができ、圧力が戻った所でその泡がつぶれる現象です。つぶれる瞬間に、ごく小さな範囲で強い衝撃圧と噴流が出ます。装置はこの力で粉を液になじませ、油滴やガスの泡を細かくし、液そのものを温めます。[^zheng]
 
-SOLDOの基本形は欧州特許EP 3097973 B1（2018年登録、出願人はThree Es Srl）に示されています。円筒の容器（ステーター。固定側の壁）の中で、穴の開いた回転体（ローター）を回し、ローターと壁のすきまで圧力を下げてキャビテーションを起こす構成です。出入り口の位置を工夫し、摩耗しやすい液でも出入り口が傷みにくいようにした、というのがこの特許の要点です。[^patent]あとからの特許（EP 3863759 B1）では、遠心段を持つ反応器の形も示されています。[^patent2]
-
-形状は実機と同一ではありませんが、液の流れとキャビテーションが起きる場所の関係は次のとおりです。
+圧力を下げる部品の違いで、2つに分かれます。
 
 <Figure
   n={1}
-  caption="穴あきローターとステーターのすきまで圧力が下がり、キャビテーションが起きる。矢印は液の流れ。形状は実機と同一ではない。"
+  caption="キャビテーション装置の分類。回転式と静止式は同じ階層の別方式。回転式はモーターで回すローターで、静止式はポンプで押した流れを動かない部品に当てて圧力を下げる。"
 >
-  <SoldoRotorStator />
+  <CavitationTypes />
 </Figure>
 
-公式はキャビテーションのエネルギーを液に直接伝え、機械部品を介さないため摩耗が起きない、とも書いています。[^soldo]一方で、回転式のキャビテーター一般を扱った総説では、泡の繰り返しの生成と崩壊によってローター、ステーター、すきまに疲労や局所的な壊食が起きうると指摘されています。[^zhang]壊食（エロージョン）は、液中の泡がつぶれる瞬間に出る小さな噴流や衝撃圧が同じ金属面をくり返し叩き、表面が少しずつ欠けて細かい穴だらけになる傷み方です。ポンプの羽根車や絞った弁の下流で起きる「キャビテーションによる傷み」と同じ現象です。メーカーの「摩耗がない」という説明と、この一般的な制約は切り分けて読む必要があります。
+回転式は円筒の容器（ステーター）の中で、穴やくぼみを並べたローターを回します。泡ができるのは穴の中と、ローターと壁のすきまです。処理の強さは回転数で変えられ、加えた動力は液の温度上昇にもなります。[^hdfood][^patent]
 
-## 公表されている仕様とメーカーの主張
-
-データシートに出ているのは、設置動力と外形です。連続や循環用の系列は0.25〜250 kW、バッチ用は0.25〜45 kWです。外形は小さいもので約920×390×450 mm、大きいもので約2000×825×890 mm、とあります。選定は製品1 m3あたりに与えるエネルギー（kW/m3）で行う、としています。連続・循環用の最低運転圧力は1.5 barです。材料はステンレスと鋳鉄が標準で、耐摩耗や食品用のオプションがあるとあります。送液できる粘度と密度なら使える、とも書かれています。流量（m3/h）や、炭酸濃度のg/L精度はデータシートにはありません。[^data]
-
-炭酸飲料向けのページでは糖、香料、色素、酸、二酸化炭素と水を均一に混ぜられる、混合・溶解・均質化・炭酸化を一工程でできる、温度を決められた値に保てるので炭酸の溶け方が安定する、と書いています。スケールが壁に付かない、通常のCIPやSIPで洗える、処理で出た熱を回収できる、という説明もあります。[^carbon][^soft]いずれもメーカーの主張です。炭酸飲料を対象にした第三者の試験データや論文は、今回見つかりませんでした。
-
-公式は自社の研究室で約100 Lのサンプルを預かって試す形と、工場にパイロット機を持っていく形を出しています。研究室向けの小型機を買う選択肢もあります。[^trial]
-
-<YouTubeFigure
+<Figure
   n={2}
-  videoId="RZJZLJpUgvs"
-  title="Soldo Cavitators - Controlled Cavitation for the Food and Beverage Industry!"
-  caption="メーカー公式の映像です。横置きのステンレス製の本体と、配管へのつなぎ方を見てください。食品・飲料向けの紹介ですが、炭酸飲料の前後の数字は映りません。チャンネルは Soldo Cavitators です。"
-  channel="Soldo Cavitators"
-  channelUrl="https://www.youtube.com/@soldocavitators1606"
-/>
+  caption="回転式の模式図。穴あきローターとステーターのすきまで圧力が下がり、キャビテーションが起きる。矢印は液の流れ。形状は実機と同一ではない。"
+>
+  <RotorStatorCavitator />
+</Figure>
 
-ビール工場向けの紹介ではホップを従来より50%少なくできる、といった数字も出ています。[^beer]これもメーカーの主張で、炭酸飲料の話ではありません。数字の流用は避けた方がよいです。
+静止式はポンプで押した液を、絞りや鋭い縁の板が並んだ流路に通します。可動部がないぶん構造は単純です。強さはポンプの圧力と流量で決まります。[^cavsyspat]
 
-同じ穴あきローター型の先行技術に、米国Hydro DynamicsのShockWave Power Reactorがあります。SPX FLOWはこれを食品向けにライセンスし、APV Cavitatorとして出しています。処理量は構成次第で最大20,000 L/h、接液は316L、CIPできる、という説明です。[^apv][^kozyuk]牛乳ではAPV Cavitatorを使い、脂肪球の平均径が小さくなる一方、ホエイたんぱくの変性は小さかった、という報告があります。[^gregersen]果汁では従来の殺菌温度より低い出口温度で菌数を下げ、エネルギーも減らせた、とする研究もあります。[^milly]これらはSOLDOの機種での試験ではありません。
+## メーカーの比較
 
-## 選定時に見る主な観点
+回転式の3社です。Hydro Dynamicsが元の技術を持ち、食品・飲料向けはSPXが2011年に独占ライセンスを受け、いまはAPV FLOWがAPV Cavitatorとして売っています。[^hdlic][^apv]SOLDOは別の特許による装置です。[^patent]
 
-実務の設備選定では品質（Q）・コスト（C）・生産性（D）・運転保全性（M）・安全衛生（S）・環境（E）のQCDMSE全体で評価します。この記事ではそのうち、SOLDOの採用可否で差が出やすい次の主な観点に絞って整理します。
+| 項目 | Hydro Dynamics（米）ShockWave Power Reactor | APV FLOW（米）APV Cavitator | SOLDO Cavitators（伊、THREE-ES） |
+| --- | --- | --- | --- |
+| 構造 | くぼみを並べたローター | 穴の列を持つローター。径200〜406 mm | 円筒内の穴あきローター |
+| 流量 | 衛生仕様で0.1〜150 gpm（約0.02〜34 m3/h） | 用途により最大20,000 L/h | 公式になし |
+| 動力 | 1,800／3,600 rpmのモーター。kWは公式になし | 公式になし | 0.25〜250 kW（バッチ用は〜45 kW）。kW/m3で選ぶ |
+| 圧力・温度 | 最大150 psig（約10 bar）、300°F（約149℃） | 公式になし | 最低運転圧力1.5 bar |
+| 接液材料 | 304ステンレス（変更可） | 316L | ステンレスか鋳鉄。耐摩耗・食品用の選択肢あり |
+| 洗浄・シール | CIP設計、3-Aは要望で。ダブルカートリッジシール | CIP可、分解しやすい | CIP・SIP可、自己洗浄とする。シールは公式になし |
+| うたう用途 | 焦げない加熱、粉の水和、均質化と殺菌の同時処理 | 焦げない加熱、気液・液液・固液の混合、乳化 | 混合・溶解・均質化・炭酸化を1工程、低温殺菌 |
+| 第三者データ | 果汁の殺菌試験（論文） | 生乳の試験（論文） | 炭酸飲料では見つからず |
+| 試験の窓口 | 見積もり用の質問票 | 自社センターでの試験、パイロット機の貸し出し | 約100 Lの預かり試験、パイロット機 |
+| 日本での窓口 | 公式になし | 公式になし | 日本語ページと問い合わせフォーム。国内代理店は見つからず |
 
-- 品質（Q）：溶解の均一さ、炭酸の入り量と保持、泡立ち、せん断や酸化による風味・乳化の変化
-- 生産性（D）：既存の調合機・カーボネーターを1台にまとめられるか、切替とCIPの時間
-- 運転保全（M）：ローター・ステーターの摩耗とシール、振動・騒音、部品供給
-- 安全衛生（S）：金属異物、CIP・SIPですきままで洗えるか、材料の食品適合
-- コスト・環境（C・E）：モーター動力と製品の温度上昇、熱の回収、既設ラインへの取り付け費用
+出典：Hydro Dynamics[^hdprod][^hdfood]、APV[^apv][^kozyuk]、SOLDO[^data][^carbon][^soft][^pasteur][^trial]、第三者データ[^milly][^gregersen]
 
-イニシャルコスト、設置スペース、既設のポンプや冷却能力などは工場やラインごとの条件に大きく左右されるため、個別の見積もり段階で別途確認が必要です。
+静止式では、ドイツのCavitator Systemsが炭酸飲料向けに絞った装置を出しています。日本ではコーレンスが総代理店です。[^correns]
 
-| 観点 | 公表内容と確認点 |
+| 項目 | Cavitator Systems（独）CAVSYS Cavitator |
 | --- | --- |
-| 配合・炭酸（Q） | 1台で混合から炭酸化までできる、とする。g/L精度の公式値と第三者データは今回なし。実液で保持と泡立ちを測る |
-| 風味・物性（Q） | 温度を所定値に保てる、とする。せん断、温度上昇、ラジカルによる酸化の影響は実液で確認する |
-| 切替・洗浄（D・S） | 自己洗浄で、通常のCIP・SIPで洗える、とする。すきまとシールの残渣、切替時間は確認が要る |
-| 摩耗・保全（M） | 機械部品を介さないので摩耗しない、とする。総説は回転式一般の壊食を指摘する。摩耗粉と点検周期を確認する |
-| 動力・熱（C・E） | 選定はkW/m3、熱は回収できる、とする。電力単価と冷却の要否をライン全体で見る |
+| 構造 | 鋭い縁の板を流れに直交して並べ、板と容器のすきまでキャビテーションを起こす。ポンプで圧送 |
+| 流量 | 2〜60 m3/h |
+| 系内の液量 | 4 m3/hまでで約3 L、10 m3/hまでで約8 L |
+| 接液材料・洗浄 | 1.4301（SUS304相当）以上、CIP可 |
+| うたう効果 | CO2をほぼ100%溶かす。泡立ちが減り、充填能力が最大40%上がる。製品を温めない。充填温度を12℃から18℃に上げた例 |
+| 日本での窓口 | コーレンス（総代理店） |
 
-## 壊食、熱、せん断、スケールアップ
+出典：[^cavsys][^cavsyshome][^cavsyspat][^correns]
 
-回転式キャビテーターの総説の指摘は長期運転でローター、ステーター、すきまに疲労や局所的な壊食が起きうること、強度の再現性が下がる場合がある、という内容です。固形分が多い液ではすきまの詰まりや摩耗の加速、流れの乱れも書かれています。[^zhang]ハイドロダイナミック・キャビテーション一般の解説でも、可動部のあるローター・ステーター型は設備費とエネルギー、保全の負担が大きくなりやすく、壁近傍で泡がつぶれると壁面の壊食が起きやすい、とあります。[^ranade]摩耗が進むと、金属異物が製品に混入するリスクも確認点です。公式が耐摩耗材のオプションを出していること自体が、摩耗を想定した設計がある、という読みもできます。[^data]
+表の数字はすべてメーカーの公表値です。条件をそろえた比較ではありません。
 
-キャビテーションで投入したエネルギーは熱にもなります。公式も熱として回収できる、と書いています。[^soldo]炭酸の溶解度は温度が上がると下がるため、所定の温度に保つには冷却が要る場合がある、というのが実務上の確認点です。同じ系統のAPV Cavitatorについて、モーター効率は高い一方、電力は蒸気より高くつきやすい、という指摘もあります。[^fe]熱源を蒸気からモーターに移す構成では、電力単価と冷却のユーティリティを先に見る必要があります。
+## 弱点と、起きうる不具合
 
-強いせん断は粉の溶解や乳化に役立つ力です。一方で、果肉の形を残したい液や、香気・乳化がせん断に弱い処方では、物性が変わることがあります。牛乳のAPV試験でも脂肪球が小さくなった、と報告されています。[^gregersen]泡の崩壊に伴ってヒドロキシルラジカルなどの活性種が出ることがあり、酸化を介した風味の変化も確認した方がよい項目です。[^zhang]
+壊食（エロージョン）は、液中の泡がつぶれる瞬間に出る小さな噴流や衝撃圧が同じ金属面をくり返し叩き、表面が少しずつ欠けて細かい穴だらけになる傷み方です。ポンプの羽根車や絞った弁の下流で起きる「キャビテーションによる傷み」と同じ現象です。
 
-粘度が高い液では、キャビテーションの発生に必要なエネルギーが増え、泡の成長が遅れやすい、と反応器の総説にあります。[^zheng]公式は送液できれば粘度を問わない、としていますが、果肉や繊維を含む液では圧力損失、すきまの詰まり、キャビテーションの弱まりを実液で見る必要があります。スケールアップでは容積に加え、先端速度、キャビテーション数、滞留時間、通過回数、消費電力をそろえて比較する、というのが近年の総説の考え方です。[^green]
+Hydro Dynamicsは、泡がつぶれるのをローターのくぼみの中に限るので装置を傷めない、と説明しています。[^hdfood]SOLDOも機械部品を介さないので摩耗しない、という立場です。[^soldo]これに対し、回転式を扱った総説では、ローター、ステーター、すきまに疲労や局所的な壊食が起きうると指摘されています。[^zhang]
 
-騒音と振動も、泡の崩壊に伴って起きうる、と食品分野の総説にあります。[^foodrev]工場の設置場所と防振、聴覚保護の要否は個別に確認する必要があります。
+| 弱点 | 起きること | 確認・対策 |
+| --- | --- | --- |
+| 壊食 | ローターや壁が欠け、金属粉が製品に入るおそれ | 点検周期、摩耗粉、耐摩耗材の選択肢[^zhang][^ranade][^data] |
+| 発熱 | 動力が熱になり液温が上がる。果汁の試験では出口が65.6℃か76.7℃。炭酸は温度が上がると溶けにくい | 処理前後の液温と冷却の要否[^milly] |
+| 電力 | 熱源が蒸気から電気に移る。電力単価が高いと割高 | 蒸気加熱との運転費比較[^fe] |
+| せん断・酸化 | 果肉がくずれ、乳化の粒が変わる。泡がつぶれるとラジカル（反応しやすい分子）が出て、風味が変わることがある | 物性・風味・色の官能と分析[^gregersen][^zhang] |
+| 圧力損失・流量変動 | ポンプで押す静止式は圧力損失が大きい。固定の絞りでは、流量が落ちると泡が弱まる。Kronesはエネルギーが要ることを理由に、炭酸化にキャビテーションを使っていない | 必要なポンプ圧、最低流量での溶け方[^krones] |
+| 粘度・固形分 | 粘い液では泡ができにくい。固形分ですきまが詰まり、摩耗が進む | 実液での圧力損失と処理効果[^zheng][^zhang] |
+| スケールアップ | 試験機と実機で効果がずれる | 先端速度、滞留時間、通過回数、kW/m3をそろえて比べる[^green] |
+| 騒音・振動 | 泡の崩壊で音と振動が出る | 設置場所、防振、聴覚保護[^foodrev] |
+| 殺菌の代替 | 菌数は下がるが、熱との併用 | 対象菌、処方、保持時間で実測[^milly][^pasteur] |
 
-殺菌や低温殺菌を1台で兼ねられる、という説明も公式にあります。[^pasteur]回転式キャビテーターで果汁の菌数を下げた研究はありますが、出口温度はなお65℃前後などが使われており、熱との併用です。[^milly]炭酸飲料の殺菌工程をこの1台で置き換えられるかは、対象菌と処方、保持時間の実測が先です。
+## 選ぶとき、確認すること
 
-## 合いやすいライン、先に確認すること
+設備はQCDMSE（品質・コスト・生産性・運転保全・安全衛生・環境）全体で選びます。キャビテーション装置で差が出やすいのは、次の5つです。
 
-候補になるのは、混合、溶解、炭酸化を別々の機械で持っており、1台にまとめる余地を試験で確かめたいラインです。公式の試験（約100 Lの預かり、またはパイロット機）を使うのが現実的だと考えられます。測るなら、少なくとも次は外さない方がよいです。
+- 配合・炭酸（Q）：溶け残りと炭酸の入り量
+- 風味・物性（Q）：せん断、温度上昇、酸化の影響
+- 切替・洗浄（D・S）：系内の液量、CIP後の残り
+- 摩耗・保全（M）：壊食、シール、部品供給
+- 動力・熱（C・E）：電力と冷却
 
-- 溶けるべき固形分が残らず溶けているか。果肉や繊維の形が、目標どおり残るか。
-- 炭酸ガスの入り量と、時間をおいたあとの残量。充填時の泡立ち。
-- 処理に使うエネルギー（kW/m3）と、処理の前後の液温。冷却の要否。
-- 風味、色、乳化・粘度の変化。酸化の兆候。
-- CIPに要する時間と、ローター・ステーターすきま、シール周りの汚れの残り。
-- 運転中の振動・騒音。分解点検のしやすさ。摩耗粉の有無。
-- 既設配管への取り付け、最低運転圧力1.5 barと背圧、材料（食品用ステンレスか、鋳鉄の適用範囲か）。
+| 観点 | 試験で測ること |
+| --- | --- |
+| 配合・炭酸（Q） | 固形分の溶け残り。炭酸の入り量と、時間をおいた後の残量。充填時の泡立ち |
+| 風味・物性（Q） | 処理前後の液温。風味、色、粘度、乳化の粒の大きさ |
+| 切替・洗浄（D・S） | 系内の液量と切替ロス。ローターのすきま、シール周りの汚れの残り |
+| 摩耗・保全（M） | 運転後の摩耗粉、分解点検のしやすさ、シールの寿命、国内の部品供給 |
+| 動力・熱（C・E） | kW/m3、電力量、冷却の要否 |
 
-いまの調合と炭酸化が安定しているラインで、第三者データがないこと自体をリスクと見る場合は、無理に1台へまとめる必要はありません。溶解と炭酸化の方式そのものの選び方は、[シロップ調合（バッチ・インライン）と炭酸化工程の分け方](/articles/mix-and-carbonation/)と、[カーボネーターの方式（加圧タンク・インライン・膜・キャビテーション）の違いと選び方](/articles/carbonator-principles/)にまとめました。
+イニシャルコスト、設置スペース、既設のポンプ、背圧の取り方はラインごとに見積もりの段階で確認します。
 
-## 日本での状況
+炭酸飲料では、第三者が測ったデータが4社とも見つかりませんでした。いまの調合と炭酸化が安定しているなら、急いで置き換える理由は薄いです。試すなら、各社の試験窓口で実液を流すのが早道です。
 
-公式には日本語のページと、問い合わせ・試験の申し込みフォームがあります。[^trial]国内の取扱会社と、食品・飲料工場への導入事例は、2026年12月1日時点では見つかりませんでした。部品供給や保守の体制も、初期投資と併せて確認する必要があります。先に書いたドイツのCavitator Systemsとは別の検索結果が多数出るので、会社名をよく見てください。
+炭酸化の方式全体の比べ方は[カーボネーターの方式（加圧タンク・インライン・膜・キャビテーション）の違いと選び方](/articles/carbonator-principles/)に、シロップの調合は[シロップ調合のバッチ式とインライン式の違いと選び方](/articles/mix-and-carbonation/)に書きました。
 
-[^soldo]: [SOLDO Cavitators 公式（英語）](https://soldocavitators.com/en/)
-[^carbon]: [SOLDO Cavitators「Carbonated drinks production」](https://soldocavitators.com/en/carbonated-drinks-production/)
-[^soft]: [SOLDO Cavitators「Soft drinks production plants」（CIP・SIPと自己洗浄の説明）](https://soldocavitators.com/en/cavitator-soft-drinks-production-plants/)
-[^trial]: [SOLDO Cavitators「試して購入する」](https://soldocavitators.com/ja/%E8%A9%A6%E3%81%97%E3%81%9F%E3%82%8A%E8%B2%B7%E3%81%A3%E3%81%9F%E3%82%8A/)
-[^data]: [SOLDO Cavitators「Datasheet」](https://soldocavitators.com/en/datasheet/)
-[^patent]: [欧州特許 EP 3097973 B1「Controlled cavitation device」（Three Es Srl、2018年11月21日登録）](https://patents.google.com/patent/EP3097973B1/en)
-[^patent2]: [欧州特許 EP 3863759 B1「Cavitation reactor and manufacturing method thereof」（Three Es Srl、2023年6月7日登録）](https://patents.google.com/patent/EP3863759B1/en)
-[^correns]: [コーレンス「CavitatorSystems社のご紹介」](https://www.correns.co.jp/supplier/cavitator-systems/)
-[^beer]: [Soldo Cavitators「Soldo Cavitators in industrial breweries」（公式YouTube、動画説明）](https://www.youtube.com/watch?v=5unCFrvaOJ4)
-[^pasteur]: [SOLDO Cavitators「Pasteurization and sterilization」](https://soldocavitators.com/en/pasteurization-with-cavitator/)
+[^hdprod]: [Hydro Dynamics「Product Line」（Lab／Industrial／Sanitary SPRの標準仕様）](https://www.hydrodynamics.com/products/)
+[^hdfood]: [Hydro Dynamics「ShockWave Power Snapshot: Food」（PDF。くぼみ内でのキャビテーション、用途）](https://www.hydrodynamics.com/app/download/6465121204/ShockWave+Power+Snapshot+Food.pdf)
+[^hdlic]: [Hydro Dynamics「Food and Beverage」（SPXへの独占ライセンス、2011年10月31日の発表）](https://www.hydrodynamics.com/markets/food-and-beverage/)
 [^apv]: [APV FLOW「APV Cavitator - Controlled Cavitation Mixer」](https://www.apvflow.com/products/apv/cavitator-controlled-cavitation-mixer)
 [^kozyuk]: [Kozyuk「Hydrodynamic Cavitation Technological Equipment」第5節（APV Cavitatorのローター径、316L、最大20,000 L/hなどのカタログ整理）](https://okozyuk.com/publications/hydrodynamic-cavitation-technological-equipment/sections/5/)
-[^gregersen]: [Gregersen et al. (2020) "Hydrodynamic cavitation of raw milk: Effects on microbial inactivation, physical and functional properties", International Dairy Journal](https://doi.org/10.1016/j.idairyj.2020.104790)
-[^milly]: [Milly et al. (2007) "Inactivation of Food Spoilage Microorganisms by Hydrodynamic Cavitation to Achieve Pasteurization and Sterilization of Fluid Foods", Journal of Food Science](https://doi.org/10.1111/j.1750-3841.2007.00543.x)。エネルギー効率の議論は [Milly et al. (2008) "Hydrodynamic Cavitation: Characterization of a Novel Design with Energy Considerations for the Inactivation of Saccharomyces cerevisiae in Apple Juice"](https://doi.org/10.1111/j.1750-3841.2008.00827.x)
+[^soldo]: [SOLDO Cavitators 公式（英語）](https://soldocavitators.com/en/)
+[^data]: [SOLDO Cavitators「Datasheet」](https://soldocavitators.com/en/datasheet/)
+[^carbon]: [SOLDO Cavitators「Carbonated drinks production」](https://soldocavitators.com/en/carbonated-drinks-production/)
+[^soft]: [SOLDO Cavitators「Soft drinks production plants」（CIP・SIPと自己洗浄の説明）](https://soldocavitators.com/en/cavitator-soft-drinks-production-plants/)
+[^pasteur]: [SOLDO Cavitators「Pasteurization and sterilization」](https://soldocavitators.com/en/pasteurization-with-cavitator/)
+[^trial]: [SOLDO Cavitators「試して購入する」](https://soldocavitators.com/ja/%E8%A9%A6%E3%81%97%E3%81%9F%E3%82%8A%E8%B2%B7%E3%81%A3%E3%81%9F%E3%82%8A/)
+[^patent]: [欧州特許 EP 3097973 B1「Controlled cavitation device」（Three Es Srl、2018年11月21日登録）](https://patents.google.com/patent/EP3097973B1/en)
+[^cavsys]: [Cavitator Systems「Gas-Dosierung」（CAVSYS Cavitator C、ドイツ語）](https://cavitator-systems.com/gasdosierung.html)
+[^cavsyshome]: [Cavitator Systems 公式（充填能力、充填温度の事例、ドイツ語）](https://cavitator-systems.com/)
+[^cavsyspat]: [ドイツ特許 DE 10 2005 037 026 B4「Kavitationsmischer」（Cavitator Systems GmbH、2010年登録）](https://patents.google.com/patent/DE102005037026B4/de)
+[^correns]: [コーレンス「CavitatorSystems社のご紹介」](https://www.correns.co.jp/supplier/cavitator-systems/)
+[^gregersen]: [Gregersen et al. (2020) "Hydrodynamic cavitation of raw milk: Effects on microbial inactivation, physical and functional properties", International Dairy Journal（APV Cavitatorを使用）](https://doi.org/10.1016/j.idairyj.2020.104790)
+[^milly]: [Milly et al. (2007) "Inactivation of Food Spoilage Microorganisms by Hydrodynamic Cavitation to Achieve Pasteurization and Sterilization of Fluid Foods", Journal of Food Science（Hydro DynamicsのSPRを使用。果汁の出口温度65.6℃・76.7℃）](https://doi.org/10.1111/j.1750-3841.2007.00543.x)。エネルギーの議論は [Milly et al. (2008)](https://doi.org/10.1111/j.1750-3841.2008.00827.x)
 [^zhang]: [Zhang et al. "Rotational cavitator: advances and applications in cavitation-enhanced technologies", Engineering（ローター・ステーター型の壊食、固形分、せん断の制約）](https://pmc.ncbi.nlm.nih.gov/articles/PMC12827028/)
 [^ranade]: [Ranade et al. 編『Hydrodynamic Cavitation』（Wiley-VCH）第1章（可動部のある機器の保全・エネルギー・壁面壊食の整理）](https://application.wiley-vch.de/books/sample/3527346430_c01.pdf)
 [^zheng]: [Zheng et al. (2022) "Recent Developments in Hydrodynamic Cavitation Reactors: Cavitation Mechanism, Reactor Design, and Applications", Engineering](https://www.engineering.org.cn/engi/EN/10.1016/j.eng.2022.04.027)
 [^green]: [Ciriminna, Albanese, Meneguzzo et al. (2026) "Green Extraction at Scale: Hydrodynamic Cavitation for Bioactive Recovery and Protein Functionalization—A Narrative Review", Molecules](https://www.mdpi.com/1420-3049/31/1/192)
 [^fe]: [Food Engineering「Engineering R&D: The upside of cavitation」（2012年4月5日、SPX / APV Cavitator。モーター効率と電力単価、メカニカルシールの保全）](https://www.foodengineeringmag.com/articles/89230-engineering-r-d--the-upside-of-cavitation)
+[^krones]: [Krones「LCS Warmfill retrofit package」（PDF。キャビテーションの圧力損失と、流量ごとにノズルを切り替える必要）](https://www.krones.com/media/downloads/LCS_Warmfill_en.pdf)
 [^foodrev]: [Food Engineering Reviews「Unravelling the Hydrodynamic Cavitation Potential in Food Processing」（2025、振動・騒音と壊食への注意）](https://link.springer.com/article/10.1007/s12393-025-09419-4)
