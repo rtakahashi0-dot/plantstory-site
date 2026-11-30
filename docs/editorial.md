@@ -30,5 +30,6 @@
 ## frontmatter の要点
 
 - `kind` は必須。1社を扱う `maker` 記事では `maker` 項目も書く。複数メーカーを例にした装置紹介では省く。
+- `step` は工程。複数の工程にまたがる記事は `step: [dissolving, homogenizing]` のように配列で書く。先頭が主工程で、パンくずに出る。炭酸化は「溶解」（`dissolving`）に含める。
 - `purpose` は一文。画面には出ない。
 - `related` は、対になる記事や、同じテーマの個別／整理の記事。

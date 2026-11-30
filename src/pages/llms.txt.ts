@@ -9,7 +9,7 @@ export const GET: APIRoute = async () => {
     '## 記事の種類', '',
     ...KINDS.map((k) => `- [${k.name}](${SITE.url}/kind/${k.slug}/): ${k.note}`), '',
     '## 記事', '',
-    ...items.map((a) => `- [${a.data.title}](${SITE.url}/articles/${a.id}/): ${kindName(a.data.kind)}${a.data.step ? ` · ${stepName(a.data.step)}` : ''}。${a.data.description}`), '',
+    ...items.map((a) => `- [${a.data.title}](${SITE.url}/articles/${a.id}/): ${kindName(a.data.kind)}${a.data.step.length ? ` · ${a.data.step.map(stepName).join('・')}` : ''}。${a.data.description}`), '',
     '## 工程', '',
     ...STEPS.map((s) => `- [${s.name}](${SITE.url}/process/${s.slug}/): ${s.note}`), '',
     '## このサイトについて', '', `- [このサイトについて](${SITE.url}/about/)`, '',

@@ -5,7 +5,7 @@ import { getCollection } from 'astro:content';
 import { SITE, STEPS } from '../../data/site';
 export function getStaticPaths() { return STEPS.map((s) => ({ params: { step: s.slug }, props: { step: s } })); }
 const { step } = Astro.props;
-const articles = (await getCollection('articles', (a) => !a.data.draft && a.data.step === step.slug)).sort((a, b) => +b.data.published - +a.data.published);
+const articles = (await getCollection('articles', (a) => !a.data.draft && a.data.step.includes(step.slug))).sort((a, b) => +b.data.published - +a.data.published);
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'CollectionPage', name: step.name, description: step.note, url: `${SITE.url}/process/${step.slug}/`, inLanguage: 'ja' },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
