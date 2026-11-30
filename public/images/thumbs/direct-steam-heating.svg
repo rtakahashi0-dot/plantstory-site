@@ -1,18 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" role="img" aria-labelledby="t d">
-  <title id="t">壁越しの熱交換と、蒸気の直接注入の対比</title>
-  <desc id="d">左はプレート式熱交換器、右は蒸気を液に吹き込む注入です。</desc>
+  <title id="t">間接加熱と直接蒸気加熱</title>
+  <desc id="d">左は間接加熱。熱い媒体と製品が壁をはさんで逆向きに流れ、熱だけが壁を通る。右は直接加熱。配管を流れる製品に、上のノズルから蒸気を吹き込む。</desc>
+  <defs>
+    <marker id="ai" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1F1D1A"/></marker>
+    <marker id="at" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2F5D62"/></marker>
+  </defs>
   <rect width="160" height="100" fill="#F4F0E8"/>
-  <line x1="80" y1="12" x2="80" y2="88" stroke="#E4E0D8" stroke-width="1"/>
-  <!-- plate HEX -->
-  <rect x="18" y="24" width="44" height="52" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="1.4"/>
-  <path d="M26 28 v44 M33 28 v44 M40 28 v44 M47 28 v44 M54 28 v44" fill="none" stroke="#1F1D1A" stroke-width="1.05"/>
-  <!-- utility stubs -->
-  <path d="M40 24 v-8 M18 36 h-8 M62 64 h8" fill="none" stroke="#1F1D1A" stroke-width="1.2"/>
-  <!-- DSI pipe -->
-  <rect x="94" y="42" width="54" height="18" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="1.35"/>
-  <rect x="95.3" y="51" width="51.4" height="8" fill="#2F5D62"/>
-  <!-- steam injector -->
-  <rect x="114" y="16" width="7" height="16" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="1.2"/>
-  <rect x="110" y="30" width="15" height="13" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="1.2"/>
-  <polygon points="114,43 121,43 122,52 113,52" fill="#1F1D1A"/>
+  <text x="38" y="17" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1F1D1A">間接</text>
+  <text x="120" y="17" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#2F5D62">直接</text>
+  <!-- indirect: hot medium channel / wall / product channel -->
+  <rect x="6" y="28" width="64" height="62" rx="3" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="3"/>
+  <rect x="7.5" y="60" width="61" height="28.5" fill="#2F5D62"/>
+  <line x1="6" y1="59" x2="70" y2="59" stroke="#1F1D1A" stroke-width="4"/>
+  <line x1="60" y1="44" x2="20" y2="44" stroke="#1F1D1A" stroke-width="3.5" marker-end="url(#ai)"/>
+  <line x1="16" y1="75" x2="56" y2="75" stroke="#F4F0E8" stroke-width="3.5"/>
+  <path d="M55 69 L64 75 L55 81 z" fill="#F4F0E8"/>
+  <g fill="#1F1D1A"><path d="M27 49 h4 v4 h3 l-5 5 l-5 -5 h3 z"/><path d="M37 49 h4 v4 h3 l-5 5 l-5 -5 h3 z"/><path d="M47 49 h4 v4 h3 l-5 5 l-5 -5 h3 z"/></g>
+  <line x1="80" y1="24" x2="80" y2="94" stroke="#1F1D1A" stroke-width="1" opacity="0.25"/>
+  <!-- direct: pipe with steam nozzle -->
+  <rect x="88" y="62" width="66" height="22" fill="#2F5D62" stroke="#1F1D1A" stroke-width="3"/>
+  <line x1="94" y1="73" x2="146" y2="73" stroke="#F4F0E8" stroke-width="3"/>
+  <path d="M144 68 L152 73 L144 78 z" fill="#F4F0E8"/>
+  <rect x="112" y="26" width="14" height="22" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="3"/>
+  <path d="M110 47 h18 l-5 15 h-8 z" fill="#1F1D1A"/>
+  <circle cx="116" cy="68" r="2.6" fill="#C9D6D3"/>
+  <circle cx="123" cy="70" r="2.2" fill="#C9D6D3"/>
+  <circle cx="119" cy="76" r="2.4" fill="#C9D6D3"/>
+  <circle cx="128" cy="76" r="1.8" fill="#C9D6D3"/>
+  <circle cx="132" cy="69" r="1.6" fill="#C9D6D3"/>
+  <path d="M119 22 c-3 -3 3 -5 0 -8" fill="none" stroke="#1F1D1A" stroke-width="2"/>
 </svg>
