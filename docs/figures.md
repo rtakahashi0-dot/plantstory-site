@@ -65,8 +65,10 @@ import YouTubeFigure from '../../components/YouTubeFigure.astro';
 
 ## この記事での判断（2026年11月29日）
 
-### 配管に残った製品を、どう押し出すか
+### 配管内の残液回収（水押し・エア・ピグ・アイスピギング）の違いと選び方（旧題「配管に残った製品を、どう押し出すか」。2026年12月1日改稿で図番号を振り直し）
 
+- 図1（改稿で追加）。自作の分類図（`PushOutTree.astro`）。「流体で直接押す」と「栓を入れて押す」を左端の縦幹線から同じ深さで分け、それぞれの下に水押し・空気ガス押し、固形ピグ・アイスピギングを置いた。
+- 以下の図1〜3は、改稿後はそれぞれ図2〜4。
 - 図1。Wikimedia Commons の「Foto aseptischer hygienischer Molch」（作者 URESH AG、2016年8月31日、CC BY-SA 4.0）。食品・医薬品向けの無菌・衛生仕様の固形ピグの実物。固形ピグの節で、栓の形を見るために使う。オリジナル（4256×2832）を幅1400 pxの WebP にリサイズしただけである。
 - 図2。HPS Product Recovery Solutions 公式チャンネルの "How HPS Pigging Systems Work - A Quick Demo"（https://www.youtube.com/watch?v=699YihgBY6E）。衛生仕様のピグが残液を送り、発射・回収の装置を往復する実演。
 - 図3。Nivalis-Tech Ice Pigging 公式チャンネルの "Mayonnaise demonstration"（https://www.youtube.com/watch?v=IJPOtWPbEoQ）。粘度の高い食品を氷の栓で押し出す実演。氷の節の「冷たくて粘度の高い製品」に合わせる。

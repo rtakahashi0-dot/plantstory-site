@@ -1,49 +1,64 @@
 ---
-title: 配管に残った製品を、どう押し出すか
-dek: 水、空気、固形のピグ、氷。残った製品の押し出しは、この四つに大別できます。どれが合うかは、配管の形と、回収が主か洗浄が主かで分かれます。
-description: 食品・飲料工場の配管に残った製品の押し出しと回収について、水、空気、固形のピグ、アイスピギングを、ラインの条件から選べるように整理しました。
-purpose: 飲料・食品工場の技術者が、自社のライン条件に合う、配管の残液の押し出し・製品回収の方式を選べるようにする。
+title: 配管内の残液回収（水押し・エア・ピグ・アイスピギング）の違いと選び方
+dek: 品種替えのとき配管に残った製品を押し出す4つの方式について、仕組み、メーカーが公表している回収の数字と前提、詰まりや配管の制約などの弱点をQCDMSEの観点で整理し、自社ラインでどの方式を検討するか、メーカーに何を確認するかを判断できるようにします。
+description: 食品・飲料工場の配管に残った製品の押し出しと回収について、水押し、空気・ガス押し、固形ピグ、アイスピギングを比べました。回収率の公表値とその前提、配管・バルブの制約、ピグの詰まりや劣化、氷の使いにくい条件、国内で手に入る装置をまとめています。
+purpose: 飲料・食品工場の技術者が、配管の残液を押し出す4方式の仕組みと弱点を知り、自社ラインで検討する方式と、メーカーに確認する項目を判断できるようにする。
 kind: survey
 thumb: /images/articles/pipe-product-recovery/hygienic-pig.webp
 thumbAlt: 衛生仕様の固形ピグが、大きさのちがう6個、白い背景に並んでいる
 step: cip
 published: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-01
 related: [nivalis-ice-pigging]
-keywords: [製品回収, ピギング, アイスピギング, 残液, 品種替え, CIP, 押し出し]
+keywords: [製品回収, 残液回収, ピギング, ピグ, アイスピギング, 氷スラリー, エアブロー, 品種替え, CIP, 押し出し]
 ---
 
 import Figure from '../../components/Figure.astro';
 import YouTubeFigure from '../../components/YouTubeFigure.astro';
+import PushOutTree from '../../components/figures/PushOutTree.astro';
 
-品種替えや移送のあと、配管には製品が残ります。多くの工場では、これを水で押し出します。境目で製品と水が混ざるので、その区間は捨てることになります。
+品種替えや移送のあと、配管には製品が残ります。水で押し出すと境目で製品と水が混ざり、その区間は捨てることになります。配管が長く太いほど、捨てる量も増えるのが悩みどころです。
 
-残液の扱い方は、大別すると四つあります。水で押す、空気やガスで押す、固形のピグで押す、氷のシャーベットで押す、です。
+押し出し方は4つあります。仕組みと公表されている数字、弱点を表にまとめ、選ぶときに確認する項目を挙げました。
 
-私は、選ぶときは次の三つでまず切り分けるのがよいと思います。固形のピグが通る配管にできるか。回収が主か、洗浄が主か。製品は冷たくて粘度が高いか、水に近いか。読みながら、自社の配管がどれに当たるかを見ていけるように、方式ごとに制約を書きます。
+## 4つの押し出し方
 
-## 水で押す
+分け方の軸は製品と押す側のあいだに栓があるかどうかです。栓を入れて押すことをピギングと呼び、その栓をピグと呼びます。ピグは配管の内径より少し太い、弾力のある円柱や球です。
 
-特別な装置は要りません。いまある配管のままでできます。その代わり、境目の混ざりは避けられません。配管が長く、太いほど、捨てる量は増えます。
-
-アイスピギングのメーカーであるNivalis Techは、水で洗うなら1.5〜3.0 m/sの流速が要ると書いています。太い配管では、その速さを全長で出すのは難しい、というのが同社の説明です。[^nivalis-faq]
-
-方式の比較に使える「水だけでどれだけ回収できるか」という数字は、今回はほとんど見つかりませんでした。日本の食品・飲料工場でも、品種替えの基本はこの方法だと考えています。
-
-## 空気やガスで押す
-
-ピグを使わず、圧縮空気だけで残液を飛ばす方法もあります。ただ、回収率がいくらかという、条件のついた公表は、今回見つかりませんでした。粘度が高い製品ほど、壁に残りやすいのは、仕組みから想像がつきます。空気が製品に混ざると、発泡や酸化の原因にもなります。
-
-固形のピグを空気やガスで押す話とは、分けて考えた方がよいです。英国のHPSは、ピグを押す気体として、ろ過した圧縮空気がいちばんよく使われるとしたうえで、ワインなど酸素に当てたくない製品には二酸化炭素を使う、と書いています。窒素は、空気を避けたい場合の別の選択肢として挙げています。[^hps-prop]
-
-## 固形のピグで押す
-
-配管内径より少し大きい栓（ピグ）を入れ、空気、水、次の製品などで押して、残った製品を先へ送ります。入口と出口に、ピグを出し入れする装置が要ります。[^hps-what]
+アイスピギングは栓のかわりに氷スラリーを使います。スラリーは、細かい固体が液に混ざってどろりと流れる状態のことで、ここでは細かい氷と水のシャーベットです。
 
 <Figure
   n={1}
+  caption="残液の押し出し方の分類。「流体で直接押す」と「栓を入れて押す」は同じ階層で分かれ、それぞれの下に2つの方式がある。"
+>
+  <PushOutTree />
+</Figure>
+
+| 方式 | 仕組み | 公表されている回収の数字 | 主な弱点 |
+| --- | --- | --- | --- |
+| 水押し | 水を流して製品を押す。特別な装置は要らない | 回収向けの数字は少ない。洗い流すための方法、とする説明が多い | 境目で混ざる。壁をこするには1.5〜3.0 m/sの流速が要る[^nivalis-faq][^nivalis-equip] |
+| 空気・ガス押し | 圧縮空気などで製品を吹き出す | 20〜60%（ピグメーカーの比較） | 壁や低い所に残る。泡立ち、酸化。残った製品が乾いて落ちにくくなる[^hps-compare][^downer] |
+| 固形ピグ | ピグを空気、水、次の製品で押す。発射と受けの装置が要る | 満たした配管から最大99.5%、約99%、99.9%（各メーカー） | ピグが通る配管とバルブに限る。ピグの詰まり、摩耗、劣化[^hps-pig][^dairyfoods][^pushkun][^hps-valve][^hisaka] |
+| アイスピギング | 氷スラリーをポンプで入れ、水や次の製品で押す | 水押しより10〜40%多い。食品向けページでは95%超が多い、とも書く | 熱いラインに弱い。こびりついた汚れは取れない。氷は使い捨て[^nivalis-faq][^nivalis-food] |
+
+回収の数字はどれもメーカーの公表値で、条件はそろっていません。ピグの数字は、ピグが通る区間だけの値です。タンクや枝管は含みません。
+
+## 方式ごとの補足
+
+### 水押し
+
+いまの配管のまま始められます。その代わり、境目の混ざりは避けられません。洗浄用の流速（1.5〜3.0 m/s）を太い配管の全長で出すのは難しい、とアイスピギングのメーカーは書いています。[^nivalis-faq]
+
+### 空気・ガス押し
+
+水を使わずに済みます。ただし、配管の低い所や行き止まり（デッドレグ）に製品が残り、空気で乾いて洗剤でも落ちにくくなることがあります。空気で泡立ったクリームが、製品に戻せなくなった例もあります。[^downer]
+
+### 固形ピグ
+
+<Figure
+  n={2}
   frame="media"
-  caption="食品・医薬品向けの、無菌・衛生仕様の固形ピグの一例です。両端のふくらみ（リップ）が管内壁に密着する形で、大きさのちがうものが並んでいます。"
+  caption="食品・医薬品向けの、衛生仕様の固形ピグの一例。両端のふくらみが管の内壁に密着する。"
   source={{ name: "URESH AG", title: "Foto aseptischer hygienischer Molch", url: "https://commons.wikimedia.org/wiki/File:Foto_aseptischer_hygienischer_Molch.jpg" }}
   license={{ name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" }}
 >
@@ -51,61 +66,88 @@ import YouTubeFigure from '../../components/YouTubeFigure.astro';
 </Figure>
 
 <YouTubeFigure
-  n={2}
+  n={3}
   videoId="699YihgBY6E"
   title="How HPS Pigging Systems Work - A Quick Demo"
-  caption="メーカー公式の実演です。衛生仕様のピグが、残った液をタンクへ送り、発射・回収の装置のあいだを自動で往復する流れを見てください。チャンネルは HPS Product Recovery Solutions です。"
+  caption="メーカー公式の実演。ピグが残液をタンクへ送り、発射と受けの装置のあいだを自動で往復する。チャンネルは HPS Product Recovery Solutions。"
   channel="HPS Product Recovery Solutions"
   channelUrl="https://www.youtube.com/@HPSProductRecoverySolutions"
 />
 
-回収率の数字は、メーカーによって「配管を満たした状態から99.5%まで」[^hps-pig]、「最大98%」[^inoxpa]、「99.9%」[^pushkun]と出ています。いずれもメーカーの主張です。タンクや、ピグが通らない枝管まで含めた数字ではありません。HPSは、1.5Dの90度ベンドでもこの回収率を保てる、としています。
+| 項目 | 公表されている内容 |
+| --- | --- |
+| 配管の条件 | 内径が一定で、計器や弁の出っ張りがないこと。曲がりは1.5D（管径の1.5倍の半径）の90度ベンドを通る。曲がりが多いとピグの寿命が縮む[^hps-pig][^dairyfoods] |
+| バルブ | 開いたとき配管と同じ穴になるボール弁や三方弁。バタフライ弁は通れない[^hps-valve] |
+| ピグの材料 | 食品用シリコーン（CIPで最大250℃）。PTFE製もある[^hps-pig][^hisaka] |
+| ピグの寿命 | 平均30 km（HPS）[^hps-pig] |
+| 押す流体 | ろ過した圧縮空気が多い。酸素を嫌う製品はCO2や窒素[^hps-prop] |
+| 速さ | 0.9〜1.5 m/s（3〜5 ft/s）が目安。終わり際に加速しやすい[^downer] |
 
-候補になるのは、粘度が高く、捨てると惜しい製品です。INOXPAはチョコレートやジャム、化粧クリームなどを主な用途に挙げています。[^inoxpa]新しいラインか、いまある配管をピグが通る形に直せる場合です。
+ゴム製のピグでは膨潤による詰まり、受けるときの破損、劣化や削れによる異物混入が問題になります。日阪プロダクツはこれを理由にPTFE製のピグを出しています。磁石を内蔵して位置を検知でき、取り出さずにCIP・SIPできる、という説明です。[^hisaka]GEAのVARICOVERも、全自動型では運転中にピグを取り出しません。[^gea-var]
 
-いちばん大きい制約は、配管の形です。ピグが通るバルブは、開いたときに配管内径と同じ穴で、途中に邪魔がないものに限ります。バタフライバルブは、ピグの通路には使えない、とHPSは書いています。[^hps-valve]既存のラインに後から入れるときは、バルブの交換や、発射・回収の装置の追加が必要になることが多いです。
+### アイスピギング
 
-現場では、ゴム製のピグが膨潤して詰まる、止めるときに壊れる、劣化や着香で製品に混ざる、といったことが問題になります。日阪プロダクツは、これらを理由にPTFE製のピグを出し、インラインのままCIPやSIPができるとしています。殺菌後の工程でも使った例がある、と書いています。[^hisaka]
+| 項目 | 公表されている内容 |
+| --- | --- |
+| 配管 | 主に内径25〜100 mm、長さ5 m未満〜500 m。径の変化や曲がりも通る |
+| 通れない所 | 断面5 mm未満（スプレーボール、ノズル、ストレーナー）。大きなタンク |
+| 氷の量 | 最低でも配管容積の1/3が目安。先頭は配管を冷やすうちに溶ける |
+| 合う製品 | 冷たく粘度の高い製品。熱いラインと、ピグが通る配管での回収は固形ピグの方がよい、とメーカー自身が書く |
+| 詰まったとき | 時間がたてば溶ける |
+| 使った氷 | 再利用できない。添加剤に応じて処分 |
 
-ピグそのものの洗浄も、設計に入ります。自動の装置では、ピグを配管から出さずにCIPする形があります。GEAのVARICOVERは、手動、半自動、全自動を用意しており、全自動では運転中にピグを取り出さない、としています。[^gea-var]
-
-日本では、この方式の選択肢はあります。GEAジャパンが飲料向けの自動ピグシステムを出しており、[^gea-jp]株式会社OEGのPUSHKUN、日阪プロダクツ、ポリユニオン工業もあります。[^pushkun][^hisaka][^poly]
-
-海外の代表的なメーカーとしては、英国のHPS（1995年から）、スペインのINOXPA、ドイツのKIESELMANNなどがあります。KIESELMANNは、従来の水洗いと比べて水を最大80%減らせると主張しています。[^kiesel]これもメーカーの数字です。
-
-## 氷で押す
-
-氷と水のシャーベットを栓のかわりに使う方法です。ポンプでは液体として送れますが、配管の中では固まりのように動き、壁もこすりながら進みます。固形のピグと違い、径が変わったり、曲がったりする配管でも形を変えて通れます。詰まった場合は溶ける、というのが、水道向けにこの技術を出している側の説明です。[^veolia]
-
-ただし、製品回収に限れば、固形のピグを通せる配管では、固形のピグのほうが上だ、とNivalis自身が書いています。向くのは「冷たくて粘度の高い製品」で、熱いラインや、工具で削る必要がある汚れには向かない、ともあります。[^nivalis-faq]食品工場向けの常設機NIV500の数字の読み方は、[氷スラリーで配管に残った製品を押し出して回収するアイスピギング装置：英Nivalis Tech](/articles/nivalis-ice-pigging/)に書きました。
+出典：[^nivalis-faq]
 
 <YouTubeFigure
-  n={3}
+  n={4}
   videoId="IJPOtWPbEoQ"
   title="Mayonnaise demonstration"
-  caption="メーカー公式の実演です。粘度の高い食品（マヨネーズ）を、氷の栓で配管から押し出す様子を見てください。冒頭に別業種の比較図が出ることがあります。配管とタンクの中を見てください。チャンネルは Nivalis-Tech Ice Pigging です。"
+  caption="メーカー公式の実演。粘度の高い食品（マヨネーズ）を氷の栓で配管から押し出す。チャンネルは Nivalis-Tech Ice Pigging。"
   channel="Nivalis-Tech Ice Pigging"
   channelUrl="https://www.youtube.com/@Nivalis-Tech"
 />
 
-日本では、水道管と下水管の洗浄に2011年から使われています。[^icepig]食品・飲料工場向けのNIV500を国内で扱っている会社は、2026年11月時点では見つかりませんでした。海外の水道向けサービスとしては、SUEZもIce Piggingの名前で出しています。[^suez]
+工場向けの常設機の数字は[氷スラリーで配管に残った製品を押し出して回収するアイスピギング装置：英Nivalis Tech](/articles/nivalis-ice-pigging/)にまとめました。
+
+## 方式の比較
+
+設備はQCDMSE（品質・コスト・生産性・運転保全・安全衛生・環境）全体で選びます。押し出し方で差が出やすいのは、次の5つです。
+
+- 回収量（Q・C）：製品に戻せる量
+- 製品への影響（Q）：混ざり、泡立ち、酸化
+- 配管の条件（D）：いまの配管で使えるか
+- 運転保全（M）：詰まり、摩耗、消耗品
+- 衛生・排水（S・E）：残りと洗浄、排水の量
+
+| 観点 | 水押し | 空気・ガス押し | 固形ピグ | アイスピギング |
+| --- | --- | --- | --- | --- |
+| 回収量（Q・C） | 境目は捨てる | 20〜60%（他社比較） | 最大99.5%など | 水押しより10〜40%多い |
+| 製品への影響（Q） | 境目で薄まる | 泡立ち、酸化 | ピグが仕切るので押す流体と触れない[^downer] | 境目に氷水が混ざる |
+| 配管の条件（D） | いまのまま | いまのまま | 内径一定、通れる弁。後付けは改造が多い | 径の変化や曲がりも通る。5 mm未満は不可 |
+| 運転保全（M） | 特になし | 空気の質の管理 | ピグの詰まり、摩耗、交換 | 製氷機の保守、氷の処分 |
+| 衛生・排水（S・E） | 排水が多い | 低い所に残り、乾く | 残りが少なくCIPが短い、とする | 洗浄の前段に使える。使った氷は処分 |
+
+出典は前の表と同じです。
 
 ## 選ぶとき、確認すること
 
-公表されている範囲を、選ぶときの目安としてまとめると、次のとおりです。
+- 製品の粘度と温度。熱いラインか、冷たいか。
+- ピグが通る配管にできるか。バタフライ弁、計器の出っ張り、曲がりの数。
+- 回収したい区間に、タンクや枝管が含まれるか。
+- 回収の数字の前提。満たした配管からか、どの粘度の製品か。
+- 境目の検知方法。密度、Brix、導電率、温度など、いまある計器で見られるか。[^nivalis-food]
+- 押す流体の質。圧縮空気のろ過、CO2や窒素の要否。
+- 国内での手配と保守。
 
-| 方式 | 合いやすい条件 | 使いにくい条件・注意 |
-| --- | --- | --- |
-| 水 | いまの配管のまま始められる。粘度が低く、捨てる量が許容できる場合 | 長い・太い配管では混ざり区間が増える。水洗いに速い流れが要る、という説明がある |
-| 空気・ガス（ピグなし） | 壁に残りにくい、低粘度の液 | 発泡や酸化。粘度が高いと残りやすい。回収率の公表は少ない |
-| 固形のピグ | 粘度の高い製品の回収。ピグが通る配管にできる場合 | バタフライバルブなど、ピグが通れない形。後付けは配管の改造が要ることが多い。ピグの詰まりや劣化 |
-| 氷 | 固形のピグが通りにくい配管。回収より洗浄が主の場合もある。冷たく粘度の高い製品 | 熱いライン。固形ピグが通る配管での回収。こびりついた汚れ。食品工場向け常設機の国内取扱いは未確認 |
-
-新しいラインで、粘度の高い製品を何度も切り替えるなら、固形のピグを先に検討するのがよいと思います。いまある飲料ラインを大きく変えず、水の混ざりを減らしたい、あるいは洗浄を足したい、という場合に、氷が候補になります。熱いラインや、固形のピグがすでに通る配管なら、氷より固形のピグです。
+国内では、固形ピグはGEAジャパン、株式会社OEGのPUSHKUN、日阪プロダクツ、ポリユニオン工業が出しています。[^gea-jp][^pushkun][^hisaka][^poly]海外ではHPS（英）、INOXPA（西）、KIESELMANN（独）などがあります。KIESELMANNの主張では、水洗いと比べて水を最大80%減らせます。[^inoxpa][^kiesel]アイスピギングは国内では水道管と下水管で2011年から使われています。[^icepig]食品・飲料工場向けの常設機を国内で扱う会社は、2026年12月時点で見つかりませんでした。
 
 [^nivalis-faq]: [Nivalis Tech「Frequently Asked Questions」](https://nivalis-tech.com/about-us/frequently-asked-questions)
+[^nivalis-equip]: [Nivalis Tech「Equipment sales and supply」（水押しは製品を混ぜて薄める、という説明）](https://nivalis-tech.com/services/equipment-sales-and-supply)
+[^nivalis-food]: [Nivalis Tech「Food industry pipe cleaning」（95%超の回収、境目の検知方法）](https://nivalis-tech.com/industries/food)
+[^hps-compare]: [HPS「Pigging vs Flushing vs Air Purging: The Clear Comparison in Product Recovery」2025年8月22日（空気押しの回収率20〜60%。ピグメーカーによる比較）](https://www.hps-pigging.com/pigging-vs-flushing-vs-air-purging-the-clear-comparison-in-product-recovery/)
+[^downer]: [Downer「Planning a Pigging System? What Food Processors Need to Consider」Beverage Online、2000年3月16日（空気押しの残り、クリームの泡立ち、ピグの速さ）](https://www.beverageonline.com/doc/planning-a-pigging-system-what-food-processor-0002)
+[^dairyfoods]: [Dairy Foods「Dairy plants use pigging systems to recover product, reduce waste」2015年4月6日（GEAの約99%、内径一定、曲がりとピグ寿命）](https://www.dairyfoods.com/articles/91078-dairy-plants-use-pigging-systems-to-recover-product-reduce-waste)
 [^hps-prop]: [HPS「Propellants Used in Pigging: Which Is Best for You?」2023年5月5日](https://www.hps-pigging.com/propellants-used-in-pigging-which-is-best-for-you/)
-[^hps-what]: [HPS「What is Pigging? How Pigging Works」](https://www.hps-pigging.com/about-hps/what-is-pigging/)
 [^hps-pig]: [HPS「Pipeline Pigs for Hygienic and Sanitary Liquid Product Recovery」](https://www.hps-pigging.com/pipeline-pigging-products-services-and-equipment/equipment/hps-pigs/hygienic-pigs/)
 [^hps-valve]: [HPS「Common Valves in Hygienic Pigging Systems」2020年8月20日](https://www.hps-pigging.com/common-valves-in-hygienic-pigging-systems/)
 [^inoxpa]: [INOXPA「SilPig Product Recovery System」](https://www.inoxpa.com/en/products/systems/product-recovery/sanitary-pigging-systems-silpig)
@@ -115,6 +157,4 @@ import YouTubeFigure from '../../components/YouTubeFigure.astro';
 [^gea-jp]: [GEAジャパン「製品回収装置「自動ピグシステム」」（イプロス）](https://pr.mono.ipros.com/gea-pe/product/detail/2000205721/)
 [^poly]: [ポリユニオン工業「P.P.S (PIG PIPING SYSTEM)」](https://www.polyunion.jp/pps.html)
 [^kiesel]: [KIESELMANN「Pigging technology」](https://www.kieselmann.com/units/pigging-technology)
-[^veolia]: [Veolia「Limpieza de tuberías con hielo」](https://www.veolia.es/soluciones/agua/agua-urbana/distribucion/limpieza-hielo)
 [^icepig]: [アイスピグ研究会「工法紹介」](https://www.icepig.org/method/)
-[^suez]: [SUEZ「Ice Pigging: Efficient Pipe Cleaning for Utilities」](https://www.suez.com/en/north-america/water-technologies/ice-pigging)
