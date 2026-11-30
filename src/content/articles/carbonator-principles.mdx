@@ -23,7 +23,7 @@ import YouTubeFigure from '../../components/YouTubeFigure.astro';
 
 <Figure
   n={1}
-  caption="炭酸化方式の分類。加圧タンク式、インライン式、膜式、キャビテーション式は同じ階層で分かれ、インライン式だけがベンチュリー・高圧ノズル、スタティックミキサー、特殊形状の滞留管に枝分かれする。"
+  caption="炭酸化方式の分類。加圧タンク式、インライン式、膜式、キャビテーション式は同じ階層で分かれ、インライン式だけがベンチュリー・高圧ノズル、スタティックミキサー、特殊形状の滞留管に枝分かれする。キャビテーション式の下の小さな字は装置の例で、枝分かれではない。"
 >
   <CarbonationTree />
 </Figure>
@@ -141,7 +141,11 @@ Alfa LavalのCARBOBLENDは多孔質のディスクや焼結管を使わずに配
 
 ### キャビテーション、高せん断
 
-キャビテーションは流れのなかで局所的に圧力を下げて気泡を生じさせ、それがつぶれる力で混ぜ、ガスを細かく分散する現象です。ドイツのCavitator Systemsはこの力で混合、カーボネーション、充填時の泡立ち防止ができる、としています。日本ではコーレンスが総代理店です。[^correns]イタリアのSOLDO Cavitatorsも炭酸化を1台でできると謳っていますが、会社は別で、炭酸飲料の第三者データは見当たりません。こちらは[飲料ラインのキャビテーション装置（回転式・静止式）の違いと選び方](/articles/soldo-cavitators/)に書きました。
+キャビテーションは、流れの中で圧力が液の蒸気圧より下がった所に泡ができ、圧力が戻った所でその泡がつぶれる現象です。つぶれるときの衝撃で、CO2の泡をさらに細かく割って溶かします。
+
+炭酸化用の例がドイツのCavitator Systemsです。動く部品はありません。ポンプで押した液を、鋭い縁の板を流れに直交して並べた容器に通し、板と容器のすきまでキャビテーションを起こします。[^cavsyspat]公式にある数字は流量2〜60 m3/h、系内の液量が4 m3/hまでで約3 L、材料は1.4301（SUS304相当）以上で、CIPできるとしています。[^cavsys]CO2はほぼ100%溶け、泡立ちが減って充填能力が最大40%上がる、充填温度を12℃から18℃に上げた例がある、という説明もあります。[^cavsyshome]いずれもメーカーの数字です。日本ではコーレンスが総代理店です。[^correns]
+
+回転するローターでキャビテーションを起こし、溶解や加熱まで1台で行う装置もあります。こちらは[混合・溶解・炭酸化・加熱を1台で行う回転式キャビテーション装置](/articles/soldo-cavitators/)にまとめました。
 
 Kronesはキャビテーションによる炭酸化は以前からあるが、圧力損失（エネルギー）が大きいので自社では使わず、可変の高圧ノズルにした、と書いています。流速が変わるときに、固定のキャビテーションノズルを複数切り替える必要が出る、とも指摘しています。[^evoco2]これも一方のメーカーの見解です。採用するなら、圧力損失と、流量が落ちたときの溶解の安定を、対象の液で見るべきです。
 
@@ -172,7 +176,7 @@ Bevcorp（JBT Marel）のMicroBlendは、質量流量計でシロップ、水、
 | スタティックミキサー／溶解管 | Pentair Haffmans CCR、Tetra Pak、Alfa Laval CARBOBLEND | CCRは注入精度±0.1 g/L（2.0〜9.99 g/L）。CARBOBLENDは最大7 g/L、分析計±0.05 g/L（注入精度かは未記載）。Tetraは数値なし |
 | 特殊形状の滞留管 | コルゲート管・らせん管などの特許例 | 工場用カーボネーターとしてのg/L精度は、参照した特許にはなし |
 | 膜 | Liqui-Cel（Solventum） | 炭酸化のg/L精度は公式になし。モジュール例は1〜11 m3/h |
-| キャビテーション | Cavitator Systems、SOLDO（別会社） | 炭酸飲料での精度の第三者データ、公式のg/L精度は今回なし |
+| キャビテーション | Cavitator Systems（障害板を並べた静止式） | 2〜60 m3/h。公式のg/L精度と、炭酸飲料での第三者データは今回なし |
 | 循環炭酸化（単独機） | KHS Innopro CX | 0.5〜10 g/L、最大74,000 L/h。g/L精度は未公表。ロスなし、という説明 |
 
 ## 選ぶとき、確認すること
@@ -215,6 +219,9 @@ Bevcorp（JBT Marel）のMicroBlendは、質量流量計でシロップ、水、
 [^bevcorp]: [JBT Marel「Bevcorp MicroBlend」](https://cms.jbtmarel.com/en/products/bevcorp-microblend/)
 [^iwai]: [岩井機械工業「溶解・調合｜各種システム」](https://www.iwai.co.jp/products/others.html)
 [^correns]: [コーレンス「CavitatorSystems社のご紹介」](https://www.correns.co.jp/supplier/cavitator-systems/)
+[^cavsys]: [Cavitator Systems「Gas-Dosierung」（CAVSYS Cavitator C、ドイツ語）](https://cavitator-systems.com/gasdosierung.html)
+[^cavsyshome]: [Cavitator Systems 公式（充填能力、充填温度の事例、ドイツ語）](https://cavitator-systems.com/)
+[^cavsyspat]: [ドイツ特許 DE 10 2005 037 026 B4「Kavitationsmischer」（Cavitator Systems GmbH、2010年登録）](https://patents.google.com/patent/DE102005037026B4/de)
 [^gv]: [Anton Paar Wiki「Carbon dioxide in beverages」（1 vol ≒ 1.96 g/L、Ashurst et al., 2017）](https://wiki.anton-paar.com/en/carbon-dioxide-in-beverages/)
 [^fob]: [MG Newell「Using Membrane Contactors to Carbonate or Nitrogenate Liquids」（PDF）](https://www.mgnewell.com/wp-content/uploads/2025/07/Nitrogenation-and-Carbonation-of-Liquids.pdf)
 [^vidal]: [Mondot & Vidal「Use of membrane contactor in enology」（Infowine、Blank & Vidal 2013を含む資料）](https://www.infowine.com/wp-content/uploads/2024/04/17648-4-Mondot-Vidal-use-membrane-contactor-1.pdf)

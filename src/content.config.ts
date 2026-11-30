@@ -10,7 +10,8 @@ const articles = defineCollection({
     description: z.string(),
     // 読む人がこの記事で得られること。一文。画面には出さない。
     purpose: z.string(),
-    // maker: 特定メーカーの装置を読む。survey: 方式を比べて選ぶ。ラベルは site.ts の KINDS。
+    // maker: 装置を読む（1社の装置、または1つの装置技術を複数メーカーの例で）。survey: 方式を比べて選ぶ。ラベルは site.ts の KINDS。
+    // maker 項目は、1社を扱う maker 記事では書く。装置技術を複数メーカーの例で紹介する記事では省く。
     kind: z.enum(['maker', 'survey']),
     // 工程に属さない調査記事は省略してよい。
     step: z.enum(['handling', 'dissolving', 'deaeration', 'homogenizing', 'sterilization', 'cip']).optional(),
@@ -24,8 +25,6 @@ const articles = defineCollection({
     thumbAlt: z.string().optional(),
     keywords: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
-  }).refine((d) => d.kind !== 'maker' || !!d.maker, {
-    message: 'kind: maker の記事には maker が要る',
   }),
 });
 
