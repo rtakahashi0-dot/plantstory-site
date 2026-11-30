@@ -106,11 +106,12 @@ Nivalisのときと同じく、メーカーサイトの製品写真は、転載�
 
 概要記事「蒸気で直接温めるか、壁越しに温めるか」には、権利が確認でき、方式の違いが写った写真・公式映像が見当たらなかったので、図は入れてない。
 
-### 混ぜる・溶かす・炭酸を入れるを1台で、というSOLDO（2026年11月29日）
+### キャビテーションで混合・溶解・炭酸化を1台に集約：伊SOLDO Cavitators（2026年12月1日改稿）
 
-SOLDO Cavitators のサイト写真も、転載条件が見当たらなかったので使っていない。入れたのは公式映像1本だけである。
+SOLDO Cavitators のサイト写真も、転載条件が見当たらなかったので使っていない。入れたのは自作の模式図1点と、公式映像1本である。
 
-- 図1。Soldo Cavitators 公式チャンネルの "Soldo Cavitators - Controlled Cavitation for the Food and Beverage Industry!"（https://www.youtube.com/watch?v=RZJZLJpUgvs）。横置きのステンレス製本体と配管への接続。食品・飲料向けの紹介だが、炭酸飲料の効果を示す数字は映らない旨をキャプションに書いた。
+- 図1。穴あきローターとステーターのすきまでキャビテーションが起きる模式図（`SoldoRotorStator.astro`）。形状は実機と同一ではない旨をキャプションに書いた。
+- 図2。Soldo Cavitators 公式チャンネルの "Soldo Cavitators - Controlled Cavitation for the Food and Beverage Industry!"（https://www.youtube.com/watch?v=RZJZLJpUgvs）。横置きのステンレス製本体と配管への接続。食品・飲料向けの紹介だが、炭酸飲料の効果を示す数字は映らない旨をキャプションに書いた。
 
 候補にして使わなかったもの：
 
