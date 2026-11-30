@@ -1,0 +1,45 @@
+---
+// 加熱方式の分類図：間接加熱 vs 直接蒸気加熱（インジェクション／インフュージョン）
+---
+<svg viewBox="0 0 680 294" width="680" height="294" role="img" aria-label="加熱方式は間接加熱と直接蒸気加熱の二つに分かれ、直接蒸気加熱はさらにインジェクションとインフュージョンに分かれる" class="w-full h-auto block">
+  <rect x="0" y="0" width="680" height="294" fill="#F4F0E8" />
+
+  <!-- Root node -->
+  <rect x="260" y="14" width="160" height="34" rx="4" fill="#1F1D1A" />
+  <text x="340" y="36" text-anchor="middle" fill="#F4F0E8" font-size="13.5" font-weight="600" letter-spacing="0.06em">加熱・殺菌の方式</text>
+
+  <!-- Branches from root to Indirect / Direct -->
+  <path d="M340 48 v18 H155 v16 M340 66 H495 v16" fill="none" stroke="#1F1D1A" stroke-width="1.4" />
+
+  <!-- Left: Indirect heating -->
+  <rect x="28" y="82" width="254" height="86" rx="5" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="1.5" />
+  <text x="155" y="106" text-anchor="middle" fill="#1F1D1A" font-size="14" font-weight="600">間接加熱</text>
+  <text x="155" y="126" text-anchor="middle" fill="#5A554E" font-size="11.5">プレート・チューブ・かき取り式</text>
+  <text x="155" y="145" text-anchor="middle" fill="#5A554E" font-size="11">伝熱壁越しに加熱（蒸気は液に入らない）</text>
+  <text x="155" y="160" text-anchor="middle" fill="#5A554E" font-size="9.8">熱回収しやすい／伝熱面の汚れが課題</text>
+
+  <!-- Right: Direct steam heating -->
+  <rect x="330" y="82" width="322" height="52" rx="5" fill="#2F5D62" fill-opacity="0.1" stroke="#2F5D62" stroke-width="1.6" />
+  <text x="491" y="104" text-anchor="middle" fill="#1F1D1A" font-size="14" font-weight="600">直接蒸気加熱</text>
+  <text x="491" y="123" text-anchor="middle" fill="#2F5D62" font-size="11">食品用蒸気を製品に直接触れさせて急速加熱</text>
+
+  <!-- Sub-branches under Direct -->
+  <path d="M491 134 v16 H408 v14 M491 150 H574 v14" fill="none" stroke="#2F5D62" stroke-width="1.4" />
+
+  <!-- Sub 1: Injection -->
+  <rect x="330" y="164" width="156" height="62" rx="5" fill="#F4F0E8" stroke="#2F5D62" stroke-width="1.4" />
+  <text x="408" y="185" text-anchor="middle" fill="#1F1D1A" font-size="12.5" font-weight="600">インジェクション（注入）</text>
+  <text x="408" y="203" text-anchor="middle" fill="#5A554E" font-size="10.5">配管内の液の流れへ</text>
+  <text x="408" y="218" text-anchor="middle" fill="#5A554E" font-size="10.5">蒸気を吹き込む</text>
+
+  <!-- Sub 2: Infusion -->
+  <rect x="496" y="164" width="156" height="62" rx="5" fill="#F4F0E8" stroke="#2F5D62" stroke-width="1.4" />
+  <text x="574" y="185" text-anchor="middle" fill="#1F1D1A" font-size="12.5" font-weight="600">インフュージョン</text>
+  <text x="574" y="203" text-anchor="middle" fill="#5A554E" font-size="10.5">蒸気で満たした空間へ</text>
+  <text x="574" y="218" text-anchor="middle" fill="#5A554E" font-size="10.5">液を膜・滴にして落とす</text>
+
+  <!-- Flash cooling note spanning both Direct methods -->
+  <rect x="330" y="236" width="322" height="44" rx="4" fill="#2F5D62" fill-opacity="0.08" stroke="#2F5D62" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="491" y="254" text-anchor="middle" fill="#2F5D62" font-size="10.5" font-weight="500">共通：凝縮した水分は後段のフラッシュ冷却で</text>
+  <text x="491" y="270" text-anchor="middle" fill="#2F5D62" font-size="10.5" font-weight="500">蒸発させ、元の水分量・濃度に合わせられる</text>
+</svg>
