@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" role="img" aria-labelledby="t d">
+  <title id="t">ドラムの中の粘い原料をプレートで押し出す</title>
+  <desc id="d">ドラム缶の断面。液面に乗った板が下がり、壁をかきながら、右の配管へ原料を押し出す。</desc>
+  <rect width="160" height="100" fill="#F4F0E8"/>
+  <!-- drum walls -->
+  <path d="M28 10 v80 h88 v-80" fill="none" stroke="#1F1D1A" stroke-width="4"/>
+  <line x1="28" y1="90" x2="116" y2="90" stroke="#1F1D1A" stroke-width="4"/>
+  <!-- product -->
+  <rect x="31" y="48" width="82" height="40" fill="#2F5D62"/>
+  <!-- follower plate + stem -->
+  <line x1="72" y1="8" x2="72" y2="48" stroke="#1F1D1A" stroke-width="4"/>
+  <rect x="32" y="44" width="80" height="10" fill="#1F1D1A"/>
+  <rect x="30" y="46" width="8" height="8" fill="#C9D6D3"/>
+  <rect x="106" y="46" width="8" height="8" fill="#C9D6D3"/>
+  <!-- outlet -->
+  <rect x="116" y="62" width="38" height="16" fill="#2F5D62" stroke="#1F1D1A" stroke-width="3"/>
+  <line x1="122" y1="70" x2="142" y2="70" stroke="#F4F0E8" stroke-width="3"/>
+  <path d="M140 65 L150 70 L140 75 z" fill="#F4F0E8"/>
+</svg>
