@@ -1,25 +1,25 @@
 ---
 title: 混合・溶解・炭酸化・加熱を1台で行う回転式キャビテーション装置
-dek: 回転するローターで液の中に泡をつくってつぶし、その力で混合・溶解・均質化・炭酸化・加熱をまとめて行う装置について、仕組み、受け持てる工程、主なメーカーの公表仕様と弱点、試験で測る項目をまとめています。
-description: ローター・ステーター型のハイドロダイナミック・キャビテーション装置が、混合・溶解・均質化・炭酸化・加熱を1台にまとめる仕組みを書いています。Hydro Dynamics ShockWave Power Reactor、APV Cavitator、SOLDO Cavitatorsの公表仕様、壊食・温度上昇・せん断・スケールアップの注意点、試験で測る項目をまとめています。
-purpose: 回転式キャビテーション装置について、仕組みと受け持てる工程、弱点、試験で測る項目を書く。
+dek: イタリアのSOLDO Cavitatorsについて、回転するローターで液の中に泡をつくってつぶし、混合・溶解・均質化・炭酸化・加熱を1台で行う仕組み、公表仕様、弱点、試験で測る項目をまとめています。
+description: SOLDO Cavitatorsの回転式キャビテーション装置が、混合・溶解・均質化・炭酸化・加熱を1台にまとめる仕組みを書いています。公表仕様、壊食・温度上昇・せん断の注意点、試験で測る項目をまとめています。
+purpose: SOLDOの回転式キャビテーション装置について、仕組みと受け持てる工程、公表仕様、弱点、試験で測る項目を書く。
 kind: maker
 thumb: /images/thumbs/soldo-cavitators.svg
 thumbAlt: モーターで回る、穴の並んだローターがケーシングの中にあり、穴のまわりに泡ができる模式図
 step: [dissolving, homogenizing, sterilization]
 published: 2026-11-29
-updated: 2026-12-01
+updated: 2026-12-05
 related: [hydrodynamic-cavitators, carbonator-principles, mix-and-carbonation]
-keywords: [キャビテーション, ハイドロダイナミック・キャビテーション, ローター, ステーター, ShockWave Power Reactor, APV Cavitator, SOLDO, 溶解, 均質化, 炭酸化, 加熱, 壊食]
+keywords: [キャビテーション, ハイドロダイナミック・キャビテーション, ローター, ステーター, SOLDO, 溶解, 均質化, 炭酸化, 加熱, 壊食]
 ---
 
 import Figure from '../../components/Figure.astro';
 import CavitationConsolidation from '../../components/figures/CavitationConsolidation.astro';
 import RotorStatorCavitator from '../../components/figures/RotorStatorCavitator.astro';
 
-炭酸飲料のラインでは、粉やシロップを溶かすタンク、均質機、カーボネーター、熱交換器を別々に並べるのが普通です。これを1台の回転機でまとめる、という装置が米国とイタリアのメーカーから出ています。
+炭酸飲料のラインでは、粉やシロップを溶かすタンク、均質機、カーボネーター、熱交換器を別々に並べるのが普通です。イタリアのSOLDO Cavitatorsは回転するローターで液の中に泡をつくってつぶし、混合・溶解・均質化・炭酸化・加熱を1台で行う装置です。
 
-使うのはキャビテーションです。仕組み、受け持てる工程、メーカーの公表仕様、弱点の順に見ていきます。最後に、試験で測る項目を挙げました。
+同じ原理の回転式と、動く部品のない静止式のメーカーは、[液体食品向けキャビテーション装置（回転式・静止式）の違いと選び方](/articles/hydrodynamic-cavitators/)にまとめました。
 
 ## 仕組み
 
@@ -38,44 +38,43 @@ import RotorStatorCavitator from '../../components/figures/RotorStatorCavitator.
 
 <Figure
   n={2}
-  caption="工程をまとめる考え方。従来は工程ごとに別の機械を並べるが、回転式キャビテーション装置は1台で複数の役目を受け持つ。どこまでをうたうかはメーカーで異なり、冷却や脱気が別に要る場合がある。"
+  caption="工程をまとめる考え方。従来は工程ごとに別の機械を並べるが、SOLDOの回転式キャビテーション装置は1台で溶解、均質化、炭酸化、加熱をうたう。冷却や脱気が別に要る場合がある。"
 >
   <CavitationConsolidation />
 </Figure>
 
-| 工程 | 従来の機械 | キャビテーションでの働き | うたうメーカー |
-| --- | --- | --- | --- |
-| 溶解・水和 | 攪拌タンク、溶解機 | 泡の衝撃で粉のダマをほぐし、液になじませる | Hydro Dynamics、APV、SOLDO |
-| 均質化・乳化 | 高圧ホモジナイザー | 油滴を細かくする | Hydro Dynamics、APV、SOLDO |
-| 炭酸化 | カーボネーター | CO2の泡を細かくして溶かす | SOLDO |
-| 加熱・殺菌 | 熱交換器 | 動力が液の中で熱になる。加熱面がないので焦げつかない、とする | Hydro Dynamics、APV、SOLDO（低温殺菌） |
+| 工程 | 従来の機械 | キャビテーションでの働き |
+| --- | --- | --- |
+| 溶解・水和 | 攪拌タンク、溶解機 | 泡の衝撃で粉のダマをほぐし、液になじませる |
+| 均質化・乳化 | 高圧ホモジナイザー | 油滴を細かくする |
+| 炭酸化 | カーボネーター | CO2の泡を細かくして溶かす |
+| 加熱・殺菌 | 熱交換器 | 動力が液の中で熱になる。加熱面がないので焦げつかない、とする |
 
-出典：[^hdfood][^apv][^carbon][^pasteur]
+出典：[^soldo][^carbon][^pasteur]
 
-炭酸化までうたうのはSOLDOだけです。Hydro Dynamicsの食品向け資料は用途に「炭酸の入らない飲料」を挙げています。[^hdfood]
+SOLDOは炭酸化も用途に挙げています。[^carbon]他社が何をうたうかは、[液体食品向けキャビテーション装置（回転式・静止式）の違いと選び方](/articles/hydrodynamic-cavitators/)にあります。
 
-## メーカーの例
+## 公表仕様
 
-元の技術を持つのはHydro Dynamicsです。食品・飲料向けはSPXが2011年に独占ライセンスを受け、いまはAPV FLOWがAPV Cavitatorとして売っています。[^hdlic][^apv]SOLDOは別の特許による装置です。[^patent]
+| 項目 | SOLDO Cavitators（伊、THREE-ES） |
+| --- | --- |
+| ローター | 円筒内の穴あきローター |
+| 流量 | 公式になし |
+| 動力・圧力 | 0.25〜250 kW（バッチ用は〜45 kW）。最低運転圧力1.5 bar |
+| 接液材料・洗浄 | ステンレスか鋳鉄、CIP・SIP可 |
+| 第三者データ | 炭酸飲料では見つからず |
+| 試験・日本の窓口 | 約100 Lの預かり試験、パイロット機。日本語の問い合わせフォームあり |
+| 特許 | 欧州特許 EP 3097973 B1（Three Es Srl、2018年11月21日登録） |
 
-| 項目 | Hydro Dynamics（米）ShockWave Power Reactor | APV FLOW（米）APV Cavitator | SOLDO Cavitators（伊、THREE-ES） |
-| --- | --- | --- | --- |
-| ローター | くぼみを並べたローター | 穴の列を持つローター。径200〜406 mm | 円筒内の穴あきローター |
-| 流量 | 衛生仕様で0.1〜150 gpm（約0.02〜34 m3/h） | 用途により最大20,000 L/h | 公式になし |
-| 動力・圧力 | 1,800／3,600 rpm。最大150 psig（約10 bar）、300°F（約149℃） | 公式になし | 0.25〜250 kW（バッチ用は〜45 kW）。最低運転圧力1.5 bar |
-| 接液材料・洗浄 | 304ステンレス、CIP設計、3-Aは要望で | 316L、CIP可 | ステンレスか鋳鉄、CIP・SIP可 |
-| 第三者データ | 果汁の殺菌試験（論文） | 生乳の試験（論文） | 炭酸飲料では見つからず |
-| 試験・日本の窓口 | 見積もり用の質問票。日本の窓口は公式になし | 自社センターでの試験、パイロット機の貸し出し。日本の窓口は公式になし | 約100 Lの預かり試験、パイロット機。日本語の問い合わせフォームあり |
+出典：[^data][^soft][^trial][^patent]
 
-出典：Hydro Dynamics[^hdprod][^hdfood]、APV[^apv][^kozyuk]、SOLDO[^data][^soft][^trial]、第三者データ[^milly][^gregersen]
-
-表の数字はすべてメーカーの公表値で、条件をそろえた比較ではありません。
+数字はメーカーの公表値です。
 
 ## 弱点と、起きうる不具合
 
 壊食（エロージョン）は、液中の泡がつぶれる瞬間に出る小さな噴流や衝撃圧が同じ金属面をくり返し叩き、表面が少しずつ欠けて細かい穴だらけになる傷み方です。ポンプの羽根車や絞った弁の下流で起きる「キャビテーションによる傷み」と同じ現象です。
 
-Hydro Dynamicsは、泡がつぶれるのをローターのくぼみの中に限るので装置を傷めない、と説明しています。[^hdfood]SOLDOも機械部品を介さないので摩耗しない、という立場です。[^soldo]回転式を扱った総説はこれに対し、ローター、ステーター、すきまに疲労や局所的な壊食が起きうると指摘しています。[^zhang]
+SOLDOは機械部品を介さないので摩耗しない、という立場です。[^soldo]回転式を扱った総説はこれに対し、ローター、ステーター、すきまに疲労や局所的な壊食が起きうると指摘しています。[^zhang]
 
 | 弱点 | 起きること | 確認・対策 |
 | --- | --- | --- |
@@ -108,15 +107,11 @@ Hydro Dynamicsは、泡がつぶれるのをローターのくぼみの中に限
 
 イニシャルコスト、設置スペース、既設のポンプ、背圧の取り方はラインごとに見積もりの段階で確認します。
 
-炭酸飲料では、第三者が測ったデータが見つかりませんでした。いまの調合と炭酸化が安定しているなら、急いで置き換える理由は薄いです。試すなら、各社の試験窓口で実液を流すのが早道です。
+炭酸飲料では、第三者が測ったデータが見つかりませんでした。いまの調合と炭酸化が安定しているなら、急いで置き換える理由は薄いです。試すなら、SOLDOの預かり試験やパイロット機で実液を流すのが早道です。[^trial]
 
-炭酸化の方式全体は[カーボネーターの方式（加圧タンク・インライン・膜・キャビテーション）の違いと選び方](/articles/carbonator-principles/)に、シロップの調合は[シロップ調合のバッチ式とインライン式の違いと選び方](/articles/mix-and-carbonation/)にまとめました。
+炭酸化の方式全体は[カーボネーターの方式（加圧タンク・インライン・膜・キャビテーション）の違いと選び方](/articles/carbonator-principles/)に、シロップの調合は[シロップ調合のバッチ式とインライン式の違いと選び方](/articles/mix-and-carbonation/)にまとめました。回転式と静止式のメーカーの選択肢は、[液体食品向けキャビテーション装置（回転式・静止式）の違いと選び方](/articles/hydrodynamic-cavitators/)にあります。
 
-[^hdprod]: [Hydro Dynamics「Product Line」（Lab／Industrial／Sanitary SPRの標準仕様）](https://www.hydrodynamics.com/products/)
 [^hdfood]: [Hydro Dynamics「ShockWave Power Snapshot: Food」（PDF。くぼみ内でのキャビテーション、用途）](https://www.hydrodynamics.com/app/download/6465121204/ShockWave+Power+Snapshot+Food.pdf)
-[^hdlic]: [Hydro Dynamics「Food and Beverage」（SPXへの独占ライセンス、2011年10月31日の発表）](https://www.hydrodynamics.com/markets/food-and-beverage/)
-[^apv]: [APV FLOW「APV Cavitator - Controlled Cavitation Mixer」](https://www.apvflow.com/products/apv/cavitator-controlled-cavitation-mixer)
-[^kozyuk]: [Kozyuk「Hydrodynamic Cavitation Technological Equipment」第5節（APV Cavitatorのローター径、316L、最大20,000 L/hなどのカタログ整理）](https://okozyuk.com/publications/hydrodynamic-cavitation-technological-equipment/sections/5/)
 [^soldo]: [SOLDO Cavitators 公式（英語）](https://soldocavitators.com/en/)
 [^data]: [SOLDO Cavitators「Datasheet」](https://soldocavitators.com/en/datasheet/)
 [^carbon]: [SOLDO Cavitators「Carbonated drinks production」](https://soldocavitators.com/en/carbonated-drinks-production/)
