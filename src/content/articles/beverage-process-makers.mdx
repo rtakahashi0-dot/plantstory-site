@@ -1,0 +1,251 @@
+---
+title: 清涼飲料ラインの原料ハンドリング・調合・液処理メーカー（一式・液処理専業・単体機器）の違いと選び方
+dek: 清涼飲料ラインの原料ハンドリング、調合、液処理を受け持つ外資と国内のメーカーを、一式で請ける会社、液処理の専業、単体機器の会社に分けて並べ、公表されている性能の数字、日本での拠点、圧力容器や高圧ガスなどの法規との関わり、発注の組み方をまとめています。
+description: 清涼飲料ラインの原料ハンドリング、調合、液処理のメーカーを、会社の型（一式メーカー、液処理プラントメーカー、単体機器、エンジニアリング会社）で比べています。Krones、KHS、Tetra Pak、GEA、Alfa Laval、APV、岩井機械工業、イズミフードマシナリ、日阪製作所などの公表仕様と日本の拠点、圧力容器・高圧ガス・配管規格・FSSC 22000の関わり、条件ごとの組み合わせをまとめています。
+purpose: 清涼飲料ラインの原料ハンドリング、調合、液処理のメーカーを会社の型で分け、公表されている性能と日本での体制、日本の法規との関わり、発注の組み方を書く。
+kind: survey
+thumb: /images/thumbs/beverage-process-makers.svg
+thumbAlt: 調合タンクから処理塔を通って充填機へ配管がつながる模式図
+step: [handling, dissolving, deaeration, homogenizing, sterilization, cip]
+published: 2026-12-05
+updated: 2026-12-05
+related: [mix-and-carbonation, powder-liquid-induction, drum-ibc-emptying, carbonator-principles, direct-steam-heating, hydrodynamic-cavitators]
+keywords: [清涼飲料, 調合, 液処理, シロップ室, Krones, KHS, Tetra Pak, GEA, Alfa Laval, APV, 岩井機械工業, イズミフードマシナリ, 日阪製作所, 三菱重工機械システム, 圧力容器, 高圧ガス保安法, FSSC 22000, EHEDG]
+---
+
+import Figure from '../../components/Figure.astro';
+import MakerCoverage from '../../components/figures/MakerCoverage.astro';
+
+充填機が決まっても、その前の原料の受け入れ、シロップの調合、脱気や殺菌の機器は、頼む先の選択肢が多くあります。ライン全体を1社に任せる形もあれば、工程ごとに専業メーカーを選ぶ形もあり、どちらにも外資と国内の会社がいます。
+
+原料ハンドリング、調合、液処理のメーカーを、会社の型で分けて並べました。メーカーが公表している性能の数字、日本での拠点、圧力容器や高圧ガスなど日本の法規との関わりを表にし、そのあとに条件ごとの組み合わせ方と、海外で同じラインを建てるときの決めごとを書いています。数字はどれもメーカーの公表値で、測定の条件がそろっていません。会社どうしの優劣を決める材料には使えません。
+
+## 会社の型は四つに分かれる
+
+頼む先は、充填機まで受け持つか、液の工程だけか、機器1種類か、全体の取りまとめかで、四つの型に分けられます。1社が複数の型にまたがることもあるので、ここでは主な事業で分けました。
+
+| 型 | 主な会社 | 受け持つ範囲 | 責任の持ち方 |
+| --- | --- | --- | --- |
+| 一式メーカー | Krones、KHS、Tetra Pak、三菱重工機械システム、澁谷工業 | 液処理と充填機 | 充填機とミキサーの境目を、1社の中で設計できる |
+| 液処理プラントメーカー | GEA、岩井機械工業、イズミフードマシナリ | 調合、脱気、炭酸、均質、殺菌、CIPなど液の工程 | 液の工程を1社で設計・施工する。充填機との境目は別に決める |
+| 単体機器の会社 | Alfa Laval、APV、日阪製作所、三丸機械工業、Pentair Haffmans | 熱交換器、均質機、炭酸ガスの注入など1種類の機器 | 機器ごとに性能を比べて選べる。組み合わせの設計と性能のとりまとめは、別の会社が持つ |
+| エンジニアリング会社 | 森永エンジニアリング、日清エンジニアリング、Krones Izumi Processing | 設計、調達、建設。建屋の動線やユーティリティ、粉体設備、アジアの飲料設備 | 機器は各社から調達し、全体をとりまとめる |
+
+出典：[^krones-sypro][^khs][^tp-b-es][^mhi][^shibuya][^gea-jp][^iwai-corp][^izumi-news][^morieng][^nisshin]
+
+<Figure n={1} caption="会社の型ごとの受け持ち範囲。左から右へ液が流れる。一式メーカーは原料受入から充填まで、液処理プラントメーカーは調合から殺菌まで、単体機器の会社はその一部（例）だけを受け持つ。模式図で、各社の実際の製品範囲とは異なる。">
+  <MakerCoverage />
+</Figure>
+
+三菱重工機械システム、澁谷工業、大日本印刷グループは、無菌充填機が主力で、液処理は無菌充填とセットで出ています。無菌充填は、殺菌した液を殺菌した容器に、無菌の環境で詰める方式です。液の殺菌と充填機の無菌管理が切り離せないので、液処理だけを別の会社に頼みにくい面があります。[^mhi][^shibuya][^dnp]
+
+## 領域ごとのメーカー
+
+### 原料ハンドリング
+
+砂糖の溶解、粉の投入、ドラムやIBCからの払い出しが中心です。粉の投入と高粘度原料の払い出しは、それぞれ別の記事で方式を比べています。
+
+| 工程 | 外資 | 国内 |
+| --- | --- | --- |
+| 砂糖の溶解 | KHSのDelta Jet BとCは、結晶砂糖を温水でも冷水でも溶かす。Bがバッチ式で最大12 m³/h、Cが連続式で最大30 m³/h。Tetra Pakの連続溶解機は、循環ポンプの流れでインジェクターに真空をつくり、砂糖を吸い込んで溶かす。Krones SyProは、溶解槽の投入ノズルの形で砂糖をうまく分散させ、溶解時間を縮める、としている | 岩井機械工業は、粉をタンク底から吸って溶かす粉体吸引溶解システムを出している。イズミフードマシナリのダマナイザーも粉を負圧で吸って溶かす |
+| 粉体の投入 | IKA CMX、ystral Conti-TDS、Silverson Flashblend（[粉体の液中投入の記事](/articles/powder-liquid-induction/)） | 日清エンジニアリングは、粉の空気輸送、粉粒体用コンテナ（MATCON）、配管の途中で粉をふるって異物を除くインラインシフター、粉の舞い上がり対策を持つ |
+| 高粘度原料の払い出し | Graco SaniForce、ViscoTec（[ドラム・IBC払い出しの記事](/articles/drum-ibc-emptying/)） | 兵神装備 NTH-DC。Krones SyProは、粉、液体、冷凍の原料を扱う |
+
+出典：[^khs][^tp-sugar][^krones-sypro][^iwai-others][^izumi-prod][^nisshin]
+
+### 調合
+
+調合は、砂糖や原料を水に溶かしてシロップをつくる工程と、シロップと水を合わせて製品の濃さにする工程です。濃さはBrix（ブリックス。液に溶けている糖分の濃さを表す値）で管理します。タンクで仕込むバッチ式と、配管の中で流量を比べて合わせるインライン式があり、違いは[シロップ調合の記事](/articles/mix-and-carbonation/)にあります。
+
+| 工程 | 外資 | 国内 |
+| --- | --- | --- |
+| バッチ調合 | Tetra Pak Preparation System B-ESは、タンク10,000・16,500・25,000・45,000 Lの4種で、2,000〜4,000 L/hの低速ラインから70,000 L/hの高速ラインまでの仕込みを受け持つ。撹拌翼のかわりに液の噴流で混ぜるRadial Jet Mixerと、粉を吸い込むインジェクターを使う。KronesとKHSもシロップ室を出している | イズミのVMIX撹拌槽は、独自の撹拌翼でデッドスペースを減らす。岩井の移動タンクシステムは、液を入れたままタンクを動かして、投入から洗浄までを行う。三菱重工機械システムの抽出・調合装置は、茶、コーヒー、シロップを対象に、FAシステムと連動して資材、品質、生産を管理する |
+| インライン調合 | Krones Contiflowは最大8種の液体原料を注入する。GEA DICONは複数の液を連続で調合し、シロップのBrixが変わると自動で補正する。KHSのContimix CCMXとBMXは最大80,000 L/h | 岩井のIL-ブレンダーは、調合設備の省スペース化と歩留まりの向上をうたう。三菱重工機械システムのDBSユニットは、脱気、シロップとの定比率混合、炭酸ガスの圧入を1台にまとめる |
+| 茶・コーヒーの抽出 | Krones Izumi Processing（KronesとイズミフードマシナリのJV、シンガポール、2017年設立）が、アジアの飲料製造設備のエンジニアリングを担う | イズミと三菱重工機械システムが、茶系、コーヒー系の飲料向けの機器を出している |
+
+出典：[^tp-b-es][^krones-contiflow][^krones-sypro][^gea-dimix][^khs][^izumi-prod][^iwai-others][^mhi][^izumi-news]
+
+移動タンクシステムのマニホールドは、複数の配管を1か所に集めて、つなぎ先を切り替える部分です。岩井は、タンクごと動かすことで、このマニホールドと配管、弁を大きく減らせる、としています。[^iwai-others]
+
+### 液処理
+
+脱気、炭酸、均質、殺菌が中心です。脱気は、液や水に溶けている空気、とくに酸素を抜いて、風味の劣化や泡立ちを抑える工程です。かき取り式熱交換器は、羽根で伝熱面の液をかき取りながら加熱・冷却する機器で、粘い液や固形物を含む液に使います。ジュール加熱は、液に直接電気を通して発熱させる方式で、液体連続殺菌に使われます。
+
+| 工程 | 外資（メーカーの公表値） | 国内 |
+| --- | --- | --- |
+| 脱気 | Krones Contiflowは、1段で残存酸素1.5 ppm以下、2段で0.8 ppm以下、2段にCO2のストリッピング（ガスを吹き込んで酸素を追い出す）を足すと0.5 ppm以下（15℃、初期の酸素10 ppm）。GEA DIOX-2は0.05 mg/L以下。KHSは水の脱気にDX（最大65,000 L/h）とDOX（最大80,000 L/h）、果汁にDS（最大40,000 L/h） | イズミの多機能ディアレーター。三菱重工機械システムのDBSユニット |
+| 混合・炭酸 | Krones Contiflow（15〜90 m³/h、8 bar超の高圧炭酸）、GEA DIMIX-C、KHSのCX（最大74,000 L/h）とParamix C（最大72,000 L/h）、Alfa Laval Carboblend（世界で200台超）。Pentair HaffmansのCarbo Controllerは、溶解チューブの入口でCO2を入れ、スタティックミキサーで溶かす | 三菱重工機械システムのDBSユニット。岩井のIL・カーボネーターは、アセプティック仕様の炭酸溶解装置 |
+| 均質 | APVのGaulinとRannie | 三丸機械工業のHC3-4（最高100 MPa、1,500〜12,000 L/h）とH3-2D（最高100 MPa、200〜1,500 L/h）。イズミのホモゲナイザー |
+| 加熱殺菌（フラッシュ、ホットフィル） | KHS KZE（最大60,000 L/h）とHF（ホットフィル、最大45,000 L/h）、Krones VarioFlash J、Tetra Pak Pasteurizer BF、Alfa Laval FrontLine（クリップ式ガスケットで、接着剤を使わず本体に組んだまま交換できる） | 日阪製作所の食品用プレート（電解研磨のSUS316、塩分を含む腐食性の液ではチタンも選べる）、イズミのNT型プレート、岩井のプレート式とシェル＆チューブ式、三菱重工機械システムのフラッシュパストライザ |
+| UHT・直接蒸気加熱 | Tetra Pakの直接UHT（VTIS）と間接UHT、APVのインフュージョン、インジェクション、チューブ式、かき取り式 | 岩井のインフュージョン、インジェクション、ジュール加熱、かき取り式。日阪のプレート、チューブ、ジュール加熱などから選べる液体連続殺菌装置。三菱重工機械システムの無菌液処理装置 |
+
+出典：[^krones-contiflow][^gea-dimix][^khs][^al-carbo][^pentair][^apv][^izumi-prod][^mhi][^iwai-others][^iwai-unit][^sanmaru][^hisaka-uht][^hisaka-food][^al-front][^tp-uht]
+
+直接蒸気加熱の方式の違いは[間接加熱と直接蒸気加熱の記事](/articles/direct-steam-heating/)、炭酸ガスの溶かし方は[カーボネーターの方式の記事](/articles/carbonator-principles/)、回転式や静止式のキャビテーション装置は[液体食品向けキャビテーション装置の記事](/articles/hydrodynamic-cavitators/)にあります。
+
+脱気の数字は、測定の条件が違います。Kronesは15℃で、初期の酸素が10 ppmの水での値です。GEAのページには、条件が書かれていません。
+
+混合の精度にも条件がつきます。Kronesの数字は標準偏差（σ、ばらつきの大きさ）で、Brixは10 °Bxを目標にした場合に、運転条件が一定なら0.01 °Bx以下、どんな条件でも0.03 °Bx以下です。CO2の注入精度は、同じ区分で0.04 g/L以下と0.08 g/L以下となっています。[^krones-contiflow][^gea-dimix]
+
+## 会社ごとの特徴
+
+### 外資
+
+| 会社 | 日本での体制 | 公表されている強み |
+| --- | --- | --- |
+| Krones | 日本クロネス（1984年設立、東京、65名）。事業は充填・包装設備と液処理 | シロップ室（SyPro）、混合・炭酸（Contiflow）、フラッシュ殺菌（VarioFlash J）、CIP、バルブとポンプ（Evoguard）、生産管理のMESまで自社で持つ。Contiflowを充填機に直結する構成では、品種替えが15分未満になる、としている |
+| KHS | ブロー成形機は丸紅テクノシステムが国内の総代理店 | 液処理の製品25点（ビール向けを含む）について、能力の範囲を公表している。水の脱気、炭酸、混合、殺菌、ホットフィル、無菌向けの処理、ろ過、CIPまで幅が広い |
+| Tetra Pak | 日本テトラパック（約360名）。全国5支店、6つの技術サービスステーション、御殿場テクニカルセンター。国内で稼働中の食品加工処理機器は2,100台 | 溶解、調合、殺菌、UHTまで。工程制御のFactory OSは、メーカーや年式を問わず、設備のデータを集めるとしている |
+| GEA | GEAジャパン（120名）。東京本社、大阪営業所、佐倉サービスセンター。国内の飲料・乳業の大手を主要取引先に挙げている | 脱気、調合、炭酸を1台にまとめたDIMIX-C。衛生バルブのVARIVENTには、3-A仕様の構成がある |
+| Alfa Laval | アルファ・ラバル（1978年設立、約250名）。湘南センターで製造とアフターサービス、大阪、中国（尾道）、九州（北九州）にサービスセンター | 熱交換器、ポンプ、バルブ。調合と炭酸のCarboblendは、世界で200台を超える実績 |
+| APV | SPXフローテクノロジージャパン（東京・恵比寿） | UHTと均質機。UHTは、インフュージョン、インジェクション、チューブ式、かき取り式をそろえる |
+| Pentair Haffmans | 伊藤忠マシンテクノスが取り扱う | CO2を配管の途中で注入して溶かす、インラインのCarbo Controller |
+
+出典：[^krones-jp][^krones-contiflow][^krones-sypro][^khs][^marubeni][^tp-jp][^tp-profile][^tp-auto][^gea-jp][^gea-varivent][^al-jp][^al-carbo][^apv][^apv-jp][^pentair]
+
+### 国内
+
+| 会社 | 規模と拠点 | 受け持つ範囲と公表されている特徴 |
+| --- | --- | --- |
+| 岩井機械工業 | 東京・大田区。455名。建設業許可（建築、管、電気、機械器具設置）、第1種圧力容器の製造許可、ISO 9001。メンテナンスの子会社の岩井プラントサービス。海外は中国・昆山で殺菌装置、ポンプ、バルブを製造し、ベトナム、台湾、タイ、インドネシアに拠点 | 熱交換器、直接加熱の殺菌（インフュージョン、インジェクション）、ジュール加熱、かき取り式、インラインのブレンダー、炭酸溶解、粉体吸引溶解、膜分離、移動タンクシステム、シングルユースのCIPユニット。設計、製造、調達、施工、サービスまで持つ |
+| イズミフードマシナリ | 兵庫県尼崎市。住友重機械工業が100%出資。200名。1925年創業 | プレート式、チューブ式、かき取り式の熱交換器、均質機、ダマナイザー、超音波で乳化するUSmix（特許）、VMIX撹拌槽、脱気、CIP。果汁、茶系、コーヒー、炭酸、ミネラルウォーターなど飲料の種類ごとに機器を並べる。テクノセンターで、抽出、溶解、混合、乳化、殺菌の試験をする。Kronesと合弁会社をつくっている |
+| 日阪製作所 | 大阪。東証プライム。単体725名、連結売上448億円（2026年3月期）。熱交換器の海外拠点は、マレーシア、タイ、シンガポール、インドネシア、ベトナム、フィリピン、中国、韓国、中東 | 液体連続殺菌装置（UHT）と食品用のプレート式熱交換器 |
+| 三菱重工機械システム | 三菱重工グループ | 液処理機器として、DBSユニット、フラッシュパストライザ、CIP装置、抽出・調合装置、無菌液処理装置を出す。エンジニアリング、設計、製造、運転指導まで一貫して行う。ボトルの無菌充填では、2段殺菌方式を2023年に3台目として納入した |
+| 澁谷工業 | 石川県金沢市 | 「原料の調合から最終包装まで」を掲げる。無菌充填システムは、世界で270システム（国内136、アジア119、米国15） |
+| 大日本印刷グループ（アセプティック・システム） | 大日本印刷のグループ会社 | PETボトル用の無菌充填システム。2025年3月に、非加熱の滅菌と2段殺菌を組み合わせ、液処理設備のCO2排出量を約40%減らす新システムを発売した |
+| 森永エンジニアリング | 東京。森永乳業グループ。87名 | 食品メーカー系で、乳製品とアイスクリームのプラントが中心。衛生区画と人、原料、製品の動線、製造のタイムスケジュールに基づく設備能力の検討、稼働のシミュレーションを設計に入れる |
+| 三丸機械工業 | 静岡県三島市 | 高圧のバルブ式ホモジナイザーの専業 |
+
+出典：[^iwai-corp][^iwai-others][^iwai-unit][^iwai-group][^izumi-prod][^izumi-co][^izumi-news][^hisaka-uht][^hisaka-co][^hisaka-world][^mhi][^mhi-news][^shibuya][^dnp][^morieng][^sanmaru]
+
+## 公表されている制約
+
+メーカー自身の資料に、使える範囲や、数字の前提として書かれているものです。
+
+- Tetra Pak B-ESは、バッチの粘度が200 cPまでです。ガムや増粘剤は、自動混合装置で、20℃でガム濃度1%までの扱いを想定しています。[^tp-b-es]
+- 同社の省エネの数字（廃棄29%、蒸気69%、電力60%の削減）は、10,000 Lの仕込み、365日24時間の運転、混合20分、苛性洗浄30分といった条件を置いた試算で、撹拌機と高せん断ポンプを使う従来の構成との比較です。[^tp-b-es]
+- Krones Contiflowは、出力が定格の33〜100%の範囲で調整できます。「排出と切替時のロスが最大30%減」「CIPの薬剤が最大15%減」「運転費が最大10%減」といった数字は、充填機とミキサーを分けた配置との比較です。[^krones-contiflow]
+- GEA DICAR-Cは、ベンチュリー効果が働くように、飽和器の流速を一定の範囲に保つ必要があります。炭酸の質は、製品の温度、残存酸素、飽和圧で決まると書かれています。[^gea-dimix]
+- 国内メーカーの製品一覧のページ（岩井、イズミ、三菱重工機械システム）は、特徴を文章で書いていて、脱気や炭酸の精度の数字は載せていません。[^iwai-others][^izumi-prod][^mhi]
+
+## 発注の組み方を、QCDMSEで比べる
+
+設備はQCDMSE（品質・コスト・生産性・運転保全・安全衛生・環境）全体で選びます。コストの情報はここでは扱いません。一式で頼む場合と、工程ごとに分けて頼む場合とで、差が出やすい観点は次の5つです。
+
+- 液の品質と、境目の扱い（Q）
+- 納期と据付の段取り（D）
+- 保守の窓口（M）
+- 圧力容器と高圧ガスの手続き（S）
+- 省エネ・省水の数字（E）
+
+| 観点 | 一式で頼む | 工程ごとに分けて頼む |
+| --- | --- | --- |
+| 液の品質と境目（Q） | 充填機とミキサーの境目を、同じ会社の中で設計できる。Kronesは、両者を直結して操作画面も共通にする構成を出している | 工程ごとに、公表されているBrix、CO2、残存酸素の数字を比べて選べる。境目の制御と洗浄のつなぎ方は、頼む側が決める |
+| 納期と据付（D） | 工場で枠に組んだモジュールを据え付ける形がある。Krones SyProは、既存設備につなぐ接続口を付けた状態で出す、としている | 各社の納期と据付の順番をそろえる調整が要る。国内の液処理プラントメーカーは、設計から施工まで受け持つ |
+| 保守の窓口（M） | 窓口を1社にまとめられる。日本テトラパックは、国内に6つの技術サービスステーションを置く | 液処理と充填機で保守先が分かれる。国内に拠点を持つ会社は、Alfa Laval（サービスの拠点4か所）、GEAジャパン（佐倉）、岩井（子会社の岩井プラントサービス）など |
+| 圧力容器と高圧ガス（S） | 外資の一式では、輸入者が誰かを契約で決める | 機器ごとに輸入する会社が分かれうる。国内で製作する例として、岩井は第1種圧力容器の製造許可を持つ |
+| 省エネ・省水の数字（E） | Kronesは、ミキサーを充填機に直結する構成で、運転費が最大10%減るとしている | Tetra PakのB-ESは廃棄、蒸気、電力の削減を出している。DNPグループは、液処理のCO2排出を約40%減らすとしている |
+
+出典：[^krones-contiflow][^krones-sypro][^tp-jp][^al-jp][^gea-jp][^iwai-group][^iwai-corp][^tp-b-es][^dnp]
+
+省エネの数字は、比べる相手も条件も会社ごとに違います。並べても大小は決められません。
+
+## 日本の法規と規格
+
+日本に建てるとき、設計の初めから関わってくるものです。該当するかどうかは、設備ごとに労働局や都道府県が判断します。表は、手続きが要りやすい場所の目安です。
+
+| 法規・規格 | 対象になりやすい機器 | 輸入機器で関わる点 |
+| --- | --- | --- |
+| 労働安全衛生法の第一種圧力容器 | 蒸気などの熱媒を受け入れて液体を加熱する容器で、内部の圧力が大気圧を超えるもの（小さいものは除く） | 製造は許可制で、製造、輸入、設置の各段階で検査がある。輸入した者は使用検査を受ける。使用を始めたあとも、年に1回の性能検査がある |
+| 第二種圧力容器 | ゲージ圧力0.2 MPa以上の気体を持つ容器で、内容積0.04 m³以上など。炭酸ガスで加圧するタンクが当たりうる | 製造時または輸入時に個別検定を受け、年に1回の定期自主検査がある |
+| 高圧ガス保安法 | 液化炭酸ガスを貯めて気化させる設備（CE、コールド・エバポレーター） | 気化器で液化ガスを気化させて高圧ガスにすることは「製造」の例に挙がっている。1日に処理できる容積が100 m³（不活性ガスと空気は300 m³）以上なら第一種製造者で、知事の許可が要る。それ未満は第二種製造者などの区分になる |
+| 食品衛生法の器具・容器包装のポジティブリスト | 液に触れる合成樹脂（ガスケット、樹脂部品）。ゴムは対象に含まれない | 2020年6月1日に施行され、経過措置は2025年5月31日で終わった。リストにない原材料の合成樹脂は、原則として使えない |
+| EHEDG、3-A | 液に触れる機器全般 | 国内でEHEDG認証に必要な衛生試験ができる試験所として、日本食品分析センターが2022年にNITEの認定を受けた |
+
+出典：[^xiglobe][^jba1][^jaish][^jba2][^meti][^jimga][^caa][^niigata][^nite]
+
+配管の寸法も、規格で違います。サニタリー配管（食品用の衛生仕様の配管）は、JIS G 3447の1.0Sが外径25.4 mm、ISOは25 mm、DIN 11850のDN25は28 mmで、同じ25の呼びでも継手がつながりません。
+
+| 呼びの級 | JIS G 3447 | 3-A | ISO | DIN 11850 |
+| --- | --- | --- | --- | --- |
+| 25 mm級 | 1.0S：25.4 mm | 1インチ：25.4 mm | 25 mm | DN25：28 mm |
+| 50 mm級 | 2.0S：50.8 mm | 2インチ：50.8 mm | 51 mm | DN50：52 mm |
+
+出典：[^osaka]
+
+## 条件ごとの組み合わせ
+
+| 条件 | 組み方 | 理由 |
+| --- | --- | --- |
+| いまの工場に増設し、施工と保守を国内で完結させたい | 国内の液処理プラントメーカーを主にして、必要な装置だけ指定して入れる | 岩井は設計から施工、保守の子会社までを持ち、第1種圧力容器も国内で製作できる。イズミも設計から製造までを持つ |
+| 炭酸飲料を大量につくる | 混合・炭酸のユニットを、公表されている精度と能力の範囲で選ぶ。充填機と同じ会社にするかを先に決める | Brixの精度はシロップの使用量に、CO2の精度は品質に直結する。直結する構成は、境目をなくす代わりに、充填機と同じ会社になる |
+| 茶、コーヒー、乳入りの低酸性飲料を無菌で充填する | 無菌充填メーカーの液処理と、一体で頼む | 殺菌と無菌充填の境目を1社にまとめられる。澁谷工業は、無菌充填が茶や乳飲料などの低酸性飲料に最適、としている |
+| 果汁、パルプ、増粘剤が多い | かき取り式やチューブ式の熱交換器と、粉をインラインで吸って分散する装置を軸に選ぶ | 岩井は、シェル＆チューブ式を、繊維質の多い飲料や粘い製品向けとしている。粉の投入は[別記事](/articles/powder-liquid-induction/)で方式を比べた |
+| 品種が多く、切り替えが多い | インライン調合と、自動のCIPを持つ機種を選ぶ | GEAのDIMIX-Cは、シロップのBrixが変わっても自動で補正する。KronesもBrixを見ながらシロップを入れ、始めと終わり、切替時のロスを防ぐとしている |
+| 複数の国に同じラインを建てる | 差がつく装置は、世界で同じ機種を指定する。日本では国内メーカーを据付と法規の窓口にする | 部品と教育を共通にできる。国内メーカーにも、岩井の昆山工場、日阪の海外拠点、イズミとKronesの合弁会社のように、海外に出ている会社がある |
+| 新しい原理の装置を入れたい | メーカーのテスト設備で、自分の液を使って試す | イズミにはテクノセンターがあり、IKAジャパンは粉体溶解装置のテスト機を持つ。キャビテーション装置のように、液で結果が変わる装置は試験の結果を見て決める |
+| 原料の荷役を減らしたい | 荷姿を先に決める。液糖の受け入れ、IBC、フォロワープレートでの払い出し、粉の自動投入を組み合わせる | 作業量は装置より荷姿で決まる。[ドラム・IBCの記事](/articles/drum-ibc-emptying/)に方式を比べた |
+
+出典：[^iwai-corp][^iwai-group][^izumi-prod][^gea-dimix][^krones-contiflow][^shibuya][^iwai-unit][^hisaka-world][^izumi-news][^ika-test]
+
+## 海外でも同じラインを建てるための決めごと
+
+同じ仕様書で別の国にも建て、同じ監査を通し、同じ部品で直せるラインを、ここでは世界で通用するラインと置きます。メーカーを選ぶ前に、頼む側で決めておくことが5つあります。
+
+1. 要求仕様書を1冊にまとめます。工程、能力、衛生、制御、書類を書き、日本の法規への対応は、上の法規の表に当たる部分だけを別紙にします。
+2. 衛生設計の基準と、第三者の認証を決めます。FSSC 22000は2026年5月にVersion 7が公開され、V6の監査は2027年4月30日まで、V7の監査は2027年5月1日からです。前提になる衛生管理の規格も、ISO/TS 22002-1からISO 22002-1:2025に変わりました。解説記事によると、この規格は、設備が衛生的に設計され、洗浄と保守がしやすいことを求めています。[^fssc][^aplyon]EHEDG認証や3-A準拠の機器を指定すれば、設計の水準を書類で示せます。GEAのVARIVENTのように、3-A仕様の構成を選べるバルブもあります。[^gea-varivent]
+3. 配管の規格を1つに決めます。上の表のとおり、JIS、ISO、DINは外径がそろいません。継手とシール材も同じ規格にそろえておくと、国が変わっても部品が合います。
+4. 制御と記録のそろえ方を決めます。制御の機種、タグ名、上位システムとの通信方式は、仕様書に書いておかないと、会社ごとの標準で納まります。Tetra Pakは、Factory OSでメーカーや年式を問わず設備のデータを集める、としています。KronesもMESを持っています。[^tp-auto][^krones-sypro]
+5. 差がつく機器は、国をまたいで同じ機種にします。混合・炭酸、脱気、殺菌、粉の溶解を同じ機種にすれば、部品、教育、運転の記録を共通にできます。
+
+[^krones-jp]: [日本クロネス株式会社「会社概要」](https://www.krones.com/jp-jp/)
+[^krones-contiflow]: [Krones「Contiflow」](https://www.krones.com/en/products/process-technology/single-lines/contiflow-mixer/)
+[^krones-sypro]: [Krones「SyPro シロップ室」](https://www.krones.com/en/products/process-technology/single-lines/sypro-syrup-room/)
+[^khs]: [KHS「Process technology」](https://www.khs.com/en/products/machines-equipment/processes/process-technology)
+[^marubeni]: [丸紅テクノシステム「PETボトル製造の現場」（KHSブロー成形機の総代理店）](https://www.marubeni-techno.com/aboutus/story/story-01/)
+[^tp-jp]: [日本テトラパック「日本テトラパックについて」](https://www.tetrapak.com/ja-jp/about-tetra-pak/who-we-are/tetra-pak-japan)
+[^tp-profile]: [日本テトラパック「会社概要」（2026年6月30日）](https://www.tetrapak.com/content/dam/tetrapak/publicweb/jp/ja/corporate/20260630-company-profile.pdf)
+[^tp-b-es]: [Tetra Pak「Preparation System B-ES」](https://www.tetrapak.com/solutions/integrated-solutions-equipment/processing-equipment/mixing/preparation-system-b-es)
+[^tp-sugar]: [Tetra Pak「Continuous Sugar Dissolver」製品資料](https://www.tetrapak.com/content/dam/tetrapak/media-box/global/en/processing/technology-area-general/sugar-dissolving/documents/tetra-pak-continuous-sugar-dissolver-pd-leaflet-update.pdf)
+[^tp-uht]: [Tetra Pak「UHT 処理」](https://www.tetrapak.com/ja-jp/solutions/integrated-solutions-equipment/processing-equipment/uht-treatment)
+[^tp-auto]: [Tetra Pak「Factory OS」](https://www.tetrapak.com/solutions/automation)
+[^gea-jp]: [GEAジャパン「企業情報」](https://pr.mono.ipros.com/gea-pe/information/)
+[^gea-dimix]: [GEA「DIMIX-C Mixer/Carbonator」](https://www.gea.com/en/products/liquid-processing/carbonating/dimix-mixer-carbonator)
+[^gea-varivent]: [GEA「VARIVENT Hygienic Seat Valves」カタログ](https://www.gea.com/assets/varivent-seat-valves-catalog-262492.pdf)
+[^al-jp]: [アルファ・ラバル「日本におけるアルファ・ラバル」](https://www.alfalaval.jp/about-us/our-company/alfa-laval-in-japan/)
+[^al-carbo]: [Alfa Laval「Carboblend」](https://www.alfalaval.co.uk/products/process-solutions/brewery-solutions/blending-modules/carboblend/)
+[^al-front]: [アルファ・ラバル「サニタリー用 熱交換器」](https://pr.mono.ipros.com/alfalaval/product/detail/2000047911/)
+[^apv]: [SPX FLOW「APV」製品一覧](https://www.spxflow.com/product-brands/apv)
+[^apv-jp]: [APV「プロセス技術」（日本事務所）](https://www.spxflow.com/jp/apv/)
+[^pentair]: [伊藤忠マシンテクノス「インラインCO2注入設備 Carbo Controller」](https://www.itcmt.co.jp/products/2017/04/carbo-controller-type-ccr.html)
+[^iwai-corp]: [岩井機械工業「会社概要」](https://www.iwai.co.jp/company/corporate.html)
+[^iwai-others]: [岩井機械工業「溶解・調合｜各種システム」](https://www.iwai.co.jp/products/others.html)
+[^iwai-unit]: [岩井機械工業「熱交換器｜滅菌・殺菌装置」](https://www.iwai.co.jp/products/unitsystem.html)
+[^iwai-group]: [岩井機械工業「グループ企業」](https://www.iwai.co.jp/group/)
+[^izumi-prod]: [イズミフードマシナリ「製品紹介」](https://www.izumifood.shi.co.jp/product/)
+[^izumi-co]: [イズミフードマシナリ「会社情報」](https://www.izumifood.shi.co.jp/company/)
+[^izumi-news]: [イズミフードマシナリ「合弁会社設立に関するお知らせ」2017年4月27日](https://www.izumifood.shi.co.jp/news/detail/post-62.html)
+[^hisaka-uht]: [日阪製作所「液体連続殺菌装置(UHT)」](https://www.hisaka.co.jp/food/product/product03.html)
+[^hisaka-food]: [FOOD TOWN「日阪製作所 プレート式殺菌装置」](https://food-town.jp/customer/products/detail/3812)
+[^hisaka-co]: [日阪製作所「会社概要」](https://www.hisaka.co.jp/company_info/outline.html)
+[^hisaka-world]: [日阪製作所「海外拠点」](https://www.hisaka.co.jp/company_info/access_world.html)
+[^mhi]: [三菱重工「液処理機器」](https://www.mhi.com/jp/business/products-services/industrial-machinery/food-packaging-machinery/liquid-processing-machine)
+[^mhi-news]: [三菱重工「MHI-MS、2段殺菌方式採用のペットボトル飲料向け無菌充填システムを納入」2023年8月31日](https://www.mhi.com/jp/news/230831.html)
+[^shibuya]: [澁谷工業「飲料・日用品・化学品」](https://www.shibuya.co.jp/products-solutions/beverages-dailynecessities-chemicals/)
+[^dnp]: [大日本印刷「CO2排出量を約40％削減できるPETボトル用無菌充填システムを提供開始」2025年3月31日](https://prtimes.jp/main/html/rd/p/000000799.000069194.html)
+[^morieng]: [森永エンジニアリング「導入をお考えのお客様へ」](https://www.morieng.co.jp/plant/introduce/)
+[^nisshin]: [日清エンジニアリング「粉体の取り扱いに困っている」](https://www.nisshineng.co.jp/solution/solution-2.html)
+[^sanmaru]: [三丸機械工業「HC3-4」](https://www.sanmaru-m.co.jp/category/products/generalhomogenizer/hc3-4/)
+[^ika-test]: [IKAジャパン「増粘剤溶解装置」](https://pr.mono.ipros.com/IKAJPN/product/detail/2000595129/)
+[^xiglobe]: [クシィ・グローブ「第一種圧力容器とは何か？」](https://www.xiglobe.com/ehs-legal-notes/first-class-pressure-vessel.html)
+[^jba1]: [日本ボイラ協会「第一種圧力容器（小型圧力容器）の適用区分」](https://www.jbanet.or.jp/examination/classification/vessel-1/)
+[^jba2]: [日本ボイラ協会「第二種圧力容器の適用区分」](https://www.jbanet.or.jp/examination/classification/vessel-2/)
+[^jaish]: [安全衛生情報センター「ボイラー及び圧力容器安全規則 第3章 第一種圧力容器」](https://www.jaish.gr.jp/anzen/hor/hombun/hor1-2/hor1-2-17-3-0.htm)
+[^meti]: [経済産業省「高圧ガスに関する規制について」](https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/hipregas/kisei/seizou.html)
+[^jimga]: [日本産業・医療ガス協会「高圧ガス保安法の要点（液化炭酸ガス）」](https://www.jimga.or.jp/files/book/BSA_JIMGA%20T-S-26-15mokuji.pdf)
+[^caa]: [消費者庁「食品用器具・容器包装のポジティブリスト制度について」](https://www.caa.go.jp/policies/policy/standards_evaluation/appliance/positive_list_new)
+[^niigata]: [新潟県「器具・容器包装のポジティブリスト制度が始まりました」](https://www.pref.niigata.lg.jp/uploaded/attachment/438956.pdf)
+[^nite]: [NITE「国内初！食品機械の衛生試験所を認定」2022年2月](https://www.nite.go.jp/iajapan/information/info_news20220209.html)
+[^osaka]: [大阪サニタリー「サニタリー継手 技術資料」](https://www.osaka-sanitary.co.jp/pdf/35technical.pdf)
+[^fssc]: [FSSC「FSSC 22000 Version 7: Key Changes Explained」2026年5月7日](https://www.fssc.com/insights/version-7-is-official/)
+[^aplyon]: [A.P. Lyon「ISO 22002-100:2025 and ISO 22002-1:2025」](https://www.aplyon.com/post/iso-22002-100-2025-prp-requirements)
