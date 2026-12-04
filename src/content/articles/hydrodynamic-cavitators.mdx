@@ -1,0 +1,175 @@
+---
+title: 液体食品向けキャビテーション装置（回転式・静止式）の違いと選び方
+dek: 液の圧力変化で泡をつくってつぶすキャビテーション装置について、ローターが回る回転式と動く部品のない静止式の仕組み、粉乳の溶解や粘度低下など乳・タンパク質での試験結果、弱点、国内外のメーカーの公表仕様をまとめています。
+description: 液体食品向けのハイドロダイナミック・キャビテーション装置を、回転式（APV Cavitator、ShockWave Power Reactor、SOLDO、ROTOCAV）と静止式（Cavitator Systems、ニチラクNRKマルチミキサーなど）に分けています。粉乳の溶解、粘度低下、微粒子化の試験結果、温度上昇や粘度の戻りといった弱点、メーカーの流量や衛生仕様、試験で測る項目をまとめています。
+purpose: 液体食品向けキャビテーション装置について、回転式と静止式の仕組み、乳・タンパク質での使い方、弱点、メーカーの選択肢、試験で測る項目を書く。
+kind: survey
+thumb: /images/thumbs/hydrodynamic-cavitators.svg
+thumbAlt: 途中で細く絞られた管の中で泡ができ、広がった先でつぶれる模式図
+step: [dissolving, homogenizing, sterilization]
+published: 2026-12-05
+updated: 2026-12-05
+related: [soldo-cavitators, powder-liquid-induction, carbonator-principles]
+keywords: [キャビテーション, ハイドロダイナミック・キャビテーション, 回転式, 静止式, ベンチュリー, APV Cavitator, CaviMaster, ShockWave Power Reactor, ROTOCAV, NRKマルチミキサー, 粉乳, MPC, 粘度低下, 微粒子化]
+---
+
+import Figure from '../../components/Figure.astro';
+import CavitatorTypes from '../../components/figures/CavitatorTypes.astro';
+
+液の圧力がその温度での蒸気圧（液が泡になる圧力）まで下がると、液の中に小さな泡ができます。圧力が戻ると泡はつぶれ、まわりの液に強い衝撃が走ります。この泡の発生とつぶれがキャビテーションです。ポンプの羽根車を傷める現象として知られますが、これを狙って起こし、混合や溶解、加熱に使う装置があります。[^zhang]
+
+流れの中の圧力変化で泡をつくるものをハイドロダイナミック・キャビテーションと呼び、超音波で圧力を振動させる方式とは泡のつくり方が違います。乳やタンパク質では、粉乳の溶解、濃縮液の粘度低下、乳清タンパク質の微粒子化の試験結果があります。
+
+## 似た技術との違い
+
+| 方式 | 泡のつくり方・砕き方 | 粉乳（MPC）の試験での結果 |
+| --- | --- | --- |
+| 流れのキャビテーション（本記事） | 流路の絞りや、回転体の穴で圧力を下げる | 高せん断ミキサーで分散した液を通すと、完全に水和した[^pathania] |
+| ロータ・ステーター式の高せん断ミキサー | 回転する刃と固定側のすきまで、機械的にせん断する | 粒径D90が21.17 µmで、溶け残りがあった[^pathania] |
+| 超音波 | 振動板で液の圧力を上下させる | かくはんより速く溶けたが、熱が出るので逃がす必要がある[^mccarthy] |
+
+D90は粒の大きさを小さい方から並べて、90%目に当たる値です。溶け残った粉の粒は大きいので、D90が大きいと溶け残りがあることになります。
+
+## 回転式と静止式
+
+流れのキャビテーション装置は泡をつくる場所で二つに分かれます。ローターの穴や、ローターとステーター（固定側の円筒）のすきまで泡をつくるのが回転式、管の絞りで泡をつくるのが静止式です。
+
+<Figure n={1} caption="キャビテーション装置の二つの方式。上は回転式で、ローターの穴の中で泡ができ、外でつぶれる。液がローターに引きずられて熱くなる。下は静止式で、管を絞った部分で泡ができ、広がった部分でつぶれる。模式図で、実機の形状とは異なる。">
+  <CavitatorTypes />
+</Figure>
+
+| 項目 | 回転式 | 静止式 |
+| --- | --- | --- |
+| 泡ができる場所 | ローターの穴やくぼみ、ローターとステーターのすきま | ベンチュリー管（絞って広げる管）、オリフィス（穴あき板）、障害板のまわり |
+| 動力 | モーター | 液を送るポンプの圧力 |
+| 発熱 | ローターが液を引きずる摩擦（円盤摩擦）で、液の中で熱が出る[^spxms] | メーカー資料に、加熱をうたう記載は見つからず |
+| 総説の評価 | 強いキャビテーションを起こせる一方、構造が複雑で、コストと保全が課題[^zhang] | 構造は簡単だが、キャビテーションが弱く、処理量が小さく、大きくしにくい[^zhang] |
+| 例 | APV Cavitator、ShockWave Power Reactor、SOLDO、ROTOCAV | Cavitator Systems、ニチラクNRKマルチミキサー、リビングエナジー |
+
+円盤摩擦による発熱は回転式の特徴です。SPX FLOWは、加熱面がないのでスケール（加熱面に固まりつく汚れ）や焦げつきが出ず、熱を出すのは液の中だ、と説明しています。[^spxms]ただし、液温が上がるので、熱に弱い液では出口温度の管理が要ります。
+
+## 乳・タンパク質での使い方
+
+乳・タンパク質の試験は、ほとんどがAPV Cavitator（SPX FLOW）です。第三者の論文にある数字と、メーカー資料の数字を分けて載せます。
+
+| 用途 | 試験条件 | 結果 |
+| --- | --- | --- |
+| 粉乳の溶解（MPC80、第三者） | 50℃、乾物20%。高せん断の粉体投入機で分散した液を、キャビテーションに通した | 高せん断のみ：D90 21.17 µm、D[4,3] 5.62 µm。キャビテーション後：0.45 µm、0.19 µm。粘度が下がり、沈降しにくくなった。総説は条件を2,914 rpm、850 L/h、背圧2.4 barと整理[^pathania][^zhang] |
+| 粉乳の溶解を乾燥へつなぐ例（MPC80、第三者） | 粉をAPV Pulvermixerで総固形分21.2%、2,370 kgに分散し、SPXのキャビテーター（P286184-12 R4）を1回通した | 粉が完全に水和した。このあと70℃に加熱し、噴霧乾燥した[^maid] |
+| 噴霧乾燥の前の粘度低下（MPC80濃縮液、第三者） | 総固形分約23%、100 L/h、供給圧2 bar、ローター25 Hzと50 Hz | 粘度は211.76 mPa·sから、169.84（−20%）、93.35（−56%）mPa·sへ。粉の溶解度は平均97.5%[^li] |
+| 高粘度原料の固形分アップ（メーカー） | 条件の記載なし | WPC80で粘度−20%。カゼインのナトリウム塩（カゼイネート）では、乾燥前の固形分を15%超高められる[^pumps] |
+| 乳清タンパク質の微粒子化（メーカー） | PHEで50〜65℃に予熱し、キャビテーターで加熱。最終加熱は約110℃まで | 粒径1〜1.5 µmを狙う。CIPまで8時間以上の連続運転を設計値とする[^spxms][^cavimaster] |
+| 生乳の均質化（第三者） | 3,300 rpm、400 L/h、40〜72℃（総説の整理） | 脂肪球が3.29〜1.40 µmに。乳清タンパク質の変性は有意ではなかった。生菌数は1 log超減ったが、主に加熱の効果[^zhang][^gregersen] |
+
+微粒子化は乳清タンパク質（WPC）を熱で変性させながら、せん断で1 µm前後の球状の粒にする処理です。粒が小さく揃うと、脂肪に似たなめらかな口当たりが出るので、低脂肪品に使われます。[^spxms]
+
+脱脂粉乳や全粉乳を40〜50%の高濃度で溶かした試験は、今回の調査では見つかりませんでした。見つかったのは、MPC80の20〜23%です。キャビテーターは粉を吸い込めないので、どの試験も粉体投入機や高せん断ミキサーで粉を分散した液を通しています。粉を入れる方式は[粉体の液中投入（ホッパー投入と真空吸引）の違いと選び方](/articles/powder-liquid-induction/)にあります。
+
+気体の分散（炭酸、窒素）は、回転式のSOLDOやAPVがうたう用途で、[混合・溶解・炭酸化・加熱を1台で行う回転式キャビテーション装置](/articles/soldo-cavitators/)に書きました。静止式の炭酸化は[カーボネーターの方式（加圧タンク・インライン・膜・キャビテーション）の違いと選び方](/articles/carbonator-principles/)にあります。
+
+## 弱点と、起きうる不具合
+
+| 弱点 | 起きること | 確認・対策 |
+| --- | --- | --- |
+| 粘度低下が戻る | SPX FLOWは、粘度の低下は一時的としている。戻る速さの数字は見つからなかった[^pumps] | 処理後の経過時間ごとの粘度。処理から蒸発・乾燥までの時間 |
+| 回転数とタンパク質の変性 | MPCの試験は、変性を防ぐため回転数を50 Hzまでに制限した[^li]。微粒子化は逆に、変性を狙って使う[^spxms] | 回転数、出口温度、処理後の変性の度合い |
+| 温度上昇 | 50 Hz、100 L/hで、入口7℃が出口34℃になった。この試験の論文は、粘度低下の理由を一時的な温度上昇としている[^dairy] | 入口と出口の液温、冷却の要否 |
+| 向きが一定でない | アイスクリームミックスでは、高せん断の粘度が約2.2倍に上がった（2,400〜3,600 rpm、100〜200 L/h）[^zhang] | 実液で、粘度が上がるのか下がるのかを測る |
+| 粉を吸えない | 試験はどれも、粉体投入機や高せん断ミキサーで粉を分散した液を通している[^pathania][^maid] | 前段の装置と、キャビテーターまでの配管 |
+| 壊食（エロージョン）と詰まり | 泡がつぶれる衝撃で、ローター、ステーター、すきまが疲労し、局所的に削れる。固形分が多いと、すきまが詰まり、摩耗が進む[^zhang] | 点検周期、摩耗粉、固形分の上限 |
+| 静止式の限界 | 総説は、ベンチュリーやオリフィスは、キャビテーションが弱く、処理量が小さく、大きくしにくいとしている[^zhang] | 実液での処理効果と、必要な流量 |
+| 騒音 | Hydro Dynamicsは静かな運転と説明している。dB値は未確認[^hdprod] | 設置場所での騒音測定 |
+
+壊食は、液中の泡がつぶれる瞬間の衝撃が同じ金属面を叩き続け、表面が欠けていく傷み方です。Hydro Dynamicsは、泡がつぶれる場所をローターのくぼみの中にして装置を守る設計だと説明しています。[^hdfood]
+
+## メーカーの選択肢
+
+### 回転式
+
+| 項目 | APV Cavitator、CaviMaster | Hydro Dynamics ShockWave Power Reactor | SOLDO Cavitators | E-PIC ROTOCAV |
+| --- | --- | --- | --- | --- |
+| 国 | 米（ITT Flow Technologies傘下のAPV） | 米 | 伊（THREE-ES） | 伊 |
+| ローター | 穴の列を持つローター | くぼみを並べたローター | 円筒内の穴あきローター | ローターと特殊形状のステーター |
+| 流量 | 公式になし | 衛生仕様で0.1〜150 gpm（約0.02〜34 m3/h） | 公式になし | 最大40 m3/h |
+| 動力・圧力・温度 | 公式になし。CaviMasterは最終加熱で約110℃まで | 衛生仕様は最大150 psig（約10 bar）、300°F（約149℃） | 0.25〜250 kW。最低運転圧力1.5 bar | 4〜75 kW、1〜8 bar、+10〜+110℃ |
+| 衛生仕様 | 分解しやすく、CIP可。3-AとEHEDGに適合とする | 304ステンレス、CIP設計。3-Aは要望で | CIP・SIP可。3-Aは公式になし | ステンレス。3-A・EHEDGは記載なし |
+| 乳・飲料の第三者データ | 上の表（粉乳、生乳） | 果汁の殺菌試験[^milly] | 見つからず | 見つからず |
+| 試験の窓口 | イノベーションセンター、パイロット機の貸し出し | 見積もり用の質問票 | 約100 Lの預かり試験、パイロット機 | 未確認 |
+| 日本の窓口 | APVの日本語ページあり。窓口は要確認 | 公式になし | 日本語の問い合わせフォームあり | 未確認 |
+
+出典：APV[^apvjp][^itt][^cavimaster][^spxms]、Hydro Dynamics[^hdprod][^hdlic]、SOLDO[^soldo]、E-PIC[^epic]
+
+Hydro Dynamicsが元の技術を持ち、食品・飲料向けはSPXが2011年に独占ライセンスを受けました。[^hdlic]SPX FLOWは2026年にITTに買収され、いまはITT Flow Technologiesの名で、APVのブランドが続いています。[^ittnews]SOLDOは別の特許による装置です。SOLDOの仕様と弱点は、[回転式キャビテーション装置の記事](/articles/soldo-cavitators/)にまとめました。
+
+### 静止式
+
+| 項目 | Cavitator Systems | ニチラク機械 NRKマルチミキサー | リビングエナジー マイクロバブルエマルジョナイザー |
+| --- | --- | --- | --- |
+| 国 | 独 | 日 | 日 |
+| 構造 | 障害板を並べた容器 | ベンチュリー管の3連構造 | 気体を混ぜられる高圧遠心ポンプと、泡を発生させるバルブの組み合わせ |
+| 流量 | 2〜60 m3/h | 口径別に0.8〜1、2〜3、5〜7、8〜12 m3/h（機能が最も発揮される流量） | 未確認 |
+| 動力 | ポンプの圧力 | 専用の動力は不要 | 3.7 kW |
+| 材質・衛生 | 1.4301（SUS304相当）以上、CIP可 | SUS316。洗浄性とサニタリー性が高いとする | 未確認 |
+| 用途 | 炭酸化、乳化、気体添加 | 粉体溶解、混合分散、乳化、気体混合 | 乳化（1〜30 µm）、炭酸水、ドレッシング、牛乳 |
+| 日本の窓口 | コーレンスが総代理店 | ニチラク機械（埼玉県）。テスト装置の貸し出し | リビングエナジー（静岡県） |
+
+出典：Cavitator Systems[^cavsys][^correns]、ニチラク機械[^nrk]、リビングエナジー[^le]
+
+NRKマルチミキサーは公式ページにテストデータとして「窒素ガスによる溶存酸素の低減」と「アイスクリームミックスの乳化」の項があります。数字はページの本文では確認できませんでした。Cavitator Systemsの炭酸化は[カーボネーターの方式の記事](/articles/carbonator-principles/)にあります。リビングエナジーの情報は、製品紹介ページの2018年1月更新の内容です。
+
+### 食品での実績を確認できなかったもの
+
+| メーカー | 装置 | 確認できた用途 |
+| --- | --- | --- |
+| Arisdyne Systems（米） | CFC（Controlled Flow Cavitation）。動く部品のない静止式 | 植物油、エタノール、バイオディーゼル。世界で100台販売と公表[^arisdyne] |
+| Cavitation Technologies（米） | Nano Reactor。流通式 | 食用油の精製、燃料、水処理、酒類の清澄。日本では2015年に大豆油の精製工場への販売が発表された[^cti] |
+
+乳・飲料向けの導入例はどちらの公式ページにも見つかりませんでした。Tetra Pak、GEA、Krones、Alfa Lavalに、キャビテーション装置の製品は見つかりませんでした。
+
+## 試すなら、測ること
+
+設備はQCDMSE（品質・コスト・生産性・運転保全・安全衛生・環境）全体で評価します。この装置で差が出やすいのは、次の5つです。
+
+- 溶解・粘度（Q）：溶け残りと、粘度の下がり方、戻り方
+- 変性・温度（Q）：出口温度、タンパク質の変性、風味
+- 切替・洗浄（D・S）：系内の液量、CIP後の残り、固形分での詰まり
+- 摩耗・保全（M）：壊食、シール、部品供給
+- 動力・熱（C・E）：電力と冷却
+
+| 観点 | 試験で測ること |
+| --- | --- |
+| 溶解・粘度（Q） | D90などの粒径、溶け残りの有無。処理直後と、蒸発・乾燥に入るまでの粘度。実際の固形分と温度で測る |
+| 変性・温度（Q） | 入口と出口の液温。回転数を変えたときの変性の度合い、風味、色 |
+| 切替・洗浄（D・S） | 系内の液量と切替ロス。ローターのすきま、シール周りの汚れの残り。粉乳の固形分での詰まり |
+| 摩耗・保全（M） | 運転後の摩耗粉、分解点検のしやすさ、シールの寿命、国内の部品供給 |
+| 動力・熱（C・E） | kW/m3、電力量、冷却の要否。前段の粉体投入機の動力も含める |
+
+イニシャルコスト、設置スペース、既設のポンプ、背圧の取り方はラインごとに見積もりの段階で確認します。
+
+回転式と静止式で結果が変わるかは、同じ液での比較が見つかりませんでした。粉乳の溶解と粘度低下の第三者データは、回転式のAPV Cavitatorに集中しています。静止式は、メーカーの用途説明が中心です。
+
+[^zhang]: [Zhang et al.「Rotational cavitator: advances and applications in cavitation-enhanced technologies」Ultrasonics Sonochemistry（回転式の総説。方式の比較、乳製品の表、壊食と詰まり）](https://pmc.ncbi.nlm.nih.gov/articles/PMC12827028/)
+[^pathania]: [Pathania et al. (2018) "Applications of hydrodynamic cavitation for instant rehydration of high protein milk powders", Journal of Food Engineering 225:18-25（Teagasc）](https://doi.org/10.1016/j.jfoodeng.2018.01.005)
+[^maid]: [Maidannyk et al. (2022) "The Effect of High Protein Powder Structure on Hydration, Glass Transition, Water Sorption, and Thermomechanical Properties", Foods 11(3):292（Teagasc。2.1節に粉の溶解条件）](https://www.mdpi.com/2304-8158/11/3/292)
+[^li]: [Li et al. (2018) "Improvement of rheological and functional properties of milk protein concentrate by hydrodynamic cavitation", Journal of Food Engineering（サウスダコタ州立大学。APV Cavitatorを使用）](https://doi.org/10.1016/j.jfoodeng.2017.10.005)
+[^dairy]: ["Effect of Cavitation and High-Temperature Nanofiltration of Ultrafiltered Skim Milk on the Functionality of Milk Protein Concentrate Powder", Dairy 5(4):46（CAV8000、50 Hz、100 L/h、入口7℃・出口34℃）](https://www.mdpi.com/2624-862X/5/4/46)
+[^pumps]: [Oestergaard (SPX Flow Technology)「Hydrodynamic Cavitation Helps Dairy Powder Processing」Pumps & Systems、2015年11月20日](https://www.pumpsandsystems.com/article/hydrodynamic-cavitation-helps-dairy-powder-processing/)
+[^spxms]: [SPX Flow「APV Cavitator Technology in Functionalisation of WPC and other Food Ingredients」アプリケーションシート、2013年（PDF）](https://www.spxflow.com/assets/pdf/apv-cavitator-technology-in-microparticulation-16024-01-05-2013-gb.pdf)
+[^cavimaster]: [ITT Flow Technologies「APV Cavimaster Systems」（予熱50〜65℃、最終加熱約110℃、8時間以上の連続運転）](https://www.spxflow.com/apv/products/cavimaster-systems/)
+[^gregersen]: [Gregersen et al. (2020) "Hydrodynamic cavitation of raw milk: Effects on microbial inactivation, physical and functional properties", International Dairy Journal](https://doi.org/10.1016/j.idairyj.2020.104790)
+[^mccarthy]: [McCarthy et al. (2014) "Dissolution of milk protein concentrate (MPC) powders by ultrasonication", Journal of Food Engineering](https://www.sciencedirect.com/science/article/abs/pii/S0260877413005700)
+[^milly]: [Milly et al. (2007) "Inactivation of Food Spoilage Microorganisms by Hydrodynamic Cavitation to Achieve Pasteurization and Sterilization of Fluid Foods", Journal of Food Science](https://doi.org/10.1111/j.1750-3841.2007.00543.x)
+[^apvjp]: [APV キャビテーター - 制御キャビテーションミキサー（日本語）](https://www.spxflow.com/jp/apv/products/cavitator-controlled-cavitation-mixer/)
+[^itt]: [ITT Flow Technologies「Cavitator Controlled Cavitation Mixer」](https://www.ittflowtechnologies.com/apv/products/cavitator-controlled-cavitation-mixer/)
+[^ittnews]: [Dairy Processing「SPX FLOW rebranding as ITT Flow Technologies」2026年8月4日](https://www.dairyprocessing.com/articles/4292-spx-flow-rebranding-as-itt-flow-technologies)
+[^hdprod]: [Hydro Dynamics「Product Line」（Lab／Industrial／Sanitary SPRの標準仕様、静かな運転）](https://www.hydrodynamics.com/products/)
+[^hdlic]: [Hydro Dynamics「Food and Beverage」（SPXへの独占ライセンス、2011年10月31日の発表）](https://www.hydrodynamics.com/markets/food-and-beverage/)
+[^hdfood]: [Hydro Dynamics「ShockWave Power Snapshot: Food」（PDF）](https://www.hydrodynamics.com/app/download/6465121204/ShockWave+Power+Snapshot+Food.pdf)
+[^soldo]: [SOLDO Cavitators「Datasheet」](https://soldocavitators.com/en/datasheet/)
+[^epic]: [E-PIC「ROTOCAV」ブローシャ（PDF）](https://cdn2.epic-srl.com/files/Brochure-ROTOCAV-Hydrodynamic-cavitator.pdf)
+[^cavsys]: [Cavitator Systems「Gas-Dosierung」（CAVSYS Cavitator C、ドイツ語）](https://cavitator-systems.com/gasdosierung.html)
+[^correns]: [コーレンス「CavitatorSystems社のご紹介」](https://www.correns.co.jp/supplier/cavitator-systems/)
+[^nrk]: [ニチラク機械「NRKマルチミキサー」（構造、サイズと能力）](https://www.nichiraku.co.jp/pages/45/)
+[^le]: [リビングエナジー「マイクロバブルエマルジョナイザー」（イプロスものづくり）](https://mono.ipros.com/product/detail/2000350598/)と[「キャビテーションポンプ」](https://www.livingenergies.biz/%E5%BF%9C%E7%94%A8%E8%A3%BD%E5%93%81-%E5%BF%9C%E7%94%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0/%E3%82%AD%E3%83%A3%E3%83%93%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%B3%E3%83%97/)
+[^arisdyne]: [Arisdyne Systems](https://arisdyne.com/)
+[^cti]: [Cavitation Technologies「Applications & Partners」](https://cvatinfo.com/applications-partners)と[PRWeb「Cavitation Technologies receives Nano Reactor System Sale in Japan」2015年10月6日](https://www.prweb.com/releases/cavitation_technologies_receives_nano_reactor_system_sale_in_japan/prweb13004762.htm)

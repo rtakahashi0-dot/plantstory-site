@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" role="img" aria-labelledby="t d">
+  <title id="t">絞った管の中で泡ができてつぶれる</title>
+  <desc id="d">管が途中で細く絞られ、液が左から右へ流れる。絞りの部分で泡ができ、広がった先で泡がつぶれて衝撃が広がる。</desc>
+  <rect width="160" height="100" fill="#F4F0E8"/>
+  <!-- channel -->
+  <path d="M0 26 H40 L66 42 H94 L120 26 H160 V74 H120 L94 58 H66 L40 74 H0 Z" fill="#C9D6D3"/>
+  <path d="M0 26 H40 L66 42 H94 L120 26 H160" fill="none" stroke="#1F1D1A" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M0 74 H40 L66 58 H94 L120 74 H160" fill="none" stroke="#1F1D1A" stroke-width="6" stroke-linejoin="round"/>
+  <!-- flow arrow -->
+  <path d="M6 50 H26" stroke="#2F5D62" stroke-width="4"/>
+  <path d="M24 43 L36 50 L24 57 z" fill="#2F5D62"/>
+  <!-- bubbles in throat -->
+  <g fill="#F4F0E8" stroke="#1F1D1A" stroke-width="2">
+    <circle cx="73" cy="50" r="5.5"/><circle cx="84" cy="45.5" r="4"/><circle cx="87" cy="55" r="4"/>
+  </g>
+  <!-- collapse burst -->
+  <path d="M142.0 50.0 L153.0 50.0 M139.7 55.7 L143.9 59.9 M134.0 58.0 L134.0 69.0 M128.3 55.7 L124.1 59.9 M126.0 50.0 L115.0 50.0 M128.3 44.3 L124.1 40.1 M134.0 42.0 L134.0 31.0 M139.7 44.3 L143.9 40.1" stroke="#2F5D62" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="134" cy="50" r="4" fill="#1F1D1A"/>
+</svg>
