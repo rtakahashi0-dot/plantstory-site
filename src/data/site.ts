@@ -9,6 +9,16 @@ export const SITE = {
   authorName: '',
   // 問い合わせフォームの送信先（Formspree などのURL）。空のあいだはフォームを出さない。
   formAction: '',
+  // Kit（メール配信）の登録フォームのID。空のあいだは、記事内のダウンロードフォームを出さない。
+  // Kitでフォームを作り、確認メールにPDFを付けたら、そのフォームのIDを入れる（手順は docs/kit-download-setup.md）。
+  kitFormId: '',
+  // プライバシーポリシーに載せる運営者の情報。個人情報保護法の公表事項と、特定電子メール法の表示事項に当たる。
+  // 空のあいだは /privacy/ に〔 〕つきの空欄が出るので、公開前に必ず埋める。
+  operator: {
+    name: '',
+    address: '',
+    contact: '',
+  },
 };
 
 export const STEPS = [

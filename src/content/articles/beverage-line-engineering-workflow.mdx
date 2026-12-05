@@ -20,6 +20,7 @@ import InfoFlowBasic from '../../components/figures/InfoFlowBasic.astro';
 import InfoFlowProcure from '../../components/figures/InfoFlowProcure.astro';
 import InfoFlowDetail from '../../components/figures/InfoFlowDetail.astro';
 import InfoFlowSite from '../../components/figures/InfoFlowSite.astro';
+import DownloadGate from '../../components/DownloadGate.astro';
 
 新しい清涼飲料ラインの計画が動き出すと、最初の打ち合わせで「P&IDはいつ出ますか」「機器リストはいつ固まりますか」と聞かれます。どちらの図書にも段階があり、基本設計で出すP&IDと、工事に使うP&IDは別の版です。機器リストも、PFDから作る主要機器の一覧と、付帯の機器まで入った完成版は時期が違います。
 
@@ -255,6 +256,8 @@ P&ID（配管計装図）は、機器、配管、弁、計器と制御のつな�
 <Figure n={6} caption="施工・試運転の情報のやり取り。No.18〜21。FATの指摘を返し、検査の合格とSATの記録を受けて引き渡す。">
   <InfoFlowSite />
 </Figure>
+
+<DownloadGate title="全体を1枚にした大きい版（PDF）" lead="図2〜6をつないで、構想から試運転までを通して見られる1枚です。メールでお送りします。" />
 
 図の番号と同じ順に、渡す情報と時期まで含めて表にしました。
 | No. | 出す側→受ける側 | 図書 | 渡す情報 | 時期・版 |
