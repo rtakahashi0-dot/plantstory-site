@@ -1,0 +1,81 @@
+---
+---
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 400 290"
+  width="400"
+  height="290"
+  role="img"
+  aria-label="PWBSとFWBSのマトリクスの例。縦にPWBS（設備のまとまり）として原料受入、水処理、調合、液処理、CIP、ユーティリティ、建屋を並べ、横にFWBS（仕事とコストの種類）として設計、調達、工事、試運転を並べる。交点がワークパッケージで、例として液処理と調達の交点に殺菌機パッケージの発注を示す。"
+  style="width: 100%; height: auto; display: block; max-width: 460px; margin-inline: auto;"
+  font-family="Hiragino Sans, Noto Sans JP, Noto Sans CJK JP, sans-serif"
+>
+  <rect width="400" height="290" fill="#F4F0E8" />
+
+  <text x="16" y="20" font-size="10" fill="#2F5D62" font-weight="600">例（この記事で作った架空の構成）</text>
+
+  <!-- 列見出し FWBS -->
+  <text x="257" y="40" font-size="11" font-weight="600" fill="#1F1D1A" text-anchor="middle">FWBS（仕事・コストの種類）</text>
+  <g stroke="#1F1D1A" stroke-width="1.2">
+    <rect x="130" y="48" width="63" height="26" fill="#2F5D62" />
+    <rect x="193" y="48" width="63" height="26" fill="#2F5D62" />
+    <rect x="256" y="48" width="63" height="26" fill="#2F5D62" />
+    <rect x="319" y="48" width="63" height="26" fill="#2F5D62" />
+  </g>
+  <g font-size="11" font-weight="600" fill="#F4F0E8" text-anchor="middle">
+    <text x="161" y="66">設計</text>
+    <text x="224" y="66">調達</text>
+    <text x="287" y="66">工事</text>
+    <text x="350" y="66">試運転</text>
+  </g>
+
+  <!-- 行見出し PWBS -->
+  <text x="20" y="66" font-size="11" font-weight="600" fill="#1F1D1A">PWBS（設備）</text>
+  <g stroke="#1F1D1A" stroke-width="1.2" fill="#C9D6D3">
+    <rect x="16" y="74" width="114" height="28" />
+    <rect x="16" y="102" width="114" height="28" />
+    <rect x="16" y="130" width="114" height="28" />
+    <rect x="16" y="158" width="114" height="28" />
+    <rect x="16" y="186" width="114" height="28" />
+    <rect x="16" y="214" width="114" height="28" />
+    <rect x="16" y="242" width="114" height="28" />
+  </g>
+  <g font-size="11" fill="#1F1D1A">
+    <text x="24" y="93">100 原料受入</text>
+    <text x="24" y="121">200 水処理</text>
+    <text x="24" y="149">300 調合</text>
+    <text x="24" y="177">400 液処理</text>
+    <text x="24" y="205">500 CIP</text>
+    <text x="24" y="233">600 ユーティリティ</text>
+    <text x="24" y="261">700 建屋</text>
+  </g>
+
+  <!-- マス目 -->
+  <g stroke="#1F1D1A" stroke-width="0.8" fill="none">
+    <rect x="130" y="74" width="252" height="196" />
+    <line x1="193" y1="74" x2="193" y2="270" />
+    <line x1="256" y1="74" x2="256" y2="270" />
+    <line x1="319" y1="74" x2="319" y2="270" />
+    <line x1="130" y1="102" x2="382" y2="102" />
+    <line x1="130" y1="130" x2="382" y2="130" />
+    <line x1="130" y1="158" x2="382" y2="158" />
+    <line x1="130" y1="186" x2="382" y2="186" />
+    <line x1="130" y1="214" x2="382" y2="214" />
+    <line x1="130" y1="242" x2="382" y2="242" />
+  </g>
+  <g fill="#1F1D1A">
+    <circle cx="161" cy="88" r="2.5" /><circle cx="224" cy="88" r="2.5" /><circle cx="287" cy="88" r="2.5" /><circle cx="350" cy="88" r="2.5" />
+    <circle cx="161" cy="116" r="2.5" /><circle cx="224" cy="116" r="2.5" /><circle cx="287" cy="116" r="2.5" /><circle cx="350" cy="116" r="2.5" />
+    <circle cx="161" cy="144" r="2.5" /><circle cx="224" cy="144" r="2.5" /><circle cx="287" cy="144" r="2.5" /><circle cx="350" cy="144" r="2.5" />
+    <circle cx="161" cy="172" r="2.5" /><circle cx="287" cy="172" r="2.5" /><circle cx="350" cy="172" r="2.5" />
+    <circle cx="161" cy="200" r="2.5" /><circle cx="224" cy="200" r="2.5" /><circle cx="287" cy="200" r="2.5" /><circle cx="350" cy="200" r="2.5" />
+    <circle cx="161" cy="228" r="2.5" /><circle cx="224" cy="228" r="2.5" /><circle cx="287" cy="228" r="2.5" /><circle cx="350" cy="228" r="2.5" />
+    <circle cx="161" cy="256" r="2.5" /><circle cx="224" cy="256" r="2.5" /><circle cx="287" cy="256" r="2.5" /><circle cx="350" cy="256" r="2.5" />
+  </g>
+
+  <!-- 強調するワークパッケージ -->
+  <rect x="195" y="160" width="59" height="24" fill="#2F5D62" stroke="#1F1D1A" stroke-width="1.6" />
+  <text x="224" y="176" font-size="10" font-weight="600" fill="#F4F0E8" text-anchor="middle">WP 400-P</text>
+
+  <text x="16" y="284" font-size="10" fill="#1F1D1A">交点＝ワークパッケージ（WP）。例：WP 400-P は殺菌機パッケージの発注</text>
+</svg>
