@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" role="img" aria-labelledby="t d">
+  <title id="t">液温が上がるほど必要な圧力が急に上がる曲線</title>
+  <desc id="d">縦軸が圧力、横軸が液温の簡単なグラフ。右上がりの太い曲線と、線から少しずれた×印がある。</desc>
+  <rect width="160" height="100" fill="#C9D6D3"/>
+  <path d="M24 12 V86 H144" fill="none" stroke="#1F1D1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="24.0,65.0 26.8,64.2 29.6,63.4 32.4,62.6 35.2,61.9 38.0,61.1 40.8,60.3 43.6,59.5 46.4,58.7 49.2,57.9 52.0,57.1 54.8,56.3 57.6,55.4 60.4,54.4 63.2,53.5 66.0,52.5 68.8,51.5 71.6,50.6 74.4,49.6 77.2,48.7 80.0,47.7 82.8,46.8 85.6,45.8 88.4,44.9 91.2,43.9 94.0,42.8 96.8,41.7 99.6,40.7 102.4,39.6 105.2,38.6 108.0,37.6 110.8,36.6 113.6,35.5 116.4,34.5 119.2,33.4 122.0,32.2 124.8,31.0 127.6,29.7 130.4,28.5 133.2,27.3 136.0,26.1" fill="none" stroke="#2F5D62" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92 52 L104 64 M104 52 L92 64" stroke="#1F1D1A" stroke-width="5" stroke-linecap="round"/>
+</svg>

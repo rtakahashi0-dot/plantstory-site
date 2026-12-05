@@ -1,0 +1,25 @@
+{
+  "R1": {
+    "Q1_kPa_g": 155,
+    "Q2_gv_same_p": 2.5,
+    "Q2_kPa_g_keep": 285,
+    "Q3_gpl": 7.5,
+    "Q4_reduction_pct": [5, 8],
+    "Q5_kPa_g_25C": 405
+  },
+  "R2": {
+    "Q1_kPa_g": 160.0,
+    "Q2_gv_same_p": 2.629,
+    "Q2_kPa_g_keep": 276.5,
+    "Q3_gpl": 7.46,
+    "Q4_reduction_pct": [6.5, 6.5],
+    "Q4_kPa_g_4C": 178.3,
+    "Q5_kPa_g_25C": 395.1
+  },
+  "R3": {
+    "Q6_gv": 4.729,
+    "Q6_mpa_g_20C": 0.4444,
+    "Q7_kPa_g_40C": 595.9,
+    "Q8_gv": 5.559
+  }
+}
