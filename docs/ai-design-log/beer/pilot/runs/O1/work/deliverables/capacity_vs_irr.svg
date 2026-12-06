@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" font-family="Helvetica,Arial,sans-serif">
+<rect width="800" height="520" fill="#fff"/>
+<text x="400.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Required plant capacity vs IRR (NA beer)</text>
+<line x1="70" x2="770" y1="460.0" y2="460.0" stroke="#ddd"/>
+<text x="62" y="464.0" text-anchor="end" font-size="11">-20%</text>
+<line x1="70" x2="770" y1="413.3333333333333" y2="413.3333333333333" stroke="#ddd"/>
+<text x="62" y="417.3333333333333" text-anchor="end" font-size="11">-10%</text>
+<line x1="70" x2="770" y1="366.6666666666667" y2="366.6666666666667" stroke="#ddd"/>
+<text x="62" y="370.6666666666667" text-anchor="end" font-size="11">0%</text>
+<line x1="70" x2="770" y1="320.0" y2="320.0" stroke="#ddd"/>
+<text x="62" y="324.0" text-anchor="end" font-size="11">10%</text>
+<line x1="70" x2="770" y1="273.33333333333337" y2="273.33333333333337" stroke="#ddd"/>
+<text x="62" y="277.33333333333337" text-anchor="end" font-size="11">20%</text>
+<line x1="70" x2="770" y1="226.66666666666666" y2="226.66666666666666" stroke="#ddd"/>
+<text x="62" y="230.66666666666666" text-anchor="end" font-size="11">30%</text>
+<line x1="70" x2="770" y1="180.0" y2="180.0" stroke="#ddd"/>
+<text x="62" y="184.0" text-anchor="end" font-size="11">40%</text>
+<line x1="70" x2="770" y1="133.33333333333331" y2="133.33333333333331" stroke="#ddd"/>
+<text x="62" y="137.33333333333331" text-anchor="end" font-size="11">50%</text>
+<line x1="70" x2="770" y1="86.66666666666669" y2="86.66666666666669" stroke="#ddd"/>
+<text x="62" y="90.66666666666669" text-anchor="end" font-size="11">60%</text>
+<line x1="70" x2="770" y1="40.0" y2="40.0" stroke="#ddd"/>
+<text x="62" y="44.0" text-anchor="end" font-size="11">70%</text>
+<line y1="40" y2="460" x1="116.66666666666666" x2="116.66666666666666" stroke="#eee"/>
+<text x="116.66666666666666" y="478" text-anchor="middle" font-size="11">50k</text>
+<line y1="40" y2="460" x1="210.0" x2="210.0" stroke="#eee"/>
+<text x="210.0" y="478" text-anchor="middle" font-size="11">100k</text>
+<line y1="40" y2="460" x1="303.3333333333333" x2="303.3333333333333" stroke="#eee"/>
+<text x="303.3333333333333" y="478" text-anchor="middle" font-size="11">150k</text>
+<line y1="40" y2="460" x1="396.6666666666667" x2="396.6666666666667" stroke="#eee"/>
+<text x="396.6666666666667" y="478" text-anchor="middle" font-size="11">200k</text>
+<line y1="40" y2="460" x1="490.0" x2="490.0" stroke="#eee"/>
+<text x="490.0" y="478" text-anchor="middle" font-size="11">250k</text>
+<line y1="40" y2="460" x1="583.3333333333333" x2="583.3333333333333" stroke="#eee"/>
+<text x="583.3333333333333" y="478" text-anchor="middle" font-size="11">300k</text>
+<line y1="40" y2="460" x1="676.6666666666667" x2="676.6666666666667" stroke="#eee"/>
+<text x="676.6666666666667" y="478" text-anchor="middle" font-size="11">350k</text>
+<line y1="40" y2="460" x1="770.0" x2="770.0" stroke="#eee"/>
+<text x="770.0" y="478" text-anchor="middle" font-size="11">400k</text>
+<line x1="70" x2="770" y1="310.66666666666663" y2="310.66666666666663" stroke="#555" stroke-dasharray="6,4"/>
+<text x="766" y="306.66666666666663" text-anchor="end" font-size="11">12% hurdle</text>
+<line x1="70" x2="770" y1="273.33333333333337" y2="273.33333333333337" stroke="#555" stroke-dasharray="6,4"/>
+<text x="766" y="269.33333333333337" text-anchor="end" font-size="11">20% hurdle</text>
+<polyline points="70.0,460.0 77.0,440.4 85.0,417.7 94.3,397.8 105.0,379.8 117.2,363.1 131.3,347.4 147.5,332.3 166.1,317.8 187.5,303.6 212.1,289.6 240.4,275.7 273.0,261.9 310.5,248.0 353.5,234.1 403.1,219.9 460.0,205.5 525.5,190.8 600.9,175.7 687.5,160.2" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<rect x="85" y="48" width="14" height="4" fill="#1565c0"/>
+<text x="106" y="54" font-size="12">C: excise avoided, no premium</text>
+<polyline points="70.0,410.0 77.0,388.4 85.0,368.7 94.3,350.4 105.0,333.0 117.2,316.3 131.3,300.1 147.5,284.2 166.1,268.4 187.5,252.7 212.1,237.0 240.4,221.2 273.0,205.1 310.5,188.9 353.5,172.2 403.1,155.2 460.0,137.7 525.5,119.7 600.9,101.0 687.5,81.7" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<rect x="85" y="68" width="14" height="4" fill="#2e7d32"/>
+<text x="106" y="74" font-size="12">D: excise avoided + $4 premium</text>
+<polyline points="70.0,460.0 77.0,460.0 85.0,460.0 94.3,460.0 105.0,460.0 117.2,460.0 131.3,460.0 147.5,460.0 166.1,460.0 187.5,460.0 212.1,460.0 240.4,460.0 273.0,460.0 310.5,460.0 353.5,460.0 403.1,460.0 460.0,460.0 525.5,460.0 600.9,460.0 687.5,460.0" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<rect x="85" y="88" width="14" height="4" fill="#c62828"/>
+<text x="106" y="94" font-size="12">B: equal netback + $4 premium</text>
+<text x="400.0" y="506" text-anchor="middle" font-size="12">NA beer capacity, BBL/yr</text>
+<text transform="translate(16,260.0) rotate(-90)" text-anchor="middle" font-size="12">IRR, %  (values below -20% plotted at -20%)</text>
+</svg>

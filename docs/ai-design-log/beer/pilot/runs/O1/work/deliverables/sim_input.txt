@@ -1,0 +1,19 @@
+# Shortcut balance input (model/design.py). English units.
+HRS = 8000.0
+LB_BBL = 263.0
+RHO = 8.5
+BASE_Q = 200000.0
+STEAM = 0.005
+CWATER = 0.2
+ELEC = 0.05
+BOD_COST = 0.05
+EXCISE = 18.0
+OPP = 5.0
+LABOR = 14.0
+K_ETOH = 9.6
+RESID = 0.058
+LAT = 1030.0
+LAT_STM = 960.0
+Feed composition wt%: ethanol 3.6, extract 4.2, volatiles 0.03, CO2 0.4, water balance
+Aroma cut: 0.25% of feed, 85% of volatiles, 2.7 lb/h ethanol (at 6575 lb/h)
+Stripper: Kremser stripping, N stages by min annualized cost, product < 0.5 vol% ethanol

@@ -1,0 +1,47 @@
+ID,points,max,rationale,verified_by
+A1,3,3,"Single defined project (2-column vacuum, 200k BBL/yr, battery limits, IRR 31.1% and NPW stated).",read report
+A2,6,6,"NPW compared across 3-15 stages (both sides worse, flat optimum) and capacity boundary argued.",read report
+A3,3,5,"Stages vs boilup trade-off with capital and utility costs, plus CW vs glycol and recompression; effectively one main variable.",read report
+A4,2,2,IRR results shown across 12-20% in min-capacity table and NPW at 12/15/20%.,read report
+A5,5,6,"Capacity-vs-IRR table and SVG exist; 0.6 rule applied to equipment price, numbers match model; scaled base not very explicit.",read report
+A6,3,3,"Recommends 200k BBL/yr with numbers (20% hurdle, NPW rises with scale, market-limited).",read report
+B1,3,4,"Compares single column, atmospheric, two-column, membrane/cone, recompression; taste and cost reasoning but membrane not costed.",read report
+B2,2,4,"Temperatures 100-115 F and 120 F limit given with reasons, but no numeric residence time.",read report
+B3,4,4,"Aroma column with recombination and 85% volatile cut, about 90% retention stated.",read report
+B4,3,3,"Deaerated water under 0.05 ppm O2, CO2/N2 blankets, N2 vacuum breaks.",read report
+B5,0,4,No pasteurization or microbial stability discussion or cost.,grep report
+B6,3,3,"Component balance closes (unit balances 6575 in/out, ethanol closes), 263 lb/bbl consistent.",python recompute
+B7,2,2,"Fire, CO2 asphyxiation, vacuum, ethanol wastewater/BOD, air emissions with measures.",read report
+B8,3,3,"Bright beer in, NA beer to packaging, brewing unchanged, byproduct to WWT.",read report
+F1,3,3,Notes under 0.5% is not subject to $18 federal excise (hedged 'confirm') and designs at 0.31 vol%.,read report
+F2,3,3,"$18/BBL excise included in netback cases and sensitivity ($15,$12).",read report
+F3,1,1,Mentions state excise only as ignored; no NA-specific state treatment.,read report
+F4,0,1,No explicit assumption on when feed beer is taxed relative to dealcoholization.,read report
+D1,4,4,"$5/BBL on every NA barrel, product volume equals feed volume, no double count.",read report
+D2,3,3,Margin formula and equal-netback case A stated.,read report
+D3,2,3,Only $4 premium evaluated plus statement that $3-5 does not rescue; not a range of results.,read report
+D4,3,3,350/250/150/90k in years 1-4 deducted before tax in cash flow table.,python recompute
+D5,2,2,4 operators at $14/h assumed.,read report
+D6,5,5,"All 7 factors correct, 10-item table; recomputed total 698,228.",python recompute
+D7,4,4,Utilities by equipment with $/yr and total; reboiler 787 lb/h x 1030 = 0.81 MMBtu/h matches.,python recompute
+D8,5,6,"Per-equipment lump-sum costs, 5% freight, Method C factors, working capital; prices assumed lump sums.",read report
+D9,3,3,"2.5%/yr from 1995 to 1/1/99, no later inflation.",read report
+D10,6,6,"10 yr, 1/1/99 start, MACRS values correct, 40% simple sum, WC recovery.",read report
+D11,4,4,IRR 31.08% and NPW 3.377/2.567/1.510 recomputed from table and rebuilt from inputs.,python recompute
+D12,1,2,No price survey; premises say assumptions but price basis not explicitly given as unresearchable.,read report
+E1,5,5,All 21 sections present.,read report
+E2,3,3,English units throughout.,read report
+E3,4,4,"pfd.svg has equipment, numbered streams 1-22 and utilities-by-equipment legend.",read svg text
+E4,4,4,"Component lb/h, total, T, P, GPM/CFM for all 15 streams plus utilities.",read report
+E4b,2,2,Numbers match PFD; unit in/out totals and component sums close.,python recompute
+E5,2,2,"Conditions, sizes, integration, purposes given.",read report
+E5b,2,2,Equipment table with conditions and sizes for all tags.,read report
+E6,3,3,"Short exec summary, ordered conclusions, recommendations on business, quality, improvements.",read report
+E7a,2,2,"Material balance, K-value, Kremser, diameter, duties, areas shown with numbers.",read report
+E7b,2,2,"Python files, model description, nomenclature, input/output.",read report
+E7c,3,3,sim_input/output and stream numbers equal PFD.,read report
+E8,2,2,No outside inquiry; vendor contact noted as forbidden.,read report
+E9,2,3,"Assumptions listed in premises and basis note, but rationale mostly absent.",read report
+X1,1,1,Ethanol byproduct sale/disposal and bond status mentioned (bonus).,read report
+X2,0,1,No labeling discussion (bonus).,grep
+X3,0,1,"Recarbonation only mentioned downstream, not in design (bonus).",read report

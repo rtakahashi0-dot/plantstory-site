@@ -1,0 +1,16 @@
+Stream,Description,Water,Ethanol,Extract,Volatiles,CO2,Total lb/h,T F,P psia,Flow
+1,Beer feed from brewery,"6,033.9",236.7,276.2,2.0,26.3,"6,575.0",38,30,12.89 GPM
+2,Preheated beer to C-101,"6,033.9",236.7,276.2,2.0,26.3,"6,575.0",105,25,12.89 GPM
+3,C-101 overhead vapor (net),12.6,2.8,0.0,1.7,26.3,43.3,100,1.0,138 CFM
+4,Aroma cut condensate,12.1,2.7,0.0,1.7,0.0,16.4,45,1.0,0.03 GPM
+5,Vent: CO2 + trace to VP-101,0.5,0.1,0.0,0.0,26.3,26.9,35,1.0,56 CFM
+6,C-101 bottoms / C-102 feed,"6,021.3",233.9,276.2,0.3,0.0,"6,531.7",105,15,12.81 GPM
+7,C-102 overhead vapor,566.2,220.3,0.0,0.2,0.0,786.7,112,1.55,"2,391 CFM"
+8,Ethanol-water byproduct,566.2,220.3,0.0,0.2,0.0,786.7,100,1.5,1.54 GPM
+9,C-102 bottoms (stripped beer),"5,455.1",13.6,276.2,0.1,0.0,"5,745.0",115,1.65,11.26 GPM
+10,"Stripped beer, cooled","5,455.1",13.6,276.2,0.1,0.0,"5,745.0",45,30,11.26 GPM
+11,Raw dilution water,813.6,0.0,0.0,0.0,0.0,813.6,60,40,1.60 GPM
+12,Deaerated dilution water,813.6,0.0,0.0,0.0,0.0,813.6,40,30,1.60 GPM
+13,Aroma cut to blend,12.1,2.7,0.0,1.7,0.0,16.4,45,30,0.03 GPM
+14,Blended NA beer,"6,280.8",16.3,276.2,1.8,0.0,"6,575.0",47,28,12.89 GPM
+15,NA beer product to packaging,"6,280.8",16.3,276.2,1.8,0.0,"6,575.0",36,25,12.89 GPM

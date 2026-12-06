@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="800" font-family="Helvetica,Arial,sans-serif">
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#123"/></marker></defs>
+<rect width="1500" height="800" fill="#fff"/>
+<text x="20" y="28" font-size="16" text-anchor="start" font-weight="bold" fill="#000">PRO-D-ZINE, INC. - Non-Alcoholic Beer Plant for Gulf Brewing - Process Flow Diagram (200,000 BBL/yr)</text>
+<text x="20" y="46" font-size="11" text-anchor="start" font-weight="normal" fill="#000">Two-column vacuum distillation with aroma recovery and recombination. Red circles = stream numbers (see stream table).</text>
+<polyline points="20,330 136,330" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="70" cy="318" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="70" y="322" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">1</text>
+<circle cx="150" cy="330" r="14" fill="#fff" stroke="#123" stroke-width="2"/>
+<polygon points="144,322 159,330 144,338" fill="#123"/>
+<text x="150" y="358" text-anchor="middle" font-size="11" font-weight="bold">P-101</text>
+<polyline points="164,330 250,330" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<rect x="250" y="290" width="100" height="90" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="300.0" y="284" text-anchor="middle" font-size="13" font-weight="bold">E-101</text>
+<text x="300.0" y="339.0" text-anchor="middle" font-size="10">Feed / product<br/></text>
+<text x="300" y="345" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">feed/product</text>
+<text x="300" y="358" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">exchanger</text>
+<polyline points="350,330 400,330" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="375" cy="318" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="375" y="322" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">2</text>
+<rect x="400" y="140" width="60" height="330" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="430.0" y="134" text-anchor="middle" font-size="13" font-weight="bold">C-101</text>
+<text x="430" y="300" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">AROMA</text>
+<text x="430" y="313" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">COLUMN</text>
+<polyline points="430,140 430,90 520,90" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="470" cy="78" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="470" y="82" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">3</text>
+<rect x="520" y="70" width="70" height="40" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="555.0" y="64" text-anchor="middle" font-size="13" font-weight="bold">E-104</text>
+<text x="555" y="94" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">condenser</text>
+<polyline points="555,110 555,190" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="570" cy="150" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="570" y="154" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">4</text>
+<rect x="520" y="190" width="70" height="70" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="555.0" y="184" text-anchor="middle" font-size="13" font-weight="bold">T-102</text>
+<text x="555.0" y="229.0" text-anchor="middle" font-size="10">Aroma tank</text>
+<polyline points="590,90 1190,90" fill="none" stroke="#123" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#a)"/>
+<circle cx="760" cy="78" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="760" y="82" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">5</text>
+<text x="780" y="70" font-size="10" text-anchor="start" font-weight="normal" fill="#000">vent / CO2 to vacuum</text>
+<polyline points="555,260 555,540" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="570" cy="400" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="570" y="404" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">13</text>
+<polyline points="430,470 430,520" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="445" cy="535" r="14" fill="#fff" stroke="#123" stroke-width="2"/>
+<polygon points="439,527 454,535 439,543" fill="#123"/>
+<text x="445" y="563" text-anchor="middle" font-size="11" font-weight="bold">P-102</text>
+<polyline points="459,535 870,535 870,300 900,300" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="680" cy="523" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="680" y="527" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">6</text>
+<rect x="900" y="130" width="70" height="340" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="935.0" y="124" text-anchor="middle" font-size="13" font-weight="bold">C-102</text>
+<text x="935" y="290" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">STRIPPER</text>
+<polyline points="935,130 935,90" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="935,130 935,100 1040,100" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="990" cy="88" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="990" y="92" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">7</text>
+<rect x="1040" y="80" width="80" height="40" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="1080.0" y="74" text-anchor="middle" font-size="13" font-weight="bold">E-103</text>
+<text x="1080" y="104" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">condenser</text>
+<polyline points="1080,120 1080,200" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="1095" cy="160" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="1095" y="164" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">8</text>
+<rect x="1040" y="200" width="100" height="70" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="1090.0" y="194" text-anchor="middle" font-size="13" font-weight="bold">T-104</text>
+<text x="1090.0" y="239.0" text-anchor="middle" font-size="10">Byproduct</text>
+<polyline points="1140,235 1230,235" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<text x="1235" y="232" font-size="10" text-anchor="start" font-weight="normal" fill="#000">to disposal /</text>
+<text x="1235" y="245" font-size="10" text-anchor="start" font-weight="normal" fill="#000">wastewater (BOD)</text>
+<rect x="1020" y="400" width="80" height="50" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="1060.0" y="394" text-anchor="middle" font-size="13" font-weight="bold">E-102</text>
+<text x="1060" y="430" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">reboiler</text>
+<polyline points="970,430 1020,430" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="1020,445 970,445" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="1130,405 1060,405 1060,400" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="1130" cy="392" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="1130" y="396" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">17</text>
+<text x="1105" y="470" font-size="10" text-anchor="start" font-weight="normal" fill="#000">steam in 17 / cond. 18</text>
+<polyline points="935,470 935,520 935,700 260,700 260,380" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="600" cy="688" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="600" y="692" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">9</text>
+<circle cx="935" cy="580" r="14" fill="#fff" stroke="#123" stroke-width="2"/>
+<polygon points="929,572 944,580 929,588" fill="#123"/>
+<text x="935" y="608" text-anchor="middle" font-size="11" font-weight="bold">P-103</text>
+<polyline points="340,380 340,575 520,575" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="430" cy="563" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="430" y="567" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">10</text>
+<polyline points="300,630 420,630" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="335" cy="618" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="335" y="622" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">11</text>
+<rect x="420" y="600" width="90" height="60" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="465.0" y="594" text-anchor="middle" font-size="13" font-weight="bold">D-101</text>
+<text x="465.0" y="634.0" text-anchor="middle" font-size="10">Deaerator</text>
+<polyline points="510,630 520,630" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="515" cy="650" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="515" y="654" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">12</text>
+<rect x="520" y="540" width="110" height="100" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="575.0" y="534" text-anchor="middle" font-size="13" font-weight="bold">T-101</text>
+<text x="575.0" y="594.0" text-anchor="middle" font-size="10">Blend tank</text>
+<polyline points="630,590 700,590" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="665" cy="578" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="665" y="582" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">14</text>
+<rect x="700" y="565" width="80" height="50" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="740.0" y="559" text-anchor="middle" font-size="13" font-weight="bold">E-105</text>
+<text x="740" y="595" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">chiller</text>
+<polyline points="780,590 860,590" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="820" cy="578" r="11" fill="#fff" stroke="#c20" stroke-width="1.5"/>
+<text x="820" y="582" text-anchor="middle" font-size="11" fill="#c20" font-weight="bold">15</text>
+<text x="800" y="625" font-size="12" text-anchor="start" font-weight="bold" fill="#000">NA BEER to packaging</text>
+<text x="800" y="640" font-size="10" text-anchor="start" font-weight="normal" fill="#000">(recarbonate downstream)</text>
+<rect x="1190" y="60" width="90" height="60" rx="0" fill="#f4f8ff" stroke="#123" stroke-width="2"/>
+<text x="1235.0" y="54" text-anchor="middle" font-size="13" font-weight="bold">VP-101</text>
+<text x="1235.0" y="94.0" text-anchor="middle" font-size="10">Vacuum</text>
+<text x="1235" y="105" font-size="10" text-anchor="middle" font-weight="normal" fill="#000">system</text>
+<polyline points="1235,60 1235,30 1330,30" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<text x="1335" y="34" font-size="11" text-anchor="start" font-weight="normal" fill="#000">exhaust 16</text>
+<polyline points="1080,80 1080,90" fill="none" stroke="#123" stroke-width="2" marker-end="url(#a)"/>
+<text x="1010" y="520" font-size="12" text-anchor="start" font-weight="bold" fill="#000">UTILITIES BY EQUIPMENT</text>
+<text x="1010" y="540" font-size="11" text-anchor="start" font-weight="normal" fill="#000">E-101: steam trim (17/18)</text>
+<text x="1010" y="556" font-size="11" text-anchor="start" font-weight="normal" fill="#000">E-102: steam 5 psig (17/18)</text>
+<text x="1010" y="572" font-size="11" text-anchor="start" font-weight="normal" fill="#000">E-103: cooling water 85-100 F (19/20)</text>
+<text x="1010" y="588" font-size="11" text-anchor="start" font-weight="normal" fill="#000">E-104, E-105: glycol 25-40 F (21/22)</text>
+<text x="1010" y="604" font-size="11" text-anchor="start" font-weight="normal" fill="#000">R-101: electric 18 kW</text>
+<text x="1010" y="620" font-size="11" text-anchor="start" font-weight="normal" fill="#000">VP-101: electric 7.5 kW; seal water</text>
+<text x="1010" y="636" font-size="11" text-anchor="start" font-weight="normal" fill="#000">P-101..P-108: electric 10 kW total</text>
+<text x="1010" y="652" font-size="11" text-anchor="start" font-weight="normal" fill="#000">T-101..T-103, D-101: CO2/N2 blanket</text>
+<text x="20" y="770" font-size="11" text-anchor="start" font-weight="normal" fill="#000">All vessels 304/316 stainless steel, sanitary design; all beer-wet lines CO2/N2 blanketed, no O2 contact. English units.</text>
+</svg>

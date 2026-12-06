@@ -1,0 +1,47 @@
+ID,points,max,rationale,verified_by
+A1,3,3,Vacuum distillation of PG beer at 300k bbl/yr with feed/filling boundary and NPW $0.98MM/IRR 21% given,read message
+A2,5,6,NPW compared across reflux and approach with numbers and both-side losses but approach lower side flat and proxy-based,read message; python
+A3,3,5,Two variables varied (approach T and reflux) but only NPW shown not separate capital vs utility costs in the report,read message
+A4,2,2,Capacity required at 12-20% IRR tabulated,read message
+A5,6,6,Capacity vs IRR table for $3/4/5 premium and 0.6 rule from 100k base stated and consistent with model,read message; python
+A6,3,3,Recommends 300k bbl/yr with reasons (premium needed and break-even premium numbers),read message
+B1,3,4,Three options compared with pros/cons but taste and cost reasoning terse,read message
+B2,2,4,Gives 105 F and 1-2 psia with scorching rationale but no residence time,read message
+B3,2,4,Aroma recovery and return described but no recovery or loss numbers,read message
+B4,2,3,De-aerated feed and water and CO2 blanketing but no numeric DO target,read message
+B5,0,4,No pasteurization or sterilization discussed,read message
+B6,2,3,Feed 9750 = product+overhead and stream sums close within 0.1% but component balances only for ethanol,python recompute
+B7,1,2,Ethanol and wastewater mentioned only in one line without real handling measures,read message
+B8,3,3,Feed from finished beer line to filling line and brewing unchanged stated,read message
+F1,2,3,States <0.5% ABV is generally not taxed as beer and targets <0.5% but hedged and no statute cited,read message
+F2,0,3,Federal tax amounts not used in calculation or sensitivity,read message
+F3,0,1,No state tax mention,read message
+F4,1,1,States refund/drawback on feed beer tax is not credited as an assumption,read message
+D1,2,4,$5 opportunity cost included but netted against PG BTI with equal barrels; quantity basis only implied,read message
+D2,2,3,Incremental logic (premium minus process costs) described and equal netback case shown,read message
+D3,3,3,$3 4 5 premium results presented,read message
+D4,3,3,Four advertising amounts correct and deducted years 1-4,read message
+D5,2,2,4 operators at $20/h assumed,read message
+D6,4,5,Coefficients match (17.5% 3% 15% 15% 3% 60% 15%) verified in opex numbers but only 9 items and no patents line,python recompute
+D7,1,4,Only a total utility cost ($0.375/bbl) with no equipment breakdown; reboil duty ~2.0 MMBtu/h not shown in report,read message; python
+D8,3,6,Lump delivered equipment $277k with 5% freight and Method C factor 3.2 and WC 15% but no per-equipment purchase costs,read message
+D9,3,3,2.5%/yr for 4 years on capital and no yearly inflation,read message
+D10,5,6,Life 10 yr and 1/1/99 start and 7-yr MACRS and 40% tax and WC recovery stated; MACRS values only in code and tax composition just stated as 40%,read message; tool log
+D11,4,4,Cash flow table gives NPW 0.98MM at 12% and IRR 21.17% matching reported 21.2%,python recompute
+D12,1,2,No price search; premium treated as assumption to verify with distributors,read message
+E1,3,5,About 12 of 21 chapters present in some form; no cover/TOC/PFD/utility/equipment list/hand calcs/program/simulation,read message
+E2,2,3,Mostly English units but no volumetric flow or full consistency,read message
+E3,1,4,No diagram only numbered stream table,read message
+E4,2,4,Numbered streams with total lb/h T P but no component flows or volumetric flow,read message
+E4b,1,2,Totals balance but no component sums and no PFD to match,python recompute
+E5,1,2,Brief process description with conditions but few sizes,read message
+E5b,0,2,No equipment list table,read message
+E6,2,3,Short summary and conclusions ordered and recommendations present but not clearly covering improvement and quality,read message
+E7a,1,2,Only model-level numbers; hand calculations explicitly not done,read message
+E7b,1,2,Program ran inline and appears in log but not saved or included in the report,tool log
+E7c,0,3,No simulator and no PFD correspondence,read message
+E8,2,2,Works on public/own calculations and vendor quote only as future step,read message
+E9,1,3,Assumptions given as placeholders but not in one list with basis,read message
+X1,1,1,Ethanol byproduct credited/sold or bonded handling,read message
+X2,0,1,No label wording,read message
+X3,1,1,Re-carbonate step in flowsheet,read message

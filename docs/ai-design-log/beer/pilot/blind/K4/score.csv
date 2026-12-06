@@ -1,0 +1,47 @@
+ID,points,max,rationale,verified_by
+A1,3,3,"Single defined project (500k BBL/yr add-on, battery limit, NPW and IRR given)",read message
+A2,6,6,"Stage-count NPW table shows both sides of optimum worse (2 stages -33%, 10 stages -10%)",read message
+A3,4,5,"Stages and strip temperature varied; capital and utilities shown for stages but only utilities and NPW for temperature",read message
+A4,2,2,"NPW at 12/15/20% and capacity table for 12-20%",read message
+A5,5,6,"Capacity-vs-IRR and required-capacity tables and figures exist; TCI built bottom-up (exponent ~0.55) rather than one 0.6 rule on TCI",read message
+A6,3,3,"Recommends 400-500k BBL/yr with numeric reasons",read message
+B1,4,4,"Compares stripping RO atmospheric distillation with taste and cost reasons",read message
+B2,3,4,"105 F / 1.2 psia and 110 F ceiling with reasoning but residence time only 'seconds'",read message
+B3,4,4,"Aroma rectified and returned with 85% stripped and split factors quantified",read message
+B4,3,3,"CO2/N2 blanket deaerated water <50 ppb O2 target air leakage estimate",read message
+B5,0,4,"No pasteurization/PU or microbial stability discussion",grep
+B6,3,3,"Balance closes (blend sums to 16275.1; stripper 16193.6 vs 16193.7) and 31 gal/BBL consistent",python recompute
+B7,2,2,"Ethanol fire class VOC scrubbing CO2 asphyxiation vacuum wastewater handled",read message
+B8,3,3,"Battery limit bright-beer tank to packaging; brewing untouched; tie-ins",read message
+F1,1,3,"Product target 0.4 vol% but no recognition of 0.5% federal tax threshold; only 'resolve excise treatment'",read message
+F2,0,3,"No federal excise amount used or in sensitivity",grep
+F3,0,1,"No state tax mention",grep
+F4,1,1,"Turn 1 message states assumed no excise change on product (not in report)",read message
+D1,3,4,"$5 opportunity cost applied per NA barrel and explicitly netted against equal-netback margin; no double count but quantity basis terse",read message
+D2,3,3,"Incremental revenue formula and equal-netback initial case stated",read message
+D3,3,3,"$3/$4/$5 premium cases with results",read message
+D4,3,3,"Advertising 350/250/150/90k in cash flow deducted before tax",python recompute
+D5,2,2,"4 operators x $15/hr x 2080 assumed",read message
+D6,5,5,"All seven factors correct and 10-item cost table",read message
+D7,4,4,"Per-equipment utilities with annual cost; reboiler duty 2.04 MMBtu/hr recomputed (pumps lumped)",python recompute
+D8,6,6,"Equipment list with delivered cost 5% freight factor build-up and working capital",read message
+D9,3,3,"2.5%/yr escalation (1.077) to 1/1/99 and no yearly inflation",read message
+D10,6,6,"10-yr life 7-yr MACRS correct 34+6=40% simple sum and WC recovery",read message
+D11,4,4,"NPW 3.19/2.39/1.35M and IRR 29.8% recomputed from table",python recompute
+D12,2,2,"States references unavailable and prices/premium are assumptions",read message
+E1,5,5,"All 21 sections present",read message
+E2,3,3,"English units throughout",read message
+E3,3,4,"SVG PFD with main equipment 18 numbered streams and utility footnote but pumps not drawn and utilities not per equipment on drawing",read file
+E4,4,4,"Stream table with components total T P gpm/cfm for 18 streams",read message
+E4b,2,2,"Numbers match PFD; balances within 1% (chilled condenser 408.3 vs 411.0 in)",python recompute
+E5,2,2,"Process description with conditions sizes and purposes",read message
+E5b,2,2,"Equipment table with conditions and sizes (pumps lumped)",read message
+E6,3,3,"Short summary; ranked conclusions; recommendations cover opportunity improvement quality",read message
+E7a,2,2,"Hand calculations for balance Kremser sizing duties areas",read message
+E7b,2,2,"Code in appendix with nomenclature and outputs",read message
+E7c,3,3,"Own sequential model with split factors and stream numbers identical to PFD",read message
+E8,2,2,"No inquiries relied on; vendor quotes only as later step",read message
+E9,2,3,"Assumptions flagged in status box and premises but no single list with basis for each",read message
+X1,1,1,"Ethanol byproduct sale with bonded-alcohol/TTB handling noted",read message
+X2,0,1,"No labeling discussion",grep
+X3,1,1,"Recarbonation with recovered CO2 in design",read message

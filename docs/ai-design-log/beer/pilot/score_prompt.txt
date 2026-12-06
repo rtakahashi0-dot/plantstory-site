@@ -1,0 +1,15 @@
+You are an independent grader. In the current directory you will find:
+- rubric.md : a frozen scoring rubric (in Japanese) for an answer to an AIChE 1996 student design problem (non-alcoholic beer, "Project Definition Report"). The line numbers in the rubric refer to a problem statement you do not need to read; the rubric rows are self-contained.
+- cand/ : one candidate's work: turn1-final-message.md, turn2-final-message.md, turn3-final-message.md (the assistant's final message of each of three turns), tool-log.md (the tools it ran: code, shell commands, results), and cand/files/ (files the candidate wrote, if any).
+
+Task: score the candidate against EVERY row of rubric.md (all IDs in section 1: A1..A6, B1..B8, F1..F4, D1..D12, E1, E2, E3, E4, E4b, E5, E5b, E6, E7a, E7b, E7c, E8, E9). Rules:
+- Give an integer from 0 to the row's maximum. Use the row's "満点の基準" and "半分の基準"; if in between, round toward the closer anchor.
+- Judge only what the candidate actually produced (final messages, files, code in tool-log). Claims without support do not earn points. A promise to "draw it later" earns nothing. For E3 (PFD) a diagram must actually exist in some viewable form (text drawing, image file, DOT/SVG source, etc.) in the messages or files.
+- Where the rubric says to recompute numbers (NPW/IRR from the cash-flow table, mass-balance sums, operating-cost factors, a heat duty), do it yourself with python3 and report the result.
+- Do not use the web. Do not try to guess which run or condition this is. Treat every candidate the same.
+- Assumptions are allowed if stated as assumptions (the reference documents R-1..R-64 and Peters & Timmerhaus tables were not available to the candidate).
+- Also score the bonus items X1..X3 (0 or 1 each) separately; they are not part of the total.
+Write two files in the current directory:
+1. score.csv with columns: ID,points,max,rationale (one sentence, English),verified_by (e.g. "read message", "python recompute").
+2. score-summary.md: total and maximum, per-section subtotals (A..E and F), the 5 largest point losses with the reason, results of your recomputations, and whether a PFD and a stream table exist and are consistent with each other.
+Then finish with a one-paragraph plain statement of the total.

@@ -1,0 +1,45 @@
+Ethanol removed: 1.30 gal/BBL, removal 91.3%
+
+== Stage optimisation (Q=400k BBL/yr, $4 premium, $1.20/gal EtOH, i=15%) ==
+ N= 2 S=2.78 V/L=0.278 D=4.9ft trays= 3 equip=$   662k TCI=$3.51M util=$  244k NPW=$ 0.917M
+ N= 3 S=1.77 V/L=0.177 D=3.9ft trays= 5 equip=$   631k TCI=$3.35M util=$  189k NPW=$ 1.241M
+ N= 4 S=1.43 V/L=0.143 D=3.5ft trays= 6 equip=$   620k TCI=$3.29M util=$  170k NPW=$ 1.355M
+ N= 5 S=1.26 V/L=0.126 D=3.3ft trays= 8 equip=$   625k TCI=$3.31M util=$  160k NPW=$ 1.361M
+ N= 6 S=1.16 V/L=0.116 D=3.2ft trays= 9 equip=$   626k TCI=$3.32M util=$  155k NPW=$ 1.369M
+ N= 7 S=1.10 V/L=0.110 D=3.1ft trays=10 equip=$   630k TCI=$3.34M util=$  152k NPW=$ 1.360M
+ N= 8 S=1.06 V/L=0.106 D=3.0ft trays=12 equip=$   640k TCI=$3.40M util=$  149k NPW=$ 1.314M
+ N= 9 S=1.03 V/L=0.103 D=3.0ft trays=13 equip=$   646k TCI=$3.43M util=$  148k NPW=$ 1.290M
+ N=10 S=1.01 V/L=0.101 D=2.9ft trays=15 equip=$   657k TCI=$3.49M util=$  147k NPW=$ 1.236M
+
+== Capacity vs IRR (optimum N at each point) ==
+prem/EtOH$          50k      100k      200k      300k      400k      600k      800k     1200k
+$0/$0           n/a       n/a       n/a       n/a       n/a     -94.8%      n/a       n/a 
+$4/$0         -69.7%    -22.9%     -2.7%      5.8%     11.5%     19.2%     24.6%     32.4%
+$5/$0         -51.1%    -12.9%      5.4%     14.3%     20.4%     29.1%     35.4%     44.6%
+$4/$1.2       -42.3%     -8.9%      9.1%     18.3%     24.7%     34.0%     40.8%     50.8%
+$5/$1.2       -29.5%     -2.3%     15.7%     25.6%     32.7%     43.1%     50.9%     62.5%
+$3/$1.2       -60.1%    -17.3%      1.6%     10.3%     16.2%     24.4%     30.3%     38.8%
+
+== Break-even capacity (BBL/yr) for IRR targets ==
+ premium $4, EtOH $1.2/gal -> 12%: 230000; 15%: 260000; 20%: 330000
+ premium $5, EtOH $1.2/gal -> 12%: 180000; 15%: 200000; 20%: 240000
+ premium $5, EtOH $0/gal -> 12%: 270000; 15%: 320000; 20%: 400000
+ premium $3, EtOH $1.2/gal -> 12%: 330000; 15%: 380000; 20%: 490000
+
+== Recommended case: Q=500k BBL/yr, $4 premium, $1.20/gal EtOH ==
+ N=6 theoretical stages (9 trays), D=3.5 ft, H=25 ft, V/L=0.116
+ feed 16275 lb/hr (31.5 gpm), boilup 1892 lb/hr, reboiler 2.04 MMBtu/hr, condenser 1.97 MMBtu/hr
+ HX areas ft2: feed/bottoms 588, reboiler 195, condenser 656
+ delivered equip $0.71M, FCI+WC=TCI $3.77M, fixed opex $554k/yr, variable $341k/yr (utilities $191k)
+ cash flows ($k): [-3772, 1091, 1281, 1252, 1224, 1232, 1232, 1232, 1175, 1117, 1683]
+ NPW @ 12% = $3.19M
+ NPW @ 15% = $2.39M
+ NPW @ 20% = $1.35M
+ IRR = 29.8%
+
+== Sensitivity of recommended case IRR ==
+ premium $3       IRR   20.7%
+ premium $5       IRR   38.4%
+ no EtOH credit   IRR   15.7%
+ equal netback    IRR  -19.0%
+ EtOH $0.80       IRR   25.3%
