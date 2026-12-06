@@ -1,0 +1,75 @@
+---
+---
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 400 420"
+  width="400"
+  height="420"
+  role="img"
+  aria-label="人とエージェントの分担の模式図。左の人の列には、目的と制約を言葉で渡す、聞き返しに答える、判断して決める、の3つがある。右のエージェントの列には、足りない条件を聞き返す、一次資料を探して読む、計算と比較と検証を回す、判断材料と根拠をまとめる、が上から並び、前提が合わなければ上の段へ戻る矢印がある。下に、出典と前提と判断の理由を残す記録の帯がある。"
+  style="width: 100%; height: auto; display: block;"
+  font-family="Hiragino Sans, Noto Sans JP, Noto Sans CJK JP, sans-serif"
+>
+  <defs>
+    <marker id="al0-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1F1D1A" />
+    </marker>
+    <marker id="al0-arrow-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2F5D62" />
+    </marker>
+  </defs>
+  <rect width="400" height="420" fill="#F4F0E8" />
+
+  <!-- 列の見出し -->
+  <rect x="12" y="10" width="128" height="30" rx="5" fill="#1F1D1A" />
+  <text x="76" y="30" text-anchor="middle" fill="#F4F0E8" font-size="13.5" font-weight="600">人</text>
+  <rect x="176" y="10" width="212" height="30" rx="5" fill="#2F5D62" />
+  <text x="282" y="30" text-anchor="middle" fill="#F4F0E8" font-size="13.5" font-weight="600">エージェント</text>
+
+  <!-- 人の列 -->
+  <rect x="12" y="56" width="128" height="52" rx="6" fill="#FAF8F3" stroke="#1F1D1A" stroke-width="1.5" />
+  <text x="76" y="78" text-anchor="middle" fill="#1F1D1A" font-size="12" font-weight="600">目的と制約を</text>
+  <text x="76" y="95" text-anchor="middle" fill="#1F1D1A" font-size="12" font-weight="600">言葉で渡す</text>
+
+  <rect x="12" y="132" width="128" height="52" rx="6" fill="#FAF8F3" stroke="#1F1D1A" stroke-width="1.5" />
+  <text x="76" y="154" text-anchor="middle" fill="#1F1D1A" font-size="12" font-weight="600">聞き返しに</text>
+  <text x="76" y="171" text-anchor="middle" fill="#1F1D1A" font-size="12" font-weight="600">答える</text>
+
+  <rect x="12" y="284" width="128" height="52" rx="6" fill="#1F1D1A" />
+  <text x="76" y="306" text-anchor="middle" fill="#F4F0E8" font-size="12" font-weight="600">判断して</text>
+  <text x="76" y="323" text-anchor="middle" fill="#F4F0E8" font-size="12" font-weight="600">決める</text>
+
+  <!-- エージェントの列 -->
+  <rect x="196" y="56" width="192" height="40" rx="6" fill="#E3ECEB" stroke="#2F5D62" stroke-width="1.5" />
+  <text x="292" y="81" text-anchor="middle" fill="#1F1D1A" font-size="12" font-weight="600">足りない条件を聞き返す</text>
+
+  <rect x="196" y="120" width="192" height="40" rx="6" fill="#E3ECEB" stroke="#2F5D62" stroke-width="1.5" />
+  <text x="292" y="139" text-anchor="middle" fill="#1F1D1A" font-size="12" font-weight="600">一次資料を探して読む</text>
+  <text x="292" y="153" text-anchor="middle" fill="#1F1D1A" font-size="10">規格・カタログ・文献・特許</text>
+
+  <rect x="196" y="184" width="192" height="40" rx="6" fill="#E3ECEB" stroke="#2F5D62" stroke-width="1.5" />
+  <text x="292" y="209" text-anchor="middle" fill="#1F1D1A" font-size="12" font-weight="600">計算・比較・検証を回す</text>
+
+  <rect x="196" y="290" width="192" height="40" rx="6" fill="#E3ECEB" stroke="#2F5D62" stroke-width="1.5" />
+  <text x="292" y="315" text-anchor="middle" fill="#1F1D1A" font-size="12" font-weight="600">判断材料と根拠をまとめる</text>
+
+  <!-- エージェントの列の下向きの流れ -->
+  <path d="M292 96 V118" stroke="#2F5D62" stroke-width="1.6" marker-end="url(#al0-arrow-g)" />
+  <path d="M292 160 V182" stroke="#2F5D62" stroke-width="1.6" marker-end="url(#al0-arrow-g)" />
+  <path d="M292 224 V288" stroke="#2F5D62" stroke-width="1.6" marker-end="url(#al0-arrow-g)" />
+
+  <!-- 戻る矢印 -->
+  <path d="M388 204 H394 V76 H390" fill="none" stroke="#2F5D62" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#al0-arrow-g)" />
+  <text x="300" y="252" text-anchor="start" fill="#2F5D62" font-size="10.5">前提が合わなければ</text>
+  <text x="300" y="266" text-anchor="start" fill="#2F5D62" font-size="10.5">上の段へ戻る</text>
+
+  <!-- 人とエージェントのやり取り -->
+  <path d="M140 82 H194" stroke="#1F1D1A" stroke-width="1.5" marker-end="url(#al0-arrow)" />
+  <path d="M196 84 Q168 120 142 152" fill="none" stroke="#1F1D1A" stroke-width="1.5" marker-end="url(#al0-arrow)" />
+  <path d="M196 310 H142" stroke="#1F1D1A" stroke-width="1.5" marker-end="url(#al0-arrow)" />
+
+  <!-- 記録の帯 -->
+  <rect x="12" y="358" width="376" height="48" rx="6" fill="#FAF8F3" stroke="#1F1D1A" stroke-width="1.5" stroke-dasharray="5 3" />
+  <text x="200" y="378" text-anchor="middle" fill="#1F1D1A" font-size="12.5" font-weight="600">記録に残す</text>
+  <text x="200" y="396" text-anchor="middle" fill="#1F1D1A" font-size="11">どの値をどの資料から取ったか・置いた前提・判断の理由</text>
+</svg>
