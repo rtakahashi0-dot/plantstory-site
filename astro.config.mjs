@@ -6,6 +6,6 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   site: 'https://plantstory.net',
   trailingSlash: 'always',
-  integrations: [mdx(), sitemap({ filter: (page) => !page.includes('/404') })],
+  integrations: [mdx(), sitemap({ filter: (page) => !page.includes('/404') && !page.includes('/og') && !page.endsWith('.png') })],
   vite: { plugins: [tailwindcss()] },
 });

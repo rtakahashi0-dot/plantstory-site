@@ -39,7 +39,7 @@ const jsonLd = [
       : [{ '@type': 'ListItem', position: 3, name: d.title, item: url }]) ] },
 ];
 ---
-<Base title={d.title} description={d.description} jsonLd={jsonLd} ogType="article">
+<Base title={d.title} description={d.description} jsonLd={jsonLd} ogType="article" ogImage={`${SITE.url}/og/${a.id}.png`} ogImageAlt={d.title}>
   <article class="mx-auto max-w-[680px]">
     <header class="border-t border-ink pt-8">
       <p class="text-[0.78rem] tracking-[0.15em] text-mute">
