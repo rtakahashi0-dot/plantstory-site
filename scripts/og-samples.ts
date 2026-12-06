@@ -8,7 +8,7 @@ const outDir = process.argv[2] ?? '/workspace/tmp-og';
 const samples: { file: string; title: string }[] = [
   {
     file: 'ai-design-log-na-beer.png',
-    title: 'AIエージェントは設備の要件定義から見積依頼書まで書けるか　ノンアルビールの設備で試した1回目',
+    title: 'AIエージェントは設備の要件定義から見積依頼書まで書けるか　ノンアルビールの設備で試してみた',
   },
   {
     file: 'beverage-process-makers.png',
