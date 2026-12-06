@@ -15,12 +15,14 @@ interface Props {
   license?: License;
   id?: string;
   frame?: 'diagram' | 'media';
+  scroll?: boolean;
 }
-const { n, caption, source, license, id, frame = 'diagram' } = Astro.props;
+const { n, caption, source, license, id, frame = 'diagram', scroll = false } = Astro.props;
 const figId = id ?? `fig-${n}`;
-const frameClass = frame === 'media' ? 'ps-figure-frame ps-figure-frame--media' : 'ps-figure-frame';
+const frameClass = [frame === 'media' ? 'ps-figure-frame ps-figure-frame--media' : 'ps-figure-frame', scroll ? 'ps-figure-scroll' : ''].filter(Boolean).join(' ');
+const figureClass = ['not-prose', 'ps-figure', 'my-10', 'scroll-mt-8', scroll ? 'ps-figure--wide' : ''].filter(Boolean).join(' ');
 ---
-<figure id={figId} class="not-prose ps-figure my-10 scroll-mt-8">
+<figure id={figId} class={figureClass}>
   <div class={frameClass}>
     <slot />
   </div>

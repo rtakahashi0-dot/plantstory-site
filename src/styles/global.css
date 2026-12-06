@@ -139,6 +139,30 @@ h1, h2, h3 { word-break: auto-phrase; text-wrap: balance; }
   width: 100%;
   height: auto;
 }
+.ps-figure-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
+.ps-figure-scroll img {
+  display: block;
+  width: 56rem;
+  max-width: none;
+  height: auto;
+}
+/* 本文幅（680px）より画面が広いときは、流れ図を全体が見える大きさで出す */
+@media (min-width: 760px) {
+  .ps-figure--wide {
+    width: min(1000px, calc(100vw - 2.5rem));
+    max-width: none;
+    margin-left: calc(50% - min(500px, 50vw - 1.25rem));
+    margin-right: calc(50% - min(500px, 50vw - 1.25rem));
+  }
+  .ps-figure--wide .ps-figure-scroll img {
+    width: 100%;
+    max-width: 100%;
+  }
+}
 .ps-video {
   position: relative;
   width: 100%;
