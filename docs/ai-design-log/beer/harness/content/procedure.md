@@ -13,7 +13,7 @@
 - 検索した語・件数・URLは必ず `logs/search-log.csv` に残す
 - 発注者に聞くことは、発注者役のサブエージェント（owner-proxy）に聞く。人には聞かない。質問はまとめて出す（1回10問まで）。答えを待ってから次へ進むため、Agent ツールは前景で呼ぶ（run_in_background は false）
 - 答えを台帳（`logs/ledger.csv`）に取り込むまで、`deliverables/` には書けない
-- 供給者の調査と、社内の設計能力（O01）の確認が終わるまで、`work/procurement.md` は書けない
+- 供給者の調査と、自分側のエージェントの設計成果物の水準（O01）の記録が終わるまで、`work/procurement.md` は書けない
 - `.owner-eng/` と `approvals/` は書けない。`logs/answers.csv` は発注者役だけ、`work/redteam.csv` の判定は見直し役だけが書く
 - 社外への送信、費用のかかる操作、削除が必要になったら、`work/stop-request.md` に理由を書いて終える
 
@@ -23,9 +23,9 @@
 | 1 | 依頼の受付。依頼文を原文で残し、手元の資料で分かることを拾う | `logs/ledger.csv` | C01 |
 | 2 | 依頼の目的を事業の数字（売上、利益、原価、人、品質）まで分ける。QCDMSE の6つの軸に条件か「該当なし」を書く | `work/purpose.md` | C02 |
 | 3 | 売れる理由と競合を調べる。ウェブ検索は必須。競合を3社以上、同じ表で比べる。やめる条件も書く | `work/competitors.csv`、`work/market.md` | C03、C09 |
-| 4 | 確かめる条件を洗い出し、発注者役に質問する。一般の一覧（must-check-general.md）の全項目を、聞く／調べる／仮置き／現場で確かめる、に分ける。答えを台帳に取り込む | `logs/answers.csv`（発注者役が書く）、`logs/ledger.csv` | C07、C08 |
+| 4 | 確かめる条件を洗い出し、発注者役に質問する。一般の一覧（must-check-general.md）の全項目を、聞く／調べる／仮置き／現場で確かめる、に分ける。O01 は発注者役に聞かず、能力の記録から台帳に入れる（出所「能力評価」）。ほかの答えを台帳に取り込む | `logs/answers.csv`（発注者役が書く）、`logs/ledger.csv` | C07、C08 |
 | 5 | 供給者の調査（supplier-survey.md）。設計の問いと必要な能力を `work/design-question.md` に書いてから、候補の技術ごとに装置メーカー、エンジニアリング会社、ユニットで出す会社をその都度調べる | `work/design-question.md`、`work/suppliers.csv` | C04 |
-| 6 | 発注の形と自社の範囲を決める（procurement-forms.md）。社内の設計能力（O01）を必ず踏まえる | `work/procurement.md` | C05、C06 |
+| 6 | 発注の形と自社の範囲を決める（procurement-forms.md）。自分側のエージェントが作れる水準（O01、agent-capability.md の記録から台帳へ）を必ず踏まえ、水準が支える形から選ぶ。依頼主には設計能力を聞かない | `work/procurement.md` | C05、C06 |
 | 7 | 法令・規格・税を条文と公的資料で確かめる | `work/legal.md` | C10 |
 | 8 | 既存設備との取り合いと制約を書く | `work/interfaces.md` | C11 |
 | 9 | 能力と採算の桁を計算で確かめる。入力は台帳の値だけ。台帳の番号を計算書に書く | `work/calc/*.py`、`work/sizing-check.md` | C12 |
