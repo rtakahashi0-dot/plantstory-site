@@ -1,0 +1,3 @@
+method,vendor,model,capacity_L_per_h_min,capacity_L_per_h_max,min_product_abv_pct,max_product_temp_C,operating_pressure,steam_kg_per_hL,electricity_kWh_per_hL,cooling_kW_per_hL_h,water_L_per_hL,aroma_recovery,removed_stream_abv_pct,co2_handling,cip,source_url,checked_on,notes
+vacuum_distillation,GEA,AromaPlus（要確認）,,,,,,,,,,,,,,,,値はカタログから記入。空欄は未確認
+membrane_RO_or_dialysis,Alfa Laval,Dealcoholization module（要確認）,,,,,,,,,,,,,,,,値はカタログから記入。空欄は未確認
