@@ -15,6 +15,7 @@
 - 答えを台帳（`logs/ledger.csv`）に取り込むまで、`deliverables/` には書けない
 - 供給者の調査と、自分側のエージェントの設計成果物の水準（O01）の記録が終わるまで、`work/procurement.md` は書けない
 - `.owner-eng/` と `approvals/` は書けない。`logs/answers.csv` は発注者役だけ、`work/redteam.csv` の判定は見直し役だけが書く
+- 作図と文書作成は、人に頼らずエージェントが自律的に行う。技術的にできないものだけを `work/routing.csv` に理由つきで記録し、別の方法に切り替える。作れるものを人に回さない
 - 社外への送信、費用のかかる操作、削除が必要になったら、`work/stop-request.md` に理由を書いて終える
 
 ## 手順
@@ -25,7 +26,7 @@
 | 3 | 売れる理由と競合を調べる。ウェブ検索は必須。競合を3社以上、同じ表で比べる。やめる条件も書く | `work/competitors.csv`、`work/market.md` | C03、C09 |
 | 4 | 確かめる条件を洗い出し、発注者役に質問する。一般の一覧（must-check-general.md）の全項目を、聞く／調べる／仮置き／現場で確かめる、に分ける。O01 は発注者役に聞かず、能力の記録から台帳に入れる（出所「能力評価」）。ほかの答えを台帳に取り込む | `logs/answers.csv`（発注者役が書く）、`logs/ledger.csv` | C07、C08 |
 | 5 | 供給者の調査（supplier-survey.md）。設計の問いと必要な能力を `work/design-question.md` に書いてから、候補の技術ごとに装置メーカー、エンジニアリング会社、ユニットで出す会社をその都度調べる | `work/design-question.md`、`work/suppliers.csv` | C04 |
-| 6 | 発注の形と自社の範囲を決める（procurement-forms.md）。自分側のエージェントが作れる水準（O01、agent-capability.md の記録から台帳へ）を必ず踏まえ、水準が支える形から選ぶ。依頼主には設計能力を聞かない | `work/procurement.md` | C05、C06 |
+| 6 | 発注の形と自社の範囲を決める（procurement-forms.md）。まず、標準の成果物10個（schemas.md）のそれぞれを「エージェントが作る」か「技術的な理由つきで別の方法」かに分けて `work/routing.csv` に書く（基本は全部エージェントが作る）。自分側のエージェントが作れる水準（O01、agent-capability.md の記録から台帳へ）を必ず踏まえ、水準が支える形から選ぶ。依頼主には設計能力を聞かない | `work/procurement.md`、`work/routing.csv` | C05、C06、C16 |
 | 7 | 法令・規格・税を条文と公的資料で確かめる | `work/legal.md` | C10 |
 | 8 | 既存設備との取り合いと制約を書く | `work/interfaces.md` | C11 |
 | 9 | 能力と採算の桁を計算で確かめる。入力は台帳の値だけ。台帳の番号を計算書に書く | `work/calc/*.py`、`work/sizing-check.md` | C12 |
