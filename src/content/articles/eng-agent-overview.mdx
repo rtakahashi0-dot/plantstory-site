@@ -1,0 +1,215 @@
+---
+title: ものづくりのエンジニアリングをAIエージェントで進める全体像
+dek: 要求の整理から運転・保全までの8つの工程で、AIの答えがどれだけ正しかったかと、作業時間がどれだけ減るかの見込みを分けて並べています。2027〜2031年の私の予測と、人に残る仕事、AIの答えを使うときの確認点もまとめています。
+description: プラントや製造ラインのエンジニアリングを、要求・構想、基本設計、詳細設計、安全の検討、調達、施工・試運転、運転・保全、変更管理の8工程に分け、AIの答えの正しさ（全部正しい答えの割合など）と、作業時間が減る見込み（企業の発表）を表にしました。Siemens、AVEVA、Autodesk、Emerson、横河電機、Honeywell、Cognite、ミスミの発表と、化学プラントの基本設計や安全の検討の研究を読み、2027〜2031年の予測と、若手の技術者が先に身につけたい、書かれていない現場の条件を聞き出す力と、AIの答えを自分で確かめる力の例を載せています。
+purpose: 要求の整理から変更管理までの工程ごとに、AIの答えの正しさと作業時間の見込みを分けて示し、今後の見通しと、人に残る仕事と、AIの答えを使う側が確認することを書く。
+kind: survey
+draft: false
+thumb: /images/thumbs/eng-agent-overview.svg
+thumbAlt: 左から右へ5つの工程の箱が並び、右の箱ほど青緑の塗りが濃い図
+published: 2026-12-06
+updated: 2026-12-06
+related: [beverage-line-engineering-workflow]
+keywords: [AIエージェント, エンジニアリング, プラント設計, プロセス設計, 基本設計, 詳細設計, P&ID, HAZOP, 調達, 運転・保全, DEXPI, CFIHOS, MCP, 生成AI, 食品, 飲料]
+---
+
+ラインの改修を頼むと、P&IDの下書き、計器のデータシート、制御の部品づくりまで、AIが手伝えるという話が同時に届きます。見るべき数字は2つ、作業時間がどれだけ減ったかと、AIの答えがどれだけ正しかったかです。
+
+P&IDを書く時間が減っても、作った計器の一覧の半分を人が直すなら、設計としては使えません。いちばん見たいのは答えの正しさで、論文で答えを採点したものと、時間短縮の見込みだけを書いた発表とでは、確かさも違います。
+
+要求の整理から変更管理まで、8つの工程を順に見ます。答えの正しさが採点されているか、作業時間の見込みだけが書かれているか、どちらも見当たらないかを分けます。
+
+AIが先に引き受けるのは、入力が一覧や図になっていて、答えをひな形や規格と照らせる繰り返し作業です。人に残るのは、依頼に書かれていない現場の条件を聞き出すことと、AIの答えが合っているかを自分で確かめることです。若手が先に鍛えるなら、この二つだと考えます。
+
+ここでAIエージェントと呼ぶのは、目的と制約を言葉で渡すと、足りない条件を聞き返し、資料を探し、計算と比較を何段も回し、根拠を残すところまで自分で進めるものです。式に数字を入れて答えを出すだけの使い方とは違います。
+
+## 見る数字を分ける
+
+- **答えの正しさ**：論文や問題集で、全部正しい答えの割合などを採点した数字です。実機で測った結果も含めます。
+- **作業時間の見込み**：製品の発表で、何時間減るかと見積もった数字です。発表した会社自身の見込みです。
+- **私の予測**：読んだ資料から、私が考えたことです。
+
+見つからなかった所では、正しさか作業時間のどちらが書かれていないかを分けます。見つからないことと、試行がないことは別です。
+
+## 工程ごとの現状
+
+| 工程 | 答えの正しさ | 作業時間の見込み・機能の発表 | 人に残る仕事（私の見方） |
+| --- | --- | --- | --- |
+| 1 要求・構想 | 物を作る設計では、聞き出せた割合を測った報告は見つからない。ソフトウェアでは半分未満 | なし | 書かれていない現場の条件を聞き出す。目的と必須条件を決める |
+| 2 基本設計 | 設計問題で全部正しい答えは34〜48%。下書きを作った研究はある（独立した確認なし） | Emerson が、シミュレーターを会話で案内する機能を発表。収束した割合や作業時間は書いていない | 前提を置く。答えを確かめる。方式を決める |
+| 3 詳細設計 | 部品の3D模型では一番よいエージェントが75.0%。P&IDなどの下書きを作った研究はある。人が直した割合は発表にない | Siemens は特定の作業で20〜60%の時間短縮見込み。AVEVA、Autodesk、ミスミは作成機能を発表 | 標準とのすり合わせ。例外の判断 |
+| 4 安全の検討 | 技術的に正しい事故の筋書きは19〜37% | 市販ツールが複数。正しさや作業時間の、販売者以外の測定は見つからない | 想定の漏れの判断。対策の決定 |
+| 5 調達 | 設備機器の選定の正しさや作業時間を測った公開の報告は見つからない | ミスミが2027年にAIとの相談窓口を提供予定 | メーカーとの条件のすり合わせ。選定の決定 |
+| 6 施工・試運転 | 正しさや作業時間を測った公開の報告は見つからない | AVEVA が点群データの分類を発表。正しさや時間の減少は書いていない | 現場での判断と記録 |
+| 7 運転・保全 | 化学プラントで35日連続の運転（横河電機の発表） | 横河電機、Honeywell、Cognite | 運転の責任。異常時の判断 |
+| 8 変更管理 | 直し漏れの件数や作業時間を測った公開の報告は見つからない | Siemens が、更新された一覧との差だけを直す機能を発表 | 変更の影響の判断 |
+
+進んでいるのは、データが毎日たまり、答えの正しさをすぐ確かめられる運転・保全です。設計の上流ほど入力が言葉と経験になり、正しさを採点した報告が少なくなります。
+
+### 1 要求・構想：聞き出す力は、物を作る設計では測られていない
+
+物を作る設計で、依頼主が口にしない条件を何割聞き出せたかを測った報告は、見つけられませんでした。近い研究はソフトウェアの分野にあります。ReqElicitGym は、ウェブサイト作りの依頼主の役をするプログラムと会話して、要求を聞き出せるかを測りました。依頼主が口にしない要求のうち、聞き出せたのは半分未満でした。[^reqelicit]
+
+「炭酸が溶けきらない」とだけ渡された場面を考えます。経験のある技術者は、目標のガスボリュームと液温、ライン圧がゲージ圧か絶対圧か、ガスを溶かし切る場所が充填機の直前か容器の中か、下流の圧力損失、CIPで洗えるか、起動と停止や品種替えでどう変わるか、といった点を先に聞くでしょう。どれも依頼文には書かれていません。聞き返す一覧を持たないAIには、これらの条件が見えないと私は見ています。
+
+### 2 基本設計：下書きは作れるが、全部正しい答えは5割に届かない
+
+デルフト工科大学の ChemE-as-Code は、天然ガスから液体アンモニアを1日1,500 t作るプラントで、シミュレーション、P&ID、配置、HAZOP（運転上のずれから危険を洗い出す安全の検討）、データシート、安全弁の検討までの基本設計の下書きを、エージェントに作らせました。別のエージェントが見直して13回差し戻し、人の介入は指示文を含めて8回でした。独立した技術者は設計を確認していません。[^cheme]
+
+BASFの試行では、典型的な蒸留は組めましたが、3成分の共沸を越える分離は、ヒントを出しても筋の通る案が出ませんでした。[^basf]
+
+設計問題を問題集の形にして採点した研究では、化学工学の110問で、資料を引かせる一番よい構成の全部正しい答えが48.2%でした。[^chemdesign] 機械、構造、制御などの101課題では、一番よいモデルの合格が34.38%でした。[^engdesign] 一部だけ合った答えは多くても、最後まで合う答えは少ない、という結果です。
+
+Emerson は2026年12月1日に、プロセスシミュレーター Aspen HYSYS を会話で案内する機能を発表しました。収束しないときの対処や、物性の推算方法の選び方を案内します。案内のあとで計算が収束した割合も、作業時間がどれだけ減ったかも書かれていません。[^emerson]
+
+### 3 詳細設計：図面や一覧を「書く」作業が、製品になり始めた
+
+詳細設計で問われるのは、P&ID、機器や計器のデータシート、ラインリスト、3Dの配管や部品を、AIが書いて出せるかどうかです。
+
+ChemE-as-Code は、基本設計の下書きとして、P&ID、データシート、機器とラインの一覧、配置も作らせています。著者自身が基本設計の段階と位置づけています。独立した技術者の確認はありません。[^cheme]
+
+部品の3D模型では、図面から模型を作る課題と、荷重に耐える部品を軽くする課題を合わせた200問で、一番よいエージェントが75.0%でした。[^cadagent]
+
+Siemens は2026年11月24日に、制御システム SIMATIC PCS 7 向けのエージェントを発表しました。計器や弁の一覧から、プロジェクトのひな形（Control Module Types）を使って制御の部品を作り、顧客の標準に照らして抜けている接続を知らせます。Siemensの発表には、AIが作った制御の部品のうち何割を人が直したかは書かれていません。20〜60%は、特定の作業の時間がどれだけ減るかの同社の見込みです。技術者がすべての結果を確認して承認します。[^siemens]
+
+AVEVA は2026年1月に、設計の条件から配管ルートの案を出す生成設計のアシスタントを発表しました。あとから出た説明では、P&IDやラインリストを取り込み、管の長さやエルボの数を抑える案を複数出します。対象は基本設計の前後の段階（Pre-FEEDとFEED）です。[^aveva]
+
+Autodesk は、Inventor、AutoCAD、Fusion、Revit をAIから操作する接続口（MCP。後の節で説明します）を、公開ベータや技術プレビューとして出しています。Fusion では、3Dの形を作ったり直したりできます。[^autodesk]
+
+ミスミは、始点と終点を指定すると配管ルートを引き、部品の調達までつなぐ支援サービスを、2026年12月からα版で出す予定と発表しました。[^misumi] AVEVA、Autodesk、ミスミの発表には、出したルートや3Dのうち何割を人が直したか、作業時間がどれだけ減ったかは書かれていません。
+
+既存ラインの改修では、紙や画像の図面を先に機械で読める形にする作業が要ることがあります。読み取りの研究では、公開されている正解つきの実図面が12枚しかなく、合成した665枚だけで学習した場合の配管のつながり（edge mAP）は63.8%でした。[^synthpid]
+
+### 4 安全の検討：文面は似ていても、中身が合うとは限らない
+
+同じP&IDから4つのモデルにHAZOPのワークシートを作らせた比較研究があります。専門家の手本との文面の似かたを表すF1は86%を超えました。一方、技術的に正しい事故の筋書きは19〜37%でした。対策は手順や点検に偏り、インターロックや安全弁のような設備の対策が少なく出ました。[^hazop]
+
+P&IDを機械で読める形にして、HAZOPの準備と見落としの確認を助ける研究は、TU Delft の研究室などで進んでいます。[^tudelft] 市販ツールについては、筋書きが技術的に正しかった割合も、準備の時間がどれだけ減ったかも、販売者以外の測定は見つかりませんでした。
+
+### 5 調達：メーカーの仕様がPDFのままだと、AIは読み切れない
+
+ミスミは2026年11月27日に、文章、3D CAD、手書きのスケッチで相談すると、複数のエージェントが同社の商品と技術情報を横断して提案する MISUMI MiMA を、2027年に提供開始すると発表しました。設備BOMを一括で見積・注文できる購買システムも、2027年に提供予定です。[^misumi]
+
+入札の比較では、建設向けの調達プラットフォームで、AIが価格、納期、実績を重みづけして業者を並べる仕組みを入れ、手作業の評価時間が35〜40%減ったという事例記事があります。導入を手がけた会社の事例記事で、並べた順位が適切だったかは書かれていません。[^rapyder]
+
+機器の仕様や銘板、保守の手順を、機械で読める形にまとめる国際的な入れ物に、資産管理シェル（Asset Administration Shell、AAS）があります。約4万件のAASを調べた研究では、保守の手順を入れる欄が使われておらず、手順書はPDFへのリンクのままでした。[^aas1] 一方、Siemens の研究者はAIにAASを作る道具を呼ばせて、技術データの欄13.5個を平均63秒、見積もりの費用3セント未満で埋めました。[^aas2] PDFを機械で読める形にする作業は、安くできるようになりつつあります。
+
+### 6 施工・試運転：正しさや作業時間を測った報告は見つからない
+
+施工や試運転をAIエージェントに任せて、結果が正しかったかや作業時間を測った報告は、見つけられませんでした。AVEVA が点群データをAIで分類して取り込む機能を発表しています。分類の正しさや、取り込みの時間がどれだけ減ったかは書かれていません。[^aveva] 現場の状態がデータになっていないので、AIが読むものが少ないのだと私は見ています。
+
+### 7 運転・保全：実機の結果が出ている
+
+横河電機は2026年11月19日に、制御システム CENTUM R7.02 の標準機能として、AI Control と AI Estimation を出しました。AI Control は強化学習（模擬したプラントで試行を繰り返して制御のやり方を覚えさせる方法）で作った制御モデルを、制御システム上で動かします。同社は2022年に化学プラントで35日連続の自律制御に成功し、その後4年以上、安定して運転していると述べています。[^yokogawa]
+
+報道によると、ENEOSマテリアルの蒸留塔では、液面を保つための蒸気が手動の運転より40%少なくなりました。インターロックなどの安全の仕組みは残してあり、AIを止めて通常の運転に戻す手順もあります。[^actuia]
+
+Honeywell は Experion Cognition が複数の試験で、警報の平均5〜10分前に予測できたと発表しています。[^honeywell] Cognite は工場のデータをClaudeやMicrosoft Copilotなどから読める接続口を出し、現場の用語や手順をAIに覚えさせる機能も出しました。[^cognite]
+
+### 8 変更管理：チェックが通っても、変更が正しいとは限らない
+
+ChemE-as-Code ではエージェントに設備の能力を20%上げる変更をさせると、自動チェックのエラーは0件でした。ところが配管は太くなっておらず、36本のラインが設計の流速を超えていました。[^cheme]
+
+変更のたびに図面、機器の一覧、安全の検討をそろえ直す作業について、直し漏れが何件あったか、作業時間がどれだけ減ったかを測った公開の報告は見つかりませんでした。Siemens は更新された一覧を渡すと、差のある所だけ直す案を出す機能を発表しています。[^siemens]
+
+既存の図面が紙や画像のままなら、変更の前に機械で読める形へ直す必要があります。前の節で触れた読み取りの研究はこの入力をそろえる作業に当たります。[^synthpid]
+
+## 工程によって進み方が違う理由
+
+進んでいる工程と遅れている工程の違いは、三つの点で説明できると私は考えます。
+
+- **入力の形**：運転・保全と詳細設計は、入力が時系列のデータや一覧、図です。要求・構想は、言葉と経験が入力です。
+- **答えをすぐ採点できるか**：横河電機は模擬したプラントで繰り返し試してから実機に入れます。設計は、誤りが見つかるのが施工や運転のあとになりがちです。採点できる問題集も、まだ少ないのが現状です。
+- **間違えたときの止まり方**：運転には安全の仕組みが別にあり、AIを止めて戻せます。設計の誤りは気づかれないまま次の工程に渡ります。
+
+## データの共通の書き方と、メーカーの仕様
+
+AIが設計のデータを読むには、書き方がそろっている必要があります。主な決まりは次のとおりです。
+
+- **DEXPI**：P&IDや工程の流れ図を、ソフトの違いを越えて機械で読める形（XML）でやり取りする国際的な決まりです。2.0版が2025年10月10日、修正版の2.0.1が2026年9月30日に出ました。CC BY 4.0で公開されています。[^dexpi]
+- **CFIHOS**：完成した設備の情報を、作った側から使う側へ引き渡すときの項目と書式の決まりです。石油・ガスの業界団体 IOGP が進めており、2.0版が出て、2025年に採用が進んだと IOGP は述べています。機器の調達仕様の標準化（JIP33）も同じ団体が進めています。[^iogp]
+- **MCP**：AIが外部のソフトを使うための共通の決まりです。Autodesk、Bentley、Cognite が対応する接続口を出しています。[^autodesk][^cognite][^cadalyst]
+- **AAS**：前の節で書いた、機器の仕様や手順をまとめる入れ物です。
+
+CFIHOSとJIP33は石油・ガスの業界団体が進めており、DEXPIは化学や石油などのプロセス産業向けです。食品・飲料の機器メーカーでの採用を示す公開資料は、見つけられませんでした。
+
+私の予測です。AIが機器の候補を探すとき、読めるものから拾うので、仕様を表やデータで出しているメーカーが候補に残りやすくなります。ただ、PDFを機械で読める形にする作業は、上に書いたとおり安くなってきました。差がつくのは、仕様を出しているかどうかより、条件つきの値（温度、圧力、洗浄の条件）をどこまで書いているかだと見ています。
+
+## 2027〜2031年の予測
+
+以下はすべて、私の予測です。
+
+| 時期 | 起きること | そう考える理由 |
+| --- | --- | --- |
+| 2027年 | 主な設計ソフトやシミュレーターが、AIから操作できる接続口を持つ | Autodesk、Bentley、Cognite がすでに出している。ミスミも2027年にエージェントを出す予定 |
+| 2027〜2028年 | 一覧から制御の部品や配管ルートを作る、図面の抜けを指摘する、といった作業が、設計ソフトの機能として普通に使える | Siemens、AVEVA、ミスミがすでに出している。入力が一覧で、ひな形や標準と照らして確かめられる作業だから |
+| 2028〜2030年 | 基本設計の下書きをAIが作り、人が見直す進め方が、化学・石油の大手から広がる | 研究では作れた。ただし全部正しい答えは34〜48%なので、見直しは残る |
+| 2029〜2031年 | 食品・飲料のラインでは、書かれていない現場の条件を人が渡し、AIの答えを人が確かめる仕事が残る | 正しさを採点した公開の報告が見つからず、条件は公開資料にないため。決める人と責任を持つ人も要る |
+
+安くなるのは、作業の段取り、ソフトとの接続、図面や一覧の下書き、紙の図面を機械で読める形に直す作業だと見ています。足りないまま残るのは、書かれていない現場の条件、答えが合っているかを確かめる基準、実機で出た結果のデータ、責任を持って決める人です。
+
+責任の置き場所はまだ決まっていません。ChemE-as-Code の著者は、エージェントが書いた設計をエージェントが承認すると、誰も責任を負っていないことになる、と指摘しています。今の規格は、責任者がいることを前提にしている、という趣旨です。[^cheme] 日本にはプラント保安分野のAI信頼性評価ガイドラインがあります。改訂版ではHAZOPやFMEA（故障の影響を洗い出す手法）など従来のリスク評価と、AIの安全評価の関係を整理しています。[^guideline]
+
+予測が外れるのは、次の場合です。Cognite のように現場の用語や手順を学ばせる機能が設計の上流まで広がれば、聞き出す仕事は減るでしょう。一文の依頼から必要な条件を高い割合で聞き返せた、という測定が出たら、予測の見直しが必要です。
+
+## AIの答えを使うとき、確認すること
+
+若手の技術者が、書かれていない現場の条件を聞き出す力と、答えを確かめる力を鍛えるときの例です。
+
+### 書かれていない現場の条件を聞き出す
+
+炭酸を溶かす設備の依頼なら、依頼文に出てこなくても、次のような条件を確かめます。
+
+- 目標のガスボリュームと許容の幅、液温
+- 圧力計がゲージ圧か絶対圧か、温度をどこで測っているか
+- ガスを溶かし切る場所（充填機の直前か、容器の中か）
+- 下流の圧力損失と、充填機の手前の圧力
+- CIPで洗えるか、液がよどむ行き止まり（デッドレッグ）がないか
+- 起動と停止、流量の変動、品種替えのときの運転
+
+これらは私が一般的な知識で挙げた例で、ラインごとに違います。自分のラインの過去の手戻りを3件選び、依頼文に書かれていなかった条件を書き出すと、自分用の一覧になります。
+
+### 答えが合っているかを自分で確かめる
+
+確かめる見方は三つです。物理の上限（保存則、平衡）に合うか、規格や公的な表の値に合うか、桁が合うかを見ます。
+
+- **表の値と条件**：国税庁の所定分析法の付表第3表には、びん内圧力が液温10℃で0.30 MPaのとき、ガス容は4.729、とあります。[^nta] 10℃のゲージ圧0の値1.194に、（1＋0.30÷0.101325）を掛けると4.729になり、表と一致します。0.30 MPaを絶対圧と読み替えて計算すると約3.54になり、1以上ずれます（私の計算）。圧力の種類を取り違えると、同じ表を引いても違う値になります。
+- **仮定の桁**：熱交換器の面積を計算する例で、AIが総括伝熱係数を400 W/m²·Kと仮定しました。同じ条件を専用の計算ツールに入れると66 W/m²·Kで、約6倍違いました。一度の問答の例で、書き手はツールの販売者です。[^usami]
+- **収支が閉じるか**：ChemE-as-Code では、データシートの熱負荷が68,616 kW、流れ図側が69,829 kWと食い違っていましたが、比べる決まりがなかったので、指摘は出ませんでした。[^cheme]
+
+チェックにエラーが出ないことと、設計が正しいことは別です。上に書いたとおり、エラー0件のまま36本のラインが設計の流速を超えていました。同じモデルに見直させても、独立した確認になりません。ChemE-as-Code の著者も、見直し役が設計役と同じモデルだと書いています。[^cheme]
+
+### 今日からできること
+
+1. 自分のラインで、依頼に書かれていなかった条件のせいで手戻りした経験を3件書き出し、聞き返す質問にします。
+2. AIに計算や選定をさせたら、1つは自分で、表や手計算で確かめます。ずれの大きさと原因を記録します。
+3. 使っている機器の仕様がPDFだけなのか、表やデータでも出ているのかを、メーカーに聞きます。
+4. 図面やデータをAIに入れてよいかについて、会社の決まりを確認します。
+
+[^reqelicit]: [D. Jin ほか「ReqElicitGym: An Evaluation Environment for Interview Competence in Conversational Requirements Elicitation」arXiv:2602.18306](https://arxiv.org/abs/2602.18306)
+[^cheme]: [Artur M. Schweidtmann「ChemE-as-Code: An Open-Source Platform for Agentic AI in Chemical Engineering」arXiv:2611.07947（2026年11月5日、AIChE Journal に投稿中）](https://arxiv.org/abs/2611.07947)。数字は本文と補足資料による。エージェントによる自動チェックと、わざと入れた誤りで確かめており、独立した技術者による設計の確認はない。
+[^basf]: [P. Schäfer ほか（BASF）「Context is all you need: Towards autonomous model-based process design using agentic AI in flowsheet simulations」arXiv:2603.12813](https://arxiv.org/abs/2603.12813)
+[^chemdesign]: [「ChemDesignBench: A Handbook-Grounded Benchmark for the Retrieval-to-Design Gap in Chemical Engineering Design」OpenReview（ACL ARR 2026年10月投稿、査読中）](https://openreview.net/forum?id=Hgo6QF0Q6o)
+[^engdesign]: [X. Guo ほか「Toward Engineering AGI: Benchmarking the Engineering Design Capabilities of LLMs」NeurIPS 2025 Datasets and Benchmarks Track、arXiv:2509.16204](https://arxiv.org/abs/2509.16204)
+[^cadagent]: [J. Liu ほか「CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows」arXiv:2612.06015（2026年12月3日）](https://arxiv.org/abs/2612.06015)
+[^emerson]: [Emerson「Emerson Advances Industrial AI Platform with New Agentic Capabilities」（2026年12月1日）](https://www.emerson.com/en/corporate/news/2026/emerson-advances-industrial-ai-platform-new-agentic-capabilities)
+[^siemens]: [Siemens「Siemens brings agentic AI to process industry engineering」（2026年11月24日）](https://press.siemens.com/global/en/pressrelease/siemens-brings-agentic-ai-process-industry-engineering)
+[^aveva]: [AVEVA「AVEVA unveils new artificial intelligence offering across its Unified Engineering solution」（2026年1月14日）](https://www.aveva.com/en/about/news/press-releases/2026/aveva-unveils-new-artificial-intelligence-offering-across-its-unified-engineering-solution/)、[「The future of AI-driven Unified Engineering is here」（2026年2月10日）](https://www.aveva.com/en/perspectives/blog/the-future-of-ai-driven-unified-engineering-is-here/)。配管ルートの案は基本設計の前後の段階向けで、完成した詳細配管ではない、と位置づけられている。
+[^autodesk]: [Autodesk「Autodesk MCP Server Help」](https://help.autodesk.com/view/ADSKMCP/ENU/)。Inventor、AutoCAD、Fusion、Revit などの接続口の状態（公開ベータ、技術プレビューなど）が一覧にある。Fusion Compute は、パラメトリックな3D形状の作成を対象としている。
+[^misumi]: [ミスミグループ本社「すべてのミスミ体験をひとつに。新サービス『MISUMI MiMA』、2027年提供開始」（2026年11月27日）](https://www.misumi.co.jp/news/press_261127_2)
+[^synthpid]: [S. Prasad, P. Mahapatra「SynthPID: P&ID digitization from Topology-Preserving Synthetic Data」arXiv:2604.16513（2026年4月）](https://arxiv.org/abs/2604.16513)
+[^hazop]: [「Can large language models automate the HAZOP process without human intervention?」Safety Science（2025年）](https://www.sciencedirect.com/science/article/abs/pii/S0925753525002644)
+[^tudelft]: [TU Delft PI Research「AI-assisted HAZOP」](https://www.pi-research.org/project/ai-hazop/)
+[^rapyder]: [Rapyder「How a Construction Procurement Platform Cut Manual Bid Evaluation by 40% with AWS Bedrock Agentic AI」（2026年11月24日）](https://www.rapyder.com/case-studies/agentic-ai-procurement/)
+[^aas1]: [「Semantically Grounded Agentic Access to the Asset Administration Shell: A Hybrid MCP Endpoint and Its Model-Size Requirements」IEEE ETFA 2026（2026年9月）](https://ieeexplore.ieee.org/document/11724779)
+[^aas2]: [K. Köhle ほか（Siemens）「Tool-based agentic AI for Asset Administration Shell Generation」IEEE ICPS 2026（2026年5月）](https://ieeexplore.ieee.org/document/11567969)
+[^yokogawa]: [横河電機「CENTUM R7.02 を開発・発売」（2026年11月17日）](https://www.yokogawa.com/news/press-releases/2026/2026-11-17/)
+[^actuia]: [ActuIA「Yokogawa's AI control becomes standard feature in CENTUM」（2026年11月23日）](https://www.actuia.com/en/news/yokogawas-ai-control-becomes-standard-feature-in-centum/)。ENEOSマテリアルの蒸留塔の40%の数字は、2023年の発表を引いた報道による。
+[^honeywell]: [Honeywell「Honeywell Introduces Experion Cognition to Deliver Autonomous Control Room Operations for Borouge International」（2026年6月9日）](https://www.honeywell.com/us/en/press/2026/06/honeywell-introduces-experion-cognition-to-deliver-autonomous-control-room-operations-for-borouge-international)
+[^cognite]: [Cognite「Cognite December 2026 Release」](https://www.cognite.com/en/resources/blog/cognite-december-2026-release-industrial-ai-that-clears-the-path-to-action)、[「Adding Industrial MCP to an AI tool」Cognite Docs](https://docs.cognite.com/cdf/build/mcp/setup)
+[^dexpi]: [DEXPI「DEXPI 2.0.1 Specification Published」（2026年9月30日）](https://dexpi.org/dexpi-2-0-1-specification-published-the-update-replacing-dexpi-2-0/)、[「DEXPI 2.0 Specification Published」（2025年10月10日）](https://dexpi.org/dexpi-2-0-specification-published-a-new-standard-for-process-industry-data-exchange/)
+[^iogp]: [IOGP「Joint Industry Programmes」（JIP33、JIP36 CFIHOS）](https://www.iogp.org/workstreams/joint-industry-programmes/)
+[^cadalyst]: [Cadalyst「MCP: A New Standard for Connecting AI to AEC Software」（2026年7月9日）](https://blog.cadalyst.com/architecture-infrastructure-construction-solutions/mcp-a-new-standard-for-connecting-ai-to-aec-software)。Bentley の STAAD.Pro と MicroStation の接続口に触れている。
+[^guideline]: [石油コンビナート等災害防止3省連絡会議「プラント保安分野AI信頼性評価ガイドラインの改訂」（令和3年）](https://www.fdma.go.jp/relocation/neuter/topics/fieldList4_16/pdf/r03/jisyuhoan_shiryo_03_08.pdf)
+[^nta]: [国税庁「国税庁所定分析法」付表 第3表 炭酸ガス吸収係数表（びん内圧力補正表）](https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/01.htm)
+[^usami]: [宇佐見翔「熱交設計をClaude4と熱交換器設計ツールでやってみた結果は？」note（2025年5月29日）](https://note.com/kiryusho/n/n238fec5d33b5)

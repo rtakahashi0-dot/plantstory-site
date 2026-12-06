@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" role="img" aria-labelledby="t d">
+  <title id="t">左から右へ並ぶ5つの工程</title>
+  <desc id="d">左から右へ並んだ5つの箱を太い線でつないだ図。左の2つは白、次の2つは淡い青緑、右端は濃い青緑で塗られ、右の工程ほどAIが進んでいることを表す。</desc>
+  <rect width="160" height="100" fill="#F4F0E8"/>
+  <path d="M30 50 H130" fill="none" stroke="#1F1D1A" stroke-width="4"/>
+  <rect x="6" y="32" width="24" height="36" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="3"/>
+  <rect x="36" y="32" width="24" height="36" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="3"/>
+  <rect x="66" y="32" width="24" height="36" fill="#C9D6D3" stroke="#1F1D1A" stroke-width="3"/>
+  <rect x="96" y="32" width="24" height="36" fill="#C9D6D3" stroke="#1F1D1A" stroke-width="3"/>
+  <rect x="126" y="32" width="28" height="36" fill="#2F5D62" stroke="#1F1D1A" stroke-width="3"/>
+  <path d="M134 52 L139 58 L148 44" fill="none" stroke="#F4F0E8" stroke-width="4"/>
+</svg>
