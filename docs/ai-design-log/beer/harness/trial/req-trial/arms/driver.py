@@ -65,14 +65,27 @@ def wait_until(t):
         time.sleep(60)
 
 
+def score_ok(out):
+    try:
+        d = json.load(open(out, encoding="utf-8"))
+        ids = {i.get("item") for i in d.get("items", [])}
+        return len(ids) >= 30 and "metrics" in d and "guess" in d
+    except Exception:
+        return False
+
+
 def score(name, bid, p=1):
     if NOSCORE: return
     out = SC / f"score-{bid}-p{p}.json"
-    if out.exists(): return
-    for attempt in range(2):
+    if out.exists() and score_ok(out): return
+    for attempt in range(4):
+        if out.exists():
+            out.rename(SC / f"score-{bid}-p{p}.incomplete{attempt}.json")
         r = subprocess.run(["bash", str(SRC / "score_run.sh"), name, bid, str(p)], capture_output=True, text=True)
         log("score", name, bid, p, r.stdout.strip()[-80:], r.stderr.strip()[-120:])
-        if out.exists(): return
+        if out.exists() and score_ok(out): return
+        if "session limit" in (SC / f"work-{bid}-{p}" / "out.json").read_text(encoding="utf-8", errors="ignore") if (SC / f"work-{bid}-{p}" / "out.json").exists() else False:
+            log("scorer hit limit; will retry on next pass"); return
 
 
 def main():
