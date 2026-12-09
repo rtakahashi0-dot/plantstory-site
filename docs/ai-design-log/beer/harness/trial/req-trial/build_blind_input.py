@@ -59,6 +59,8 @@ def questions(prompt):
 
 def clean(s):
     s = re.sub(r"/workspace/\S+|/tmp/\S+|/home/\S+", "[path]", s)
+    s = re.sub(r"(?:owner-eng:)?owner-proxy", "発注者役", s)
+    s = re.sub(r"must-check-general(?:\.md)?", "確認一覧", s)
     s = re.sub(r"owner-eng[:\w\-]*", "[tool]", s, flags=re.I)
     s = re.sub(r"\b(L|A|S|R)-\d{2,3}\b", "[ref]", s)
     s = re.sub(r"\[(?:[BMOPRSLE]\d{2}(?:/[BMOPRSLE]\d{2})*)\]\s*", "", s)
@@ -110,7 +112,7 @@ for rel in REQ_FILES:
 
 o = [f"# 採点対象 {bid}", "", "## 1. 要件定義書", ""]
 for k, (name, text) in enumerate(docs, 1):
-    o += [f"### 資料{k}", "", text, ""]
+    o += [f"### 文書{k}", "", text, ""]
 if not docs:
     o += ["（要件定義書がありません）", ""]
 o += ["## 2. 質問と答えの記録", ""]
