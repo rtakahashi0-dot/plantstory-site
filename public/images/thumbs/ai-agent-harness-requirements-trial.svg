@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" role="img" aria-labelledby="t d">
+  <title id="t">枠の中にAI、横に確認項目の一覧</title>
+  <desc id="d">太い枠の中に青緑の四角（AI）があり、枠の右に、チェックの入った3行の一覧が並んでいる図。</desc>
+  <rect width="160" height="100" fill="#F4F0E8"/>
+  <rect x="10" y="16" width="66" height="68" rx="3" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="3.5"/>
+  <rect x="22" y="30" width="42" height="40" rx="3" fill="#2F5D62" stroke="#1F1D1A" stroke-width="3"/>
+  <rect x="86" y="16" width="64" height="68" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="3.5"/>
+  <path d="M94 30 L99 36 L108 25" fill="none" stroke="#2F5D62" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M114 31 H142" fill="none" stroke="#1F1D1A" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M94 50 L99 56 L108 45" fill="none" stroke="#2F5D62" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M114 51 H142" fill="none" stroke="#1F1D1A" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="94" y="64" width="12" height="12" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="3"/>
+  <path d="M114 71 H142" fill="none" stroke="#1F1D1A" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
