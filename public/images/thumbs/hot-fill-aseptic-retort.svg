@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" role="img" aria-labelledby="t d">
+  <title id="t">PETボトルへの充填</title>
+  <desc id="d">ノズルからPETボトルに液を注いでいる模式図。ボトルの口は太く、胴には横の溝がある。</desc>
+  <rect width="160" height="100" fill="#F4F0E8"/>
+  <!-- nozzle -->
+  <rect x="70" y="4" width="20" height="16" fill="#1F1D1A"/>
+  <path d="M74 20 h12 v14 h-12 z" fill="#2F5D62"/>
+  <!-- liquid stream -->
+  <rect x="77" y="34" width="6" height="22" fill="#2F5D62"/>
+  <!-- bottle -->
+  <path d="M68 40 h24 v8 l12 10 v34 a4 4 0 0 1 -4 4 h-40 a4 4 0 0 1 -4 -4 v-34 l12 -10 z" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- cap ring -->
+  <rect x="66" y="38" width="28" height="6" fill="#1F1D1A"/>
+  <!-- liquid inside -->
+  <path d="M58.5 70 h43 v22 a2 2 0 0 1 -2 2 h-39 a2 2 0 0 1 -2 -2 z" fill="#C9D6D3"/>
+  <line x1="58.5" y1="70" x2="101.5" y2="70" stroke="#2F5D62" stroke-width="2.5"/>
+  <!-- grooves -->
+  <line x1="58" y1="80" x2="102" y2="80" stroke="#1F1D1A" stroke-width="2" opacity="0.5"/>
+</svg>
