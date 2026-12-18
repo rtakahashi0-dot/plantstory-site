@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" role="img" aria-labelledby="t d">
+  <title id="t">天井の梁から吊るレール搬送</title>
+  <desc id="d">天井の梁から吊り金具で吊るレールの下を、荷物を吊った台車が走る模式図。レールの右端は斜め上へ曲がる。</desc>
+  <rect width="160" height="100" fill="#F4F0E8"/>
+  <!-- ceiling beam -->
+  <rect x="0" y="6" width="160" height="8" fill="#1F1D1A"/>
+  <!-- suspension rods -->
+  <line x1="22" y1="14" x2="22" y2="36" stroke="#1F1D1A" stroke-width="3"/>
+  <line x1="66" y1="14" x2="66" y2="36" stroke="#1F1D1A" stroke-width="3"/>
+  <line x1="110" y1="14" x2="110" y2="36" stroke="#1F1D1A" stroke-width="3"/>
+  <!-- rail: horizontal, then rising to the right -->
+  <path d="M6 40 H118 L150 18" fill="none" stroke="#2F5D62" stroke-width="8" stroke-linejoin="round"/>
+  <!-- trolley -->
+  <rect x="44" y="33" width="26" height="5" fill="#1F1D1A"/>
+  <circle cx="50" cy="40" r="3.8" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="2.2"/>
+  <circle cx="64" cy="40" r="3.8" fill="#F4F0E8" stroke="#1F1D1A" stroke-width="2.2"/>
+  <!-- hanger and load -->
+  <line x1="57" y1="44" x2="57" y2="62" stroke="#1F1D1A" stroke-width="3"/>
+  <rect x="40" y="62" width="34" height="28" fill="#C9D6D3" stroke="#1F1D1A" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- travel arrow -->
+  <line x1="86" y1="76" x2="112" y2="76" stroke="#1F1D1A" stroke-width="3"/>
+  <path d="M110 70 L120 76 L110 82 z" fill="#1F1D1A"/>
+</svg>
